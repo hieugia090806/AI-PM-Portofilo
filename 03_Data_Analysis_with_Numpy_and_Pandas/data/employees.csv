@@ -1,0 +1,16 @@
+employee_id,full_name,title,manager_id,city_id,hire_date,salary
+1,Tran Quoc Bao,CEO,,1,2019-03-01,120000000
+2,Le Thu Ha,Head of Sales,1.0,1,2019-08-15,75000000
+3,Nguyen Van Khoa,CTO,1.0,1,2020-01-06,95000000
+4,Pham Minh Tri,Regional Manager,2.0,1,2020-05-11,45000000
+5,Hoang Lan Anh,Regional Manager,2.0,2,2020-09-01,45000000
+6,Vo Thanh Tam,Regional Manager,2.0,3,2021-02-15,42000000
+7,Dang Ngoc Mai,Sales Rep,4.0,1,2021-06-01,18000000
+8,Bui Duc Huy,Sales Rep,4.0,1,2022-03-14,16500000
+9,Do Thi Yen,Sales Rep,4.0,4,2023-01-09,15000000
+10,Ho Gia Linh,Sales Rep,5.0,2,2021-11-22,17000000
+11,Nguyen Hai Nam,Sales Rep,5.0,5,2024-02-19,14000000
+12,Tran My Quynh,Sales Rep,6.0,3,2022-07-04,15500000
+13,Le Hoang Son,Sales Rep,6.0,7,2025-04-01,13500000
+14,Pham Thu Trang,Data Engineer,3.0,1,2022-10-10,35000000
+15,Vo Minh Quan,ML Engineer,3.0,2,2024-08-05,38000000

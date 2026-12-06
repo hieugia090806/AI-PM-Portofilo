@@ -1,0 +1,134 @@
+{
+ "missing_customers": {
+  "value": {
+   "__type__": "Series",
+   "name": null,
+   "index": [
+    "birth_year",
+    "phone",
+    "email"
+   ],
+   "values": [
+    8,
+    5,
+    4
+   ]
+  },
+  "ordered": true
+ },
+ "status_counts": {
+  "value": {
+   "__type__": "Series",
+   "name": "count",
+   "index": [
+    "delivered",
+    "cancelled",
+    "returned",
+    "shipped",
+    "pending"
+   ],
+   "values": [
+    237,
+    27,
+    26,
+    5,
+    5
+   ]
+  },
+  "ordered": true
+ },
+ "status_shares": {
+  "value": {
+   "__type__": "Series",
+   "name": "proportion",
+   "index": [
+    "delivered",
+    "cancelled",
+    "returned",
+    "shipped",
+    "pending"
+   ],
+   "values": [
+    79.0,
+    9.0,
+    8.7,
+    1.7,
+    1.7
+   ]
+  },
+  "ordered": true
+ },
+ "price_summary": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "price",
+    "cost",
+    "stock"
+   ],
+   "index_names": [
+    null
+   ],
+   "index": [
+    "count",
+    "mean",
+    "std",
+    "min",
+    "25%",
+    "50%",
+    "75%",
+    "max"
+   ],
+   "rows": [
+    [
+     36.0,
+     36.0,
+     36.0
+    ],
+    [
+     4194166.7,
+     2969305.6,
+     91.2
+    ],
+    [
+     6873249.0,
+     4958556.9,
+     51.6
+    ],
+    [
+     95000.0,
+     62000.0,
+     0.0
+    ],
+    [
+     442500.0,
+     269750.0,
+     59.2
+    ],
+    [
+     990000.0,
+     715500.0,
+     85.5
+    ],
+    [
+     3915000.0,
+     3103250.0,
+     130.5
+    ],
+    [
+     27990000.0,
+     21431000.0,
+     180.0
+    ]
+   ]
+  },
+  "ordered": true
+ },
+ "date_range": {
+  "value": [
+   "2025-01-04T00:00:00",
+   "2026-06-30T00:00:00"
+  ],
+  "ordered": true
+ }
+}

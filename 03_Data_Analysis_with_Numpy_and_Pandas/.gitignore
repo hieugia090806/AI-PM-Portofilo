@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.pyc
+*.db
+
+# reports created when you run the scripts
+Day18*/sales_report.md
+Day30*/churn_report.md

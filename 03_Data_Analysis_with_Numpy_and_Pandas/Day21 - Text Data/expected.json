@@ -1,0 +1,154 @@
+{
+ "email_domains": {
+  "value": {
+   "__type__": "Series",
+   "name": "count",
+   "index": [
+    "gmail.com",
+    "outlook.com",
+    "yahoo.com",
+    "swin.edu.au"
+   ],
+   "values": [
+    17,
+    16,
+    15,
+    8
+   ]
+  },
+  "ordered": true
+ },
+ "keyword_counts": {
+  "value": {
+   "__type__": "Series",
+   "name": null,
+   "index": [
+    "delivery",
+    "quality",
+    "expensive"
+   ],
+   "values": [
+    12,
+    6,
+    11
+   ]
+  },
+  "ordered": true
+ },
+ "top_words": {
+  "value": {
+   "__type__": "Series",
+   "name": "count",
+   "index": [
+    "as",
+    "described",
+    "exactly",
+    "be",
+    "better",
+    "could"
+   ],
+   "values": [
+    25,
+    25,
+    25,
+    17,
+    17,
+    17
+   ]
+  },
+  "ordered": true
+ },
+ "parse_properties_head": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "event_id",
+    "event_type",
+    "product_id",
+    "device",
+    "source",
+    "value"
+   ],
+   "index_names": [
+    null
+   ],
+   "index": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "rows": [
+    [
+     1,
+     "view",
+     14,
+     "desktop",
+     "google",
+     null
+    ],
+    [
+     2,
+     "view",
+     33,
+     "mobile",
+     "facebook",
+     null
+    ],
+    [
+     3,
+     "add_to_cart",
+     33,
+     "mobile",
+     "facebook",
+     null
+    ],
+    [
+     4,
+     "checkout",
+     33,
+     "mobile",
+     "facebook",
+     null
+    ],
+    [
+     5,
+     "purchase",
+     33,
+     "mobile",
+     "facebook",
+     1350000.0
+    ],
+    [
+     6,
+     "view",
+     32,
+     "desktop",
+     "google",
+     null
+    ],
+    [
+     7,
+     "view",
+     17,
+     "mobile",
+     "facebook",
+     null
+    ],
+    [
+     8,
+     "view",
+     32,
+     "desktop",
+     "facebook",
+     null
+    ]
+   ]
+  },
+  "ordered": true
+ }
+}

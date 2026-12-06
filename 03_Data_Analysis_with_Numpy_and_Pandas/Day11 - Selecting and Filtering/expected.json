@@ -1,0 +1,615 @@
+{
+ "expensive_products": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "name",
+    "price"
+   ],
+   "index_names": [
+    null
+   ],
+   "index": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "rows": [
+    [
+     "iPhone 15",
+     19990000
+    ],
+    [
+     "Pixel 8a",
+     11990000
+    ],
+    [
+     "ThinkPad E14",
+     18500000
+    ],
+    [
+     "MacBook Air M3",
+     27990000
+    ],
+    [
+     "Vivobook 15",
+     12490000
+    ],
+    [
+     "Aspire 7",
+     16990000
+    ]
+   ]
+  },
+  "ordered": true
+ },
+ "active_in_categories": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "product_id",
+    "name",
+    "category_id",
+    "price",
+    "cost",
+    "stock",
+    "is_active",
+    "launched_date"
+   ],
+   "index_names": [
+    null
+   ],
+   "index": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "rows": [
+    [
+     1,
+     "Galaxy A55",
+     5,
+     9490000,
+     6546000,
+     132,
+     1,
+     "2025-07-14T00:00:00"
+    ],
+    [
+     2,
+     "iPhone 15",
+     5,
+     19990000,
+     12679000,
+     74,
+     1,
+     "2025-03-23T00:00:00"
+    ],
+    [
+     3,
+     "Redmi Note 13",
+     5,
+     4890000,
+     3491000,
+     122,
+     1,
+     "2023-09-03T00:00:00"
+    ],
+    [
+     4,
+     "Pixel 8a",
+     5,
+     11990000,
+     6651000,
+     0,
+     1,
+     "2023-08-16T00:00:00"
+    ],
+    [
+     5,
+     "ThinkPad E14",
+     6,
+     18500000,
+     13634000,
+     36,
+     1,
+     "2025-01-01T00:00:00"
+    ],
+    [
+     6,
+     "MacBook Air M3",
+     6,
+     27990000,
+     21431000,
+     65,
+     1,
+     "2025-09-20T00:00:00"
+    ],
+    [
+     7,
+     "Vivobook 15",
+     6,
+     12490000,
+     9424000,
+     180,
+     1,
+     "2023-10-31T00:00:00"
+    ]
+   ]
+  },
+  "ordered": true
+ },
+ "orders_between": {
+  "value": {
+   "__type__": "Series",
+   "name": "order_id",
+   "index": [
+    10,
+    14,
+    38,
+    44,
+    48,
+    55,
+    59,
+    75,
+    93,
+    105,
+    112,
+    127,
+    133,
+    136,
+    146,
+    152,
+    156,
+    165,
+    167,
+    183,
+    195,
+    233,
+    235,
+    250,
+    265,
+    278,
+    294
+   ],
+   "values": [
+    11,
+    15,
+    39,
+    45,
+    49,
+    56,
+    60,
+    76,
+    94,
+    106,
+    113,
+    128,
+    134,
+    137,
+    147,
+    153,
+    157,
+    166,
+    168,
+    184,
+    196,
+    234,
+    236,
+    251,
+    266,
+    279,
+    295
+   ]
+  },
+  "ordered": true
+ },
+ "delivered_store_orders": {
+  "value": {
+   "__type__": "Series",
+   "name": "order_id",
+   "index": [
+    17,
+    19,
+    28,
+    29,
+    45,
+    52,
+    56,
+    64,
+    80,
+    82,
+    83,
+    97,
+    108,
+    109,
+    117,
+    118,
+    122,
+    124,
+    126,
+    142,
+    157,
+    166,
+    177,
+    181,
+    186,
+    197,
+    203,
+    204,
+    210,
+    211,
+    214,
+    223,
+    232,
+    233,
+    234,
+    235,
+    266,
+    270,
+    285,
+    290,
+    294,
+    298
+   ],
+   "values": [
+    18,
+    20,
+    29,
+    30,
+    46,
+    53,
+    57,
+    65,
+    81,
+    83,
+    84,
+    98,
+    109,
+    110,
+    118,
+    119,
+    123,
+    125,
+    127,
+    143,
+    158,
+    167,
+    178,
+    182,
+    187,
+    198,
+    204,
+    205,
+    211,
+    212,
+    215,
+    224,
+    233,
+    234,
+    235,
+    236,
+    267,
+    271,
+    286,
+    291,
+    295,
+    299
+   ]
+  },
+  "ordered": true
+ },
+ "open_orders": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "order_id",
+    "status"
+   ],
+   "index_names": [
+    null
+   ],
+   "index": [
+    2,
+    3,
+    5,
+    15,
+    20,
+    30,
+    33,
+    36,
+    44,
+    48,
+    54,
+    55,
+    58,
+    59,
+    62,
+    71,
+    88,
+    92,
+    112,
+    113,
+    120,
+    130,
+    136,
+    146,
+    159,
+    165,
+    167,
+    183,
+    205,
+    216,
+    239,
+    243,
+    250,
+    277,
+    279,
+    286
+   ],
+   "rows": [
+    [
+     3,
+     "returned"
+    ],
+    [
+     4,
+     "returned"
+    ],
+    [
+     6,
+     "returned"
+    ],
+    [
+     16,
+     "returned"
+    ],
+    [
+     21,
+     "returned"
+    ],
+    [
+     31,
+     "returned"
+    ],
+    [
+     34,
+     "returned"
+    ],
+    [
+     37,
+     "returned"
+    ],
+    [
+     45,
+     "shipped"
+    ],
+    [
+     49,
+     "pending"
+    ],
+    [
+     55,
+     "returned"
+    ],
+    [
+     56,
+     "shipped"
+    ],
+    [
+     59,
+     "returned"
+    ],
+    [
+     60,
+     "shipped"
+    ],
+    [
+     63,
+     "returned"
+    ],
+    [
+     72,
+     "returned"
+    ],
+    [
+     89,
+     "returned"
+    ],
+    [
+     93,
+     "returned"
+    ],
+    [
+     113,
+     "returned"
+    ],
+    [
+     114,
+     "returned"
+    ],
+    [
+     121,
+     "returned"
+    ],
+    [
+     131,
+     "returned"
+    ],
+    [
+     137,
+     "shipped"
+    ],
+    [
+     147,
+     "pending"
+    ],
+    [
+     160,
+     "returned"
+    ],
+    [
+     166,
+     "pending"
+    ],
+    [
+     168,
+     "pending"
+    ],
+    [
+     184,
+     "pending"
+    ],
+    [
+     206,
+     "returned"
+    ],
+    [
+     217,
+     "returned"
+    ],
+    [
+     240,
+     "returned"
+    ],
+    [
+     244,
+     "returned"
+    ],
+    [
+     251,
+     "shipped"
+    ],
+    [
+     278,
+     "returned"
+    ],
+    [
+     280,
+     "returned"
+    ],
+    [
+     287,
+     "returned"
+    ]
+   ]
+  },
+  "ordered": true
+ },
+ "top_n_stock": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "name",
+    "stock"
+   ],
+   "index_names": [
+    null
+   ],
+   "index": [
+    6,
+    21,
+    23,
+    28
+   ],
+   "rows": [
+    [
+     "Vivobook 15",
+     180
+    ],
+    [
+     "Python Crash Course",
+     173
+    ],
+    [
+     "Designing Data-Intensive Applications",
+     172
+    ],
+    [
+     "The Alchemist",
+     163
+    ]
+   ]
+  },
+  "ordered": true
+ },
+ "missing_contact": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "customer_id",
+    "email",
+    "phone"
+   ],
+   "index_names": [
+    null
+   ],
+   "index": [
+    2,
+    22,
+    23,
+    35,
+    38,
+    41,
+    45,
+    48,
+    58
+   ],
+   "rows": [
+    [
+     3,
+     "khanh.bui3@outlook.com",
+     null
+    ],
+    [
+     23,
+     "yen.hoang23@yahoo.com",
+     null
+    ],
+    [
+     24,
+     null,
+     "0908458500"
+    ],
+    [
+     36,
+     "an.hoang36@outlook.com",
+     null
+    ],
+    [
+     39,
+     null,
+     "0902883755"
+    ],
+    [
+     42,
+     null,
+     "0924886193"
+    ],
+    [
+     46,
+     "tam.dang46@outlook.com",
+     null
+    ],
+    [
+     49,
+     "tuan.tran49@yahoo.com",
+     null
+    ],
+    [
+     59,
+     null,
+     "0907418288"
+    ]
+   ]
+  },
+  "ordered": true
+ }
+}

@@ -1,0 +1,65 @@
+customer_id,first_name,last_name,email,phone,city,signup_date,birth_year
+1,dung ,Vo, dung.vo1@gmail.com,0999 869 879,Ha Noi ,03/01/2024,1977.0
+45,ha ,Le,ha.le45@yahoo.com,0969780438,Ha Noi,2025-07-09,
+5,Viet,Nguyen,viet.nguyen5@gmail.com,0967273177,Can Tho ,2025-07-12,1995
+44,THAO,Le,thao.le44@yahoo.com,0990044224,Nha Trang,10/12/2025,1999
+2,khanh ,Tran,khanh.tran2@swin.edu.au,0936455681,CAN THO,01/04/2024,1988
+39,giang ,Tran,,0902883755,Ha Noi ,13/09/2025,2001
+60, Phuc,Vo,phuc.vo60@swin.edu.au,0930066817,Can Tho ,2024-07-01,1980.0
+18, Ngoc,Vo,ngoc.vo18@gmail.com,0952441064,Ha Noi,2024-01-16,
+12,Ngoc,Bui,ngoc.bui12@outlook.com,0917799229,HA NOI,2025-03-20,1999
+41,Quan,Nguyen,quan.nguyen41@gmail.com,0988479188,da nang,15/05/2025,1991
+13,Quynh,Pham,quynh.pham13@gmail.com,0903.208.073,Ha Noi,25/11/2025,1978
+50, An,Do,AN.DO50@OUTLOOK.COM,0956078745,Ha Noi,2024-05-21,unknown
+37,vy ,Bui, vy.bui37@gmail.com,+84914503784,da nang,13/01/2025,
+30,Tam,Nguyen,tam.nguyen30@gmail.com,0938 299 321,Nha Trang,2025-05-11,
+33,LONG,Vo,long.vo33@swin.edu.au,0955696327,CAN THO,03/11/2025,1997
+31,Viet,Tran,viet.tran31@outlook.com,0957 718 835,can tho,2025-04-11,1992
+16, Mai,Do,mai.do16@yahoo.com,0952589831,Da Nang,2024-10-14,2006
+36,AN,Hoang,an.hoang36@outlook.com,,DA NANG,18/09/2025,2000
+53,quynh ,Bui, quynh.bui53@yahoo.com,0920161284,ho chi minh city,2024-02-17,1974.0
+25,TAM,Do,tam.do25@swin.edu.au,0953845355,Ha Noi ,2025-04-13,2000
+28,Dung,Tran,dung.tran28@swin.edu.au,0944 093 244,ha noi,2024-12-31,1994
+4, Long,Ho,long.ho4@gmail.com,0997684697,Ha Noi,2024-01-26,1978
+59, Huy,Pham,,+84907418288,Da Nang ,31/08/2024,1973
+9, Minh,Ho,minh.ho9@gmail.com,0933.190.845,HO CHI MINH CITY,16/11/2024,2006
+48,Hieu,Vo,hieu.vo48@swin.edu.au,0975347897,Ho Chi Minh City,04/08/2024,1977
+56,minh ,Le,minh.le56@outlook.com,0969059828,ho chi minh city,2025-01-12,1974
+8,Huy,Bui,huy.bui8@yahoo.com,0971 475 136,ho chi minh city,15/01/2024,
+55,HOA,Ho, hoa.ho55@yahoo.com,0997967807,nha trang,28/01/2025,2003
+27,Giang,Tran, giang.tran27@gmail.com,0994906688,hai phong,08/11/2025,2002
+47, Dung,Vo,dung.vo47@outlook.com,0902.831.663,Hue,23/06/2024,2001
+54, Tuan,Ho, tuan.ho54@outlook.com,0947357363,Ha Noi,2024-11-16,2001
+15,NAM,Dang,nam.dang15@yahoo.com,0977188413,HO CHI MINH CITY,2024-04-05,1991
+29,hieu ,Nguyen,hieu.nguyen29@swin.edu.au,0958.280.258,Ho Chi Minh City ,2024-01-30,2002
+38, Thao,Pham, thao.pham38@gmail.com,0925373924,Ho Chi Minh City ,03/03/2025,2005
+20, Tam,Tran,tam.tran20@outlook.com,0950.604.541,Ho Chi Minh City ,2025-03-02,1971.0
+6, Tam,Hoang,tam.hoang6@swin.edu.au,0966344002,Da Nang,2025-09-03,2003.0
+32,CHAU,Tran,chau.tran32@gmail.com,0944325688,Ha Noi ,11/01/2026,2001
+11,ngoc ,Dang,ngoc.dang11@yahoo.com,0936016105,DA NANG,27/02/2026,1971
+17,TRANG,Pham,trang.pham17@outlook.com,0921416210,HAI PHONG,2026-01-09,1976.0
+7,Bao,Bui,bao.bui7@yahoo.com,0977876804,Ha Noi ,10/04/2024,2002
+46,tam ,Dang,tam.dang46@outlook.com,,ha noi,27/04/2025,
+5,Viet,Nguyen,viet.nguyen5@gmail.com,0967273177,Can Tho ,2025-07-12,1995
+35, Minh,Dang,minh.dang35@outlook.com,0951.788.365,da nang,2024-03-02,1981
+49,tuan ,Tran,tuan.tran49@yahoo.com,,Ho Chi Minh City,2025-03-19,1997
+51,Giang,Do,GIANG.DO51@OUTLOOK.COM,0999085417,Ha Noi ,2025-07-13,2003
+34,huy ,Vo,huy.vo34@outlook.com,0974284352,Da Nang,06/05/2024,2006
+3, Khanh,Bui,KHANH.BUI3@OUTLOOK.COM,,CAN THO,2025-01-07,1975
+17,TRANG,Pham,trang.pham17@outlook.com,0921416210,HAI PHONG,2026-01-09,1976.0
+42,LINH,Le,N/A,0924886193,Ho Chi Minh City,03/09/2024,2002
+43,Vy,Do,VY.DO43@YAHOO.COM,0947 285 568,da nang,2025-07-06,2005
+52,viet ,Do,viet.do52@outlook.com,0919018791,ha noi,2025-10-22,1999
+22,an ,Dang,AN.DANG22@OUTLOOK.COM,0963632280,da nang,2025-07-08,1995.0
+19,hoa ,Nguyen,hoa.nguyen19@gmail.com,+84995579906,HA NOI,08/08/2024,1997.0
+10, Tuan,Bui,tuan.bui10@yahoo.com,0979298416,DA NANG,2024-05-18,1989
+41,Quan,Nguyen,quan.nguyen41@gmail.com,0988479188,da nang,15/05/2025,1991
+58, Ha,Nguyen, ha.nguyen58@gmail.com,0980578037,Ho Chi Minh City ,2024-04-03,1974
+24, Giang,Ho,N/A,0908458500,DA NANG,2024-09-05,1984
+33,LONG,Vo,long.vo33@swin.edu.au,0955696327,CAN THO,03/11/2025,1997
+21, Phuc,Vo,phuc.vo21@gmail.com,0912 911 028,HA NOI,25/10/2025,1989
+14, Son,Do, son.do14@yahoo.com,0926468616,Ha Noi ,2024-12-18,1999
+57, Phuc,Le, phuc.le57@gmail.com,+84966033042,HA NOI,18/01/2025,
+26,yen ,Ho,yen.ho26@yahoo.com,0927058602,ho chi minh city,16/01/2025,1986
+40,yen ,Vo,yen.vo40@gmail.com,0920754735,HO CHI MINH CITY,19/01/2026,1983
+23,yen ,Hoang,yen.hoang23@yahoo.com,,Ho Chi Minh City ,2025-05-05,1990

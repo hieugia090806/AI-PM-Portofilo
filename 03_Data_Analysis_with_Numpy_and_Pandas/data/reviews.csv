@@ -1,0 +1,151 @@
+review_id,product_id,customer_id,rating,comment,created_at
+1,26,57,3,Packaging could be better,2025-08-23
+2,22,31,4,,2025-09-15
+3,2,60,4,Exactly as described,2026-04-04
+4,18,43,3,,2025-11-18
+5,19,16,5,Packaging could be better,2025-06-30
+6,2,3,5,Exactly as described,2025-05-27
+7,2,1,5,Too expensive,2025-03-06
+8,4,24,5,Would buy again,2026-06-20
+9,26,14,2,Would buy again,2026-03-26
+10,33,53,5,Fast delivery,2025-07-29
+11,25,13,3,Not bad,2026-03-23
+12,3,17,5,Great value,2026-03-20
+13,21,20,5,Packaging could be better,2026-03-18
+14,5,15,5,,2026-02-17
+15,35,5,5,Would buy again,2026-01-03
+16,25,60,3,Would buy again,2026-02-17
+17,12,9,4,Exactly as described,2025-04-29
+18,15,46,5,Fast delivery,2025-10-26
+19,19,39,4,Would buy again,2026-01-20
+20,5,24,4,Great value,2026-06-02
+21,21,14,5,Packaging could be better,2025-05-30
+22,6,45,3,Exactly as described,2026-03-17
+23,5,56,5,Stopped working after a month,2025-11-22
+24,11,15,5,Stopped working after a month,2025-07-25
+25,15,51,5,Great value,2026-05-05
+26,18,56,5,Would buy again,2026-04-03
+27,22,47,5,,2026-05-30
+28,17,59,4,,2025-03-28
+29,4,31,3,Packaging could be better,2026-04-01
+30,27,37,4,Great value,2025-06-05
+31,32,60,4,Fast delivery,2026-01-17
+32,12,55,2,,2025-08-16
+33,31,60,4,Great value,2025-08-23
+34,2,52,5,Not bad,2026-04-13
+35,10,20,4,Fast delivery,2025-06-13
+36,20,52,5,Too expensive,2025-12-24
+37,12,36,4,Exactly as described,2026-03-08
+38,32,49,4,Exactly as described,2025-11-17
+39,15,11,2,Exactly as described,2026-06-02
+40,9,24,5,Great value,2026-03-14
+41,14,14,5,,2025-06-06
+42,24,40,5,Exactly as described,2026-02-06
+43,29,47,5,Fast delivery,2026-06-06
+44,34,6,4,,2026-04-02
+45,6,3,4,Exactly as described,2025-05-26
+46,7,24,3,,2026-02-28
+47,2,55,4,Good quality,2025-08-26
+48,19,12,4,Packaging could be better,2025-04-01
+49,23,14,5,Great value,2025-12-03
+50,6,60,4,,2026-02-02
+51,2,46,4,Stopped working after a month,2026-06-13
+52,31,34,1,Great value,2025-03-08
+53,9,29,3,,2025-07-21
+54,16,23,4,Would buy again,2025-11-12
+55,16,35,5,Packaging could be better,2026-02-23
+56,7,11,1,Great value,2026-03-17
+57,3,59,4,Packaging could be better,2025-10-19
+58,14,31,4,Too expensive,2026-03-23
+59,23,9,5,Too expensive,2026-03-08
+60,3,49,5,Too expensive,2026-04-29
+61,28,14,4,Not bad,2025-06-05
+62,33,32,3,Too expensive,2026-05-11
+63,34,20,1,Stopped working after a month,2025-06-04
+64,20,53,4,Exactly as described,2025-05-27
+65,4,25,4,Exactly as described,2025-06-24
+66,1,11,5,,2026-06-06
+67,22,26,3,,2026-03-03
+68,33,9,2,,2026-02-26
+69,13,53,5,Not bad,2025-06-07
+70,29,44,3,Stopped working after a month,2026-06-17
+71,28,47,4,Stopped working after a month,2026-05-23
+72,7,45,5,Would buy again,2026-03-29
+73,11,57,2,Packaging could be better,2025-05-30
+74,16,14,5,Packaging could be better,2025-04-03
+75,10,18,5,Would buy again,2025-03-05
+76,29,45,4,,2026-05-02
+77,14,60,4,Packaging could be better,2026-02-04
+78,27,29,4,Not bad,2025-04-30
+79,19,14,5,,2025-06-02
+80,23,23,4,Good quality,2026-03-31
+81,15,23,3,,2025-07-30
+82,27,24,5,,2026-03-08
+83,24,60,1,Not bad,2026-04-06
+84,27,39,3,Great value,2026-04-27
+85,6,25,3,,2025-05-07
+86,13,31,5,Great value,2025-05-04
+87,24,45,1,Fast delivery,2025-09-27
+88,16,9,4,Fast delivery,2025-05-30
+89,23,11,4,Great value,2026-04-15
+90,32,11,5,Exactly as described,2026-03-11
+91,33,40,4,,2026-05-04
+92,21,54,5,Exactly as described,2025-08-06
+93,15,26,5,Not bad,2026-03-09
+94,31,47,5,Packaging could be better,2026-06-03
+95,29,1,4,,2025-08-13
+96,33,57,4,Would buy again,2025-08-25
+97,29,54,4,Exactly as described,2025-08-05
+98,18,14,4,,2025-03-04
+99,9,52,5,,2026-01-28
+100,35,4,3,Fast delivery,2025-07-10
+101,6,32,4,Would buy again,2026-05-19
+102,4,9,3,Exactly as described,2026-05-18
+103,7,52,4,Packaging could be better,2026-02-05
+104,19,32,5,,2026-04-12
+105,6,59,5,,2025-08-16
+106,26,52,4,Too expensive,2026-04-10
+107,20,12,5,Fast delivery,2026-04-20
+108,14,26,4,Not bad,2026-03-13
+109,19,23,5,Good quality,2026-03-26
+110,29,46,5,Packaging could be better,2026-04-21
+111,18,25,4,Too expensive,2025-12-01
+112,23,25,5,Would buy again,2026-03-24
+113,13,46,5,Exactly as described,2026-01-26
+114,25,3,3,Stopped working after a month,2025-08-09
+115,16,26,4,Fast delivery,2026-02-05
+116,13,14,5,Stopped working after a month,2025-03-27
+117,22,14,4,,2026-02-11
+118,32,22,5,Packaging could be better,2026-03-08
+119,11,16,3,Good quality,2025-07-13
+120,11,45,4,Great value,2025-09-11
+121,20,25,4,Stopped working after a month,2025-07-22
+122,35,40,5,Too expensive,2026-05-19
+123,11,9,5,Exactly as described,2025-06-13
+124,33,45,5,Would buy again,2025-12-31
+125,17,15,4,Good quality,2025-06-25
+126,34,60,4,Packaging could be better,2026-02-11
+127,19,60,5,Fast delivery,2026-01-07
+128,22,56,5,Great value,2026-04-04
+129,23,30,4,Great value,2026-01-15
+130,34,11,3,Exactly as described,2026-03-23
+131,17,46,1,Too expensive,2025-05-27
+132,19,52,5,Great value,2026-04-01
+133,13,23,3,,2025-07-16
+134,5,35,2,Exactly as described,2026-02-21
+135,19,15,5,Exactly as described,2026-05-08
+136,4,20,5,Good quality,2025-08-18
+137,26,54,2,Would buy again,2025-08-04
+138,12,46,4,,2026-05-07
+139,22,23,5,Fast delivery,2025-07-05
+140,31,9,5,Exactly as described,2025-03-26
+141,35,11,5,Would buy again,2026-03-26
+142,10,40,4,Too expensive,2026-01-30
+143,13,54,5,,2025-08-06
+144,14,25,5,Exactly as described,2025-07-21
+145,13,52,4,Exactly as described,2026-02-11
+146,24,14,3,Exactly as described,2026-01-12
+147,31,25,1,,2025-06-07
+148,10,59,4,Packaging could be better,2025-08-11
+149,20,15,5,Exactly as described,2025-01-17
+150,12,42,5,Not bad,2025-08-25

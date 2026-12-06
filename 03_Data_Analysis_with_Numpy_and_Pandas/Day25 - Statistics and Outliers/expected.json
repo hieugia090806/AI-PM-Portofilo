@@ -1,0 +1,157 @@
+{
+ "iqr_outlier_ids": {
+  "value": {
+   "__type__": "Series",
+   "name": "payment_id",
+   "index": [
+    8,
+    38,
+    91,
+    130,
+    133,
+    144,
+    152,
+    167,
+    175,
+    183,
+    197,
+    201,
+    229,
+    230,
+    252,
+    258
+   ],
+   "values": [
+    9,
+    39,
+    92,
+    131,
+    134,
+    145,
+    153,
+    168,
+    176,
+    184,
+    198,
+    202,
+    230,
+    231,
+    253,
+    259
+   ]
+  },
+  "ordered": true
+ },
+ "skew": {
+  "value": {
+   "__type__": "dict",
+   "items": [
+    [
+     "skew",
+     2.583
+    ],
+    [
+     "skew_log",
+     -0.196
+    ]
+   ]
+  },
+  "ordered": true
+ },
+ "amount_by_channel": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "count",
+    "mean",
+    "median",
+    "std"
+   ],
+   "index_names": [
+    "channel"
+   ],
+   "index": [
+    "app",
+    "store",
+    "web"
+   ],
+   "rows": [
+    [
+     109,
+     9903300.0,
+     3678000.0,
+     15157941.0
+    ],
+    [
+     53,
+     11139519.0,
+     4417500.0,
+     18080088.0
+    ],
+    [
+     109,
+     12431413.0,
+     5403000.0,
+     14708514.0
+    ]
+   ]
+  },
+  "ordered": true
+ },
+ "correlations": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "price",
+    "cost",
+    "stock"
+   ],
+   "index_names": [
+    null
+   ],
+   "index": [
+    "price",
+    "cost",
+    "stock"
+   ],
+   "rows": [
+    [
+     1.0,
+     0.995,
+     -0.14
+    ],
+    [
+     0.995,
+     1.0,
+     -0.12
+    ],
+    [
+     -0.14,
+     -0.12,
+     1.0
+    ]
+   ]
+  },
+  "ordered": true
+ },
+ "mean_median": {
+  "value": {
+   "__type__": "dict",
+   "items": [
+    [
+     "mean",
+     11161912.0
+    ],
+    [
+     "median",
+     4181500.0
+    ],
+    [
+     "mean_minus_median",
+     6980412.0
+    ]
+   ]
+  },
+  "ordered": true
+ }
+}

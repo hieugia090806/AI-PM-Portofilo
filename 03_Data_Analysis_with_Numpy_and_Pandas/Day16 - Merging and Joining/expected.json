@@ -1,0 +1,387 @@
+{
+ "orders_with_customer_head": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "order_id",
+    "order_date",
+    "first_name",
+    "last_name"
+   ],
+   "index_names": [
+    null
+   ],
+   "index": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "rows": [
+    [
+     1,
+     "2025-12-16T00:00:00",
+     "Viet",
+     "Nguyen"
+    ],
+    [
+     2,
+     "2026-03-08T00:00:00",
+     "Son",
+     "Do"
+    ],
+    [
+     3,
+     "2026-05-17T00:00:00",
+     "Ngoc",
+     "Dang"
+    ],
+    [
+     4,
+     "2025-12-22T00:00:00",
+     "Hieu",
+     "Nguyen"
+    ],
+    [
+     5,
+     "2025-07-15T00:00:00",
+     "Minh",
+     "Ho"
+    ],
+    [
+     6,
+     "2026-04-27T00:00:00",
+     "Ngoc",
+     "Dang"
+    ],
+    [
+     7,
+     "2025-05-21T00:00:00",
+     "Tam",
+     "Dang"
+    ],
+    [
+     8,
+     "2025-03-19T00:00:00",
+     "Son",
+     "Do"
+    ],
+    [
+     9,
+     "2026-03-29T00:00:00",
+     "Son",
+     "Do"
+    ],
+    [
+     10,
+     "2026-05-31T00:00:00",
+     "Ha",
+     "Le"
+    ]
+   ]
+  },
+  "ordered": true
+ },
+ "products_with_category": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "product",
+    "category"
+   ],
+   "index_names": [
+    null
+   ],
+   "index": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+   ],
+   "rows": [
+    [
+     "Noise Cancelling Headphones",
+     "Accessories"
+    ],
+    [
+     "Power Bank 20000mAh",
+     "Accessories"
+    ],
+    [
+     "USB-C Charger 65W",
+     "Accessories"
+    ],
+    [
+     "Wireless Mouse",
+     "Accessories"
+    ],
+    [
+     "Bookshelf",
+     "Furniture"
+    ],
+    [
+     "Ergonomic Chair",
+     "Furniture"
+    ],
+    [
+     "Study Desk",
+     "Furniture"
+    ],
+    [
+     "Gaming Headset",
+     "Gaming Accessories"
+    ],
+    [
+     "Mechanical Keyboard",
+     "Gaming Accessories"
+    ],
+    [
+     "Air Fryer",
+     "Kitchen"
+    ],
+    [
+     "Chef Knife",
+     "Kitchen"
+    ],
+    [
+     "Coffee Phin Set",
+     "Kitchen"
+    ],
+    [
+     "Rice Cooker",
+     "Kitchen"
+    ],
+    [
+     "Aspire 7",
+     "Laptops"
+    ],
+    [
+     "MacBook Air M3",
+     "Laptops"
+    ],
+    [
+     "ThinkPad E14",
+     "Laptops"
+    ],
+    [
+     "Vivobook 15",
+     "Laptops"
+    ],
+    [
+     "Chino Pants",
+     "Men"
+    ],
+    [
+     "Linen Shirt",
+     "Men"
+    ],
+    [
+     "Running Shoes",
+     "Men"
+    ],
+    [
+     "De Men Phieu Luu Ky",
+     "Novels"
+    ],
+    [
+     "Mat Biec",
+     "Novels"
+    ],
+    [
+     "Norwegian Wood",
+     "Novels"
+    ],
+    [
+     "The Alchemist",
+     "Novels"
+    ],
+    [
+     "Galaxy A55",
+     "Phones"
+    ],
+    [
+     "Pixel 8a",
+     "Phones"
+    ],
+    [
+     "Redmi Note 13",
+     "Phones"
+    ],
+    [
+     "iPhone 15",
+     "Phones"
+    ],
+    [
+     "Clean Code",
+     "Tech Books"
+    ],
+    [
+     "Designing Data-Intensive Applications",
+     "Tech Books"
+    ],
+    [
+     "Hands-On Machine Learning",
+     "Tech Books"
+    ],
+    [
+     "Python Crash Course",
+     "Tech Books"
+    ],
+    [
+     "SQL for Data Analysis",
+     "Tech Books"
+    ],
+    [
+     "Ao Dai Silk",
+     "Women"
+    ],
+    [
+     "Canvas Tote Bag",
+     "Women"
+    ],
+    [
+     "Summer Dress",
+     "Women"
+    ]
+   ]
+  },
+  "ordered": true
+ },
+ "customers_without_orders": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "customer_id",
+    "first_name",
+    "signup_date"
+   ],
+   "index_names": [
+    null
+   ],
+   "index": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "rows": [
+    [
+     2,
+     "Khanh",
+     "2024-04-01T00:00:00"
+    ],
+    [
+     7,
+     "Bao",
+     "2024-04-10T00:00:00"
+    ],
+    [
+     19,
+     "Hoa",
+     "2024-08-08T00:00:00"
+    ],
+    [
+     33,
+     "Long",
+     "2025-11-03T00:00:00"
+    ],
+    [
+     41,
+     "Quan",
+     "2025-05-15T00:00:00"
+    ],
+    [
+     48,
+     "Hieu",
+     "2024-08-04T00:00:00"
+    ],
+    [
+     50,
+     "An",
+     "2024-05-21T00:00:00"
+    ],
+    [
+     58,
+     "Ha",
+     "2024-04-03T00:00:00"
+    ]
+   ]
+  },
+  "ordered": true
+ },
+ "revenue_by_region": {
+  "value": {
+   "__type__": "Series",
+   "name": "amount",
+   "index": [
+    "North",
+    "South",
+    "Central"
+   ],
+   "values": [
+    1318859000,
+    902704750,
+    803314500
+   ]
+  },
+  "ordered": true
+ },
+ "fan_out_demo": {
+  "value": {
+   "__type__": "dict",
+   "items": [
+    [
+     "correct",
+     3024878250
+    ],
+    [
+     "inflated",
+     7739622250
+    ]
+   ]
+  },
+  "ordered": true
+ }
+}

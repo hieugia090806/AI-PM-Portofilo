@@ -1,0 +1,15 @@
+category_id,name,parent_id
+1,Electronics,
+2,Home,
+3,Books,
+4,Fashion,
+5,Phones,1.0
+6,Laptops,1.0
+7,Accessories,1.0
+8,Kitchen,2.0
+9,Furniture,2.0
+10,Tech Books,3.0
+11,Novels,3.0
+12,Men,4.0
+13,Women,4.0
+14,Gaming Accessories,7.0

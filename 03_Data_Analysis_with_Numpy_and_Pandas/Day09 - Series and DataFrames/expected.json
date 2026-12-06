@@ -1,0 +1,91 @@
+{
+ "with_stock_value": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "product",
+    "price",
+    "stock",
+    "stock_value"
+   ],
+   "index_names": [
+    null
+   ],
+   "index": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "rows": [
+    [
+     "Wireless Mouse",
+     290000,
+     120,
+     34800000
+    ],
+    [
+     "Rice Cooker",
+     1290000,
+     35,
+     45150000
+    ],
+    [
+     "Clean Code",
+     380000,
+     60,
+     22800000
+    ],
+    [
+     "Air Fryer",
+     2190000,
+     18,
+     39420000
+    ]
+   ]
+  },
+  "ordered": true
+ },
+ "most_valuable_first": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "product",
+    "price",
+    "stock"
+   ],
+   "index_names": [
+    null
+   ],
+   "index": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "rows": [
+    [
+     "Rice Cooker",
+     1290000,
+     35
+    ],
+    [
+     "Air Fryer",
+     2190000,
+     18
+    ],
+    [
+     "Wireless Mouse",
+     290000,
+     120
+    ],
+    [
+     "Clean Code",
+     380000,
+     60
+    ]
+   ]
+  },
+  "ordered": true
+ }
+}

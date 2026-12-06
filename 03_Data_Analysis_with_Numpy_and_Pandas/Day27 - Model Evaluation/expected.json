@@ -1,0 +1,133 @@
+{
+ "confusion_matrix": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "0",
+    "1"
+   ],
+   "index_names": [
+    "actual"
+   ],
+   "index": [
+    0,
+    1
+   ],
+   "rows": [
+    [
+     29,
+     4
+    ],
+    [
+     5,
+     22
+    ]
+   ]
+  },
+  "ordered": true
+ },
+ "threshold_table": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "precision",
+    "recall",
+    "f1"
+   ],
+   "index_names": [
+    "threshold"
+   ],
+   "index": [
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7
+   ],
+   "rows": [
+    [
+     0.587,
+     1.0,
+     0.74
+    ],
+    [
+     0.694,
+     0.926,
+     0.794
+    ],
+    [
+     0.846,
+     0.815,
+     0.83
+    ],
+    [
+     0.955,
+     0.778,
+     0.857
+    ],
+    [
+     0.938,
+     0.556,
+     0.698
+    ]
+   ]
+  },
+  "ordered": true
+ },
+ "best_threshold": {
+  "value": 0.55,
+  "ordered": true
+ },
+ "auc": {
+  "value": 0.929,
+  "ordered": true
+ },
+ "calibration": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "customers",
+    "avg_score",
+    "churn_rate"
+   ],
+   "index_names": [
+    "bin"
+   ],
+   "index": [
+    "(-0.001, 0.2]",
+    "(0.2, 0.4]",
+    "(0.4, 0.6]",
+    "(0.6, 0.8]",
+    "(0.8, 1.0]"
+   ],
+   "rows": [
+    [
+     7,
+     0.139,
+     0.0
+    ],
+    [
+     17,
+     0.299,
+     0.118
+    ],
+    [
+     14,
+     0.468,
+     0.286
+    ],
+    [
+     12,
+     0.692,
+     1.0
+    ],
+    [
+     10,
+     0.918,
+     0.9
+    ]
+   ]
+  },
+  "ordered": true
+ }
+}

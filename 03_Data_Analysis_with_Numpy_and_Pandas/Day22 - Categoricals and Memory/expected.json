@@ -1,0 +1,54 @@
+{
+ "not_yet_delivered": {
+  "value": {
+   "__type__": "Series",
+   "name": "order_id",
+   "index": [
+    44,
+    48,
+    55,
+    59,
+    136,
+    146,
+    165,
+    167,
+    183,
+    250
+   ],
+   "values": [
+    45,
+    49,
+    56,
+    60,
+    137,
+    147,
+    166,
+    168,
+    184,
+    251
+   ]
+  },
+  "ordered": true
+ },
+ "status_counts_all": {
+  "value": {
+   "__type__": "Series",
+   "name": "count",
+   "index": [
+    "pending",
+    "shipped",
+    "delivered",
+    "returned",
+    "cancelled"
+   ],
+   "values": [
+    5,
+    5,
+    237,
+    0,
+    27
+   ]
+  },
+  "ordered": true
+ }
+}

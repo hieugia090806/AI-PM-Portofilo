@@ -1,0 +1,437 @@
+{
+ "monthly_channel_pivot": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "app",
+    "store",
+    "web"
+   ],
+   "index_names": [
+    "month"
+   ],
+   "index": [
+    "2025-01",
+    "2025-02",
+    "2025-03",
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06"
+   ],
+   "rows": [
+    [
+     2,
+     0,
+     3
+    ],
+    [
+     3,
+     4,
+     0
+    ],
+    [
+     5,
+     2,
+     6
+    ],
+    [
+     2,
+     7,
+     2
+    ],
+    [
+     15,
+     2,
+     5
+    ],
+    [
+     7,
+     2,
+     6
+    ],
+    [
+     8,
+     4,
+     6
+    ],
+    [
+     8,
+     1,
+     6
+    ],
+    [
+     4,
+     3,
+     4
+    ],
+    [
+     3,
+     3,
+     5
+    ],
+    [
+     6,
+     1,
+     9
+    ],
+    [
+     5,
+     1,
+     6
+    ],
+    [
+     11,
+     5,
+     11
+    ],
+    [
+     9,
+     4,
+     9
+    ],
+    [
+     10,
+     4,
+     16
+    ],
+    [
+     7,
+     3,
+     8
+    ],
+    [
+     5,
+     5,
+     10
+    ],
+    [
+     8,
+     9,
+     10
+    ]
+   ]
+  },
+  "ordered": true
+ },
+ "pivot_to_long_head": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "month",
+    "channel",
+    "orders"
+   ],
+   "index_names": [
+    null
+   ],
+   "index": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "rows": [
+    [
+     "2025-01",
+     "app",
+     2
+    ],
+    [
+     "2025-01",
+     "store",
+     0
+    ],
+    [
+     "2025-01",
+     "web",
+     3
+    ],
+    [
+     "2025-02",
+     "app",
+     3
+    ],
+    [
+     "2025-02",
+     "store",
+     4
+    ],
+    [
+     "2025-02",
+     "web",
+     0
+    ],
+    [
+     "2025-03",
+     "app",
+     5
+    ],
+    [
+     "2025-03",
+     "store",
+     2
+    ],
+    [
+     "2025-03",
+     "web",
+     6
+    ]
+   ]
+  },
+  "ordered": true
+ },
+ "status_by_channel_pct": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "cancelled",
+    "delivered",
+    "pending",
+    "returned",
+    "shipped"
+   ],
+   "index_names": [
+    "channel"
+   ],
+   "index": [
+    "app",
+    "store",
+    "web"
+   ],
+   "rows": [
+    [
+     6.8,
+     84.7,
+     1.7,
+     6.8,
+     0.0
+    ],
+    [
+     10.0,
+     70.0,
+     3.3,
+     11.7,
+     5.0
+    ],
+    [
+     10.7,
+     77.9,
+     0.8,
+     9.0,
+     1.6
+    ]
+   ]
+  },
+  "ordered": true
+ },
+ "region_method_revenue": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "bank_transfer",
+    "card",
+    "cod",
+    "momo",
+    "All"
+   ],
+   "index_names": [
+    "region"
+   ],
+   "index": [
+    "Central",
+    "North",
+    "South",
+    "All"
+   ],
+   "rows": [
+    [
+     167976500,
+     176421000,
+     94176500,
+     364740500,
+     803314500
+    ],
+    [
+     102152500,
+     592315250,
+     304214750,
+     320176500,
+     1318859000
+    ],
+    [
+     122989500,
+     260110250,
+     239542500,
+     280062500,
+     902704750
+    ],
+    [
+     393118500,
+     1028846500,
+     637933750,
+     964979500,
+     3024878250
+    ]
+   ]
+  },
+  "ordered": true
+ },
+ "wide_to_long": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "student",
+    "unit",
+    "score"
+   ],
+   "index_names": [
+    null
+   ],
+   "index": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "rows": [
+    [
+     "An",
+     "COS10009",
+     78.0
+    ],
+    [
+     "An",
+     "COS30082",
+     92.0
+    ],
+    [
+     "An",
+     "INF10025",
+     85.0
+    ],
+    [
+     "Binh",
+     "COS10009",
+     64.0
+    ],
+    [
+     "Binh",
+     "COS30082",
+     58.0
+    ],
+    [
+     "Chau",
+     "COS30082",
+     71.0
+    ],
+    [
+     "Chau",
+     "INF10025",
+     90.0
+    ]
+   ]
+  },
+  "ordered": true
+ },
+ "stacked_counts": {
+  "value": {
+   "__type__": "Series",
+   "name": null,
+   "index": [
+    [
+     "app",
+     "cancelled"
+    ],
+    [
+     "app",
+     "delivered"
+    ],
+    [
+     "app",
+     "pending"
+    ],
+    [
+     "app",
+     "returned"
+    ],
+    [
+     "store",
+     "cancelled"
+    ],
+    [
+     "store",
+     "delivered"
+    ],
+    [
+     "store",
+     "pending"
+    ],
+    [
+     "store",
+     "returned"
+    ],
+    [
+     "store",
+     "shipped"
+    ],
+    [
+     "web",
+     "cancelled"
+    ],
+    [
+     "web",
+     "delivered"
+    ],
+    [
+     "web",
+     "pending"
+    ],
+    [
+     "web",
+     "returned"
+    ],
+    [
+     "web",
+     "shipped"
+    ]
+   ],
+   "values": [
+    8,
+    100,
+    2,
+    8,
+    6,
+    42,
+    2,
+    7,
+    3,
+    13,
+    95,
+    1,
+    11,
+    2
+   ]
+  },
+  "ordered": true
+ }
+}

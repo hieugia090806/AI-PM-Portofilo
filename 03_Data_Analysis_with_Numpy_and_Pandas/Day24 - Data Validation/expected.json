@@ -1,0 +1,74 @@
+{
+ "broken_report": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "check",
+    "passed",
+    "failed_rows"
+   ],
+   "index_names": [
+    null
+   ],
+   "index": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "rows": [
+    [
+     "columns present: order_id, customer_id, order_date, status, channel",
+     true,
+     0
+    ],
+    [
+     "order_id is unique",
+     false,
+     2
+    ],
+    [
+     "customer_id not null",
+     true,
+     0
+    ],
+    [
+     "status in allowed values",
+     false,
+     1
+    ],
+    [
+     "channel in allowed values",
+     false,
+     1
+    ],
+    [
+     "shipping_fee in [0, 50000]",
+     false,
+     1
+    ],
+    [
+     "customer_id exists in parent.customer_id",
+     false,
+     1
+    ],
+    [
+     "employee_id exists in parent.employee_id",
+     true,
+     0
+    ],
+    [
+     "order_date not after 2026-06-30",
+     false,
+     1
+    ]
+   ]
+  },
+  "ordered": true
+ }
+}

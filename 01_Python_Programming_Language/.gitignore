@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+*.pyc
+*.egg-info/
+build/
+
+# files the projects create when you run them
+*.db
+*.bak
+habits.json
+Day11*/data/
+Day20*/data/report.txt

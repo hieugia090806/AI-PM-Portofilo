@@ -1,0 +1,7 @@
+amount,category,note
+45000,food,Banh mi
+120000,transport,Grab to campus
+abc,food,broken row: amount is not a number
+80000,food,Pho with friends
+15000,drinks,Tra da
+-5000,food,broken row: negative amount

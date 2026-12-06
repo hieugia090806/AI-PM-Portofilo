@@ -1,0 +1,110 @@
+{
+ "q1_customer_counts": {
+  "columns": [
+   "total_customers",
+   "with_email",
+   "with_phone"
+  ],
+  "rows": [
+   [
+    60,
+    56,
+    55
+   ]
+  ],
+  "ordered": false
+ },
+ "q2_price_stats": {
+  "columns": [
+   "min_price",
+   "max_price",
+   "avg_price"
+  ],
+  "rows": [
+   [
+    95000,
+    27990000,
+    4194167.0
+   ]
+  ],
+  "ordered": false
+ },
+ "q3_total_revenue": {
+  "columns": [
+   "total_revenue",
+   "payment_count"
+  ],
+  "rows": [
+   [
+    3024878250,
+    271
+   ]
+  ],
+  "ordered": false
+ },
+ "q4_distinct_buyers": {
+  "columns": [
+   "buyers"
+  ],
+  "rows": [
+   [
+    52
+   ]
+  ],
+  "ordered": false
+ },
+ "q5_delivered_2025": {
+  "columns": [
+   "delivered_2025"
+  ],
+  "rows": [
+   [
+    124
+   ]
+  ],
+  "ordered": false
+ },
+ "q6_review_summary": {
+  "columns": [
+   "avg_rating",
+   "review_count",
+   "five_star"
+  ],
+  "rows": [
+   [
+    4.05,
+    150,
+    63
+   ]
+  ],
+  "ordered": false
+ },
+ "q7_sales_volume": {
+  "columns": [
+   "units_sold",
+   "gross_sales"
+  ],
+  "rows": [
+   [
+    855,
+    3404848250.0
+   ]
+  ],
+  "ordered": false
+ },
+ "q8_sales_rep_salaries": {
+  "columns": [
+   "reps",
+   "avg_salary",
+   "salary_range"
+  ],
+  "rows": [
+   [
+    7,
+    15642857.0,
+    4500000
+   ]
+  ],
+  "ordered": false
+ }
+}

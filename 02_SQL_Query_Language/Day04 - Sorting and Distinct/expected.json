@@ -1,0 +1,804 @@
+{
+ "q1_price_high_to_low": {
+  "columns": [
+   "name",
+   "price"
+  ],
+  "rows": [
+   [
+    "MacBook Air M3",
+    27990000
+   ],
+   [
+    "iPhone 15",
+    19990000
+   ],
+   [
+    "ThinkPad E14",
+    18500000
+   ],
+   [
+    "Aspire 7",
+    16990000
+   ],
+   [
+    "Vivobook 15",
+    12490000
+   ],
+   [
+    "Pixel 8a",
+    11990000
+   ],
+   [
+    "Galaxy A55",
+    9490000
+   ],
+   [
+    "Redmi Note 13",
+    4890000
+   ],
+   [
+    "Noise Cancelling Headphones",
+    3990000
+   ],
+   [
+    "Ergonomic Chair",
+    3890000
+   ],
+   [
+    "Study Desk",
+    2490000
+   ],
+   [
+    "Air Fryer",
+    2190000
+   ],
+   [
+    "Ao Dai Silk",
+    1800000
+   ],
+   [
+    "Bookshelf",
+    1690000
+   ],
+   [
+    "Mechanical Keyboard",
+    1490000
+   ],
+   [
+    "Running Shoes",
+    1350000
+   ],
+   [
+    "Rice Cooker",
+    1290000
+   ],
+   [
+    "Gaming Headset",
+    1190000
+   ],
+   [
+    "Hands-On Machine Learning",
+    790000
+   ],
+   [
+    "Designing Data-Intensive Applications",
+    690000
+   ],
+   [
+    "Power Bank 20000mAh",
+    690000
+   ],
+   [
+    "Summer Dress",
+    650000
+   ],
+   [
+    "Chef Knife",
+    590000
+   ],
+   [
+    "Chino Pants",
+    520000
+   ],
+   [
+    "Linen Shirt",
+    450000
+   ],
+   [
+    "SQL for Data Analysis",
+    450000
+   ],
+   [
+    "USB-C Charger 65W",
+    450000
+   ],
+   [
+    "Python Crash Course",
+    420000
+   ],
+   [
+    "Clean Code",
+    380000
+   ],
+   [
+    "Wireless Mouse",
+    290000
+   ],
+   [
+    "Canvas Tote Bag",
+    220000
+   ],
+   [
+    "Norwegian Wood",
+    185000
+   ],
+   [
+    "The Alchemist",
+    160000
+   ],
+   [
+    "Coffee Phin Set",
+    150000
+   ],
+   [
+    "Mat Biec",
+    110000
+   ],
+   [
+    "De Men Phieu Luu Ky",
+    95000
+   ]
+  ],
+  "ordered": true
+ },
+ "q2_top3_expensive": {
+  "columns": [
+   "name",
+   "price"
+  ],
+  "rows": [
+   [
+    "MacBook Air M3",
+    27990000
+   ],
+   [
+    "iPhone 15",
+    19990000
+   ],
+   [
+    "ThinkPad E14",
+    18500000
+   ]
+  ],
+  "ordered": true
+ },
+ "q3_customer_directory": {
+  "columns": [
+   "last_name",
+   "first_name"
+  ],
+  "rows": [
+   [
+    "Bui",
+    "Bao"
+   ],
+   [
+    "Bui",
+    "Huy"
+   ],
+   [
+    "Bui",
+    "Khanh"
+   ],
+   [
+    "Bui",
+    "Ngoc"
+   ],
+   [
+    "Bui",
+    "Quynh"
+   ],
+   [
+    "Bui",
+    "Tuan"
+   ],
+   [
+    "Bui",
+    "Vy"
+   ],
+   [
+    "Dang",
+    "An"
+   ],
+   [
+    "Dang",
+    "Minh"
+   ],
+   [
+    "Dang",
+    "Nam"
+   ],
+   [
+    "Dang",
+    "Ngoc"
+   ],
+   [
+    "Dang",
+    "Tam"
+   ],
+   [
+    "Do",
+    "An"
+   ],
+   [
+    "Do",
+    "Giang"
+   ],
+   [
+    "Do",
+    "Mai"
+   ],
+   [
+    "Do",
+    "Son"
+   ],
+   [
+    "Do",
+    "Tam"
+   ],
+   [
+    "Do",
+    "Viet"
+   ],
+   [
+    "Do",
+    "Vy"
+   ],
+   [
+    "Ho",
+    "Giang"
+   ],
+   [
+    "Ho",
+    "Hoa"
+   ],
+   [
+    "Ho",
+    "Long"
+   ],
+   [
+    "Ho",
+    "Minh"
+   ],
+   [
+    "Ho",
+    "Tuan"
+   ],
+   [
+    "Ho",
+    "Yen"
+   ],
+   [
+    "Hoang",
+    "An"
+   ],
+   [
+    "Hoang",
+    "Tam"
+   ],
+   [
+    "Hoang",
+    "Yen"
+   ],
+   [
+    "Le",
+    "Ha"
+   ],
+   [
+    "Le",
+    "Linh"
+   ],
+   [
+    "Le",
+    "Minh"
+   ],
+   [
+    "Le",
+    "Phuc"
+   ],
+   [
+    "Le",
+    "Thao"
+   ],
+   [
+    "Nguyen",
+    "Ha"
+   ],
+   [
+    "Nguyen",
+    "Hieu"
+   ],
+   [
+    "Nguyen",
+    "Hoa"
+   ],
+   [
+    "Nguyen",
+    "Quan"
+   ],
+   [
+    "Nguyen",
+    "Tam"
+   ],
+   [
+    "Nguyen",
+    "Viet"
+   ],
+   [
+    "Pham",
+    "Huy"
+   ],
+   [
+    "Pham",
+    "Quynh"
+   ],
+   [
+    "Pham",
+    "Thao"
+   ],
+   [
+    "Pham",
+    "Trang"
+   ],
+   [
+    "Tran",
+    "Chau"
+   ],
+   [
+    "Tran",
+    "Dung"
+   ],
+   [
+    "Tran",
+    "Giang"
+   ],
+   [
+    "Tran",
+    "Giang"
+   ],
+   [
+    "Tran",
+    "Khanh"
+   ],
+   [
+    "Tran",
+    "Tam"
+   ],
+   [
+    "Tran",
+    "Tuan"
+   ],
+   [
+    "Tran",
+    "Viet"
+   ],
+   [
+    "Vo",
+    "Dung"
+   ],
+   [
+    "Vo",
+    "Dung"
+   ],
+   [
+    "Vo",
+    "Hieu"
+   ],
+   [
+    "Vo",
+    "Huy"
+   ],
+   [
+    "Vo",
+    "Long"
+   ],
+   [
+    "Vo",
+    "Ngoc"
+   ],
+   [
+    "Vo",
+    "Phuc"
+   ],
+   [
+    "Vo",
+    "Phuc"
+   ],
+   [
+    "Vo",
+    "Yen"
+   ]
+  ],
+  "ordered": true
+ },
+ "q4_order_statuses": {
+  "columns": [
+   "status"
+  ],
+  "rows": [
+   [
+    "cancelled"
+   ],
+   [
+    "delivered"
+   ],
+   [
+    "pending"
+   ],
+   [
+    "returned"
+   ],
+   [
+    "shipped"
+   ]
+  ],
+  "ordered": true
+ },
+ "q5_customer_cities": {
+  "columns": [
+   "city_id"
+  ],
+  "rows": [
+   [
+    1
+   ],
+   [
+    2
+   ],
+   [
+    3
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    6
+   ],
+   [
+    7
+   ]
+  ],
+  "ordered": true
+ },
+ "q6_products_page_2": {
+  "columns": [
+   "product_id",
+   "name"
+  ],
+  "rows": [
+   [
+    11,
+    "Noise Cancelling Headphones"
+   ],
+   [
+    12,
+    "Power Bank 20000mAh"
+   ],
+   [
+    13,
+    "Mechanical Keyboard"
+   ],
+   [
+    14,
+    "Gaming Headset"
+   ],
+   [
+    15,
+    "Rice Cooker"
+   ],
+   [
+    16,
+    "Air Fryer"
+   ],
+   [
+    17,
+    "Coffee Phin Set"
+   ],
+   [
+    18,
+    "Chef Knife"
+   ],
+   [
+    19,
+    "Study Desk"
+   ],
+   [
+    20,
+    "Ergonomic Chair"
+   ]
+  ],
+  "ordered": true
+ },
+ "q7_newest_customers": {
+  "columns": [
+   "customer_id",
+   "signup_date"
+  ],
+  "rows": [
+   [
+    11,
+    "2026-02-27"
+   ],
+   [
+    40,
+    "2026-01-19"
+   ],
+   [
+    32,
+    "2026-01-11"
+   ],
+   [
+    17,
+    "2026-01-09"
+   ],
+   [
+    44,
+    "2025-12-10"
+   ]
+  ],
+  "ordered": true
+ },
+ "q8_birth_year_nulls_last": {
+  "columns": [
+   "customer_id",
+   "birth_year"
+  ],
+  "rows": [
+   [
+    11,
+    1971
+   ],
+   [
+    20,
+    1971
+   ],
+   [
+    59,
+    1973
+   ],
+   [
+    53,
+    1974
+   ],
+   [
+    56,
+    1974
+   ],
+   [
+    58,
+    1974
+   ],
+   [
+    3,
+    1975
+   ],
+   [
+    17,
+    1976
+   ],
+   [
+    1,
+    1977
+   ],
+   [
+    48,
+    1977
+   ],
+   [
+    4,
+    1978
+   ],
+   [
+    13,
+    1978
+   ],
+   [
+    60,
+    1980
+   ],
+   [
+    35,
+    1981
+   ],
+   [
+    40,
+    1983
+   ],
+   [
+    24,
+    1984
+   ],
+   [
+    26,
+    1986
+   ],
+   [
+    2,
+    1988
+   ],
+   [
+    10,
+    1989
+   ],
+   [
+    21,
+    1989
+   ],
+   [
+    23,
+    1990
+   ],
+   [
+    15,
+    1991
+   ],
+   [
+    41,
+    1991
+   ],
+   [
+    31,
+    1992
+   ],
+   [
+    28,
+    1994
+   ],
+   [
+    5,
+    1995
+   ],
+   [
+    22,
+    1995
+   ],
+   [
+    19,
+    1997
+   ],
+   [
+    33,
+    1997
+   ],
+   [
+    49,
+    1997
+   ],
+   [
+    12,
+    1999
+   ],
+   [
+    14,
+    1999
+   ],
+   [
+    44,
+    1999
+   ],
+   [
+    52,
+    1999
+   ],
+   [
+    25,
+    2000
+   ],
+   [
+    36,
+    2000
+   ],
+   [
+    32,
+    2001
+   ],
+   [
+    39,
+    2001
+   ],
+   [
+    47,
+    2001
+   ],
+   [
+    54,
+    2001
+   ],
+   [
+    7,
+    2002
+   ],
+   [
+    27,
+    2002
+   ],
+   [
+    29,
+    2002
+   ],
+   [
+    42,
+    2002
+   ],
+   [
+    6,
+    2003
+   ],
+   [
+    51,
+    2003
+   ],
+   [
+    55,
+    2003
+   ],
+   [
+    38,
+    2005
+   ],
+   [
+    43,
+    2005
+   ],
+   [
+    9,
+    2006
+   ],
+   [
+    16,
+    2006
+   ],
+   [
+    34,
+    2006
+   ],
+   [
+    8,
+    null
+   ],
+   [
+    18,
+    null
+   ],
+   [
+    30,
+    null
+   ],
+   [
+    37,
+    null
+   ],
+   [
+    45,
+    null
+   ],
+   [
+    46,
+    null
+   ],
+   [
+    50,
+    null
+   ],
+   [
+    57,
+    null
+   ]
+  ],
+  "ordered": true
+ }
+}

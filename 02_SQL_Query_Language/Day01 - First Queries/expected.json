@@ -1,0 +1,882 @@
+{
+ "q1_all_cities": {
+  "columns": [
+   "city_id",
+   "name",
+   "region"
+  ],
+  "rows": [
+   [
+    1,
+    "Ho Chi Minh City",
+    "South"
+   ],
+   [
+    2,
+    "Ha Noi",
+    "North"
+   ],
+   [
+    3,
+    "Da Nang",
+    "Central"
+   ],
+   [
+    4,
+    "Can Tho",
+    "South"
+   ],
+   [
+    5,
+    "Hai Phong",
+    "North"
+   ],
+   [
+    6,
+    "Hue",
+    "Central"
+   ],
+   [
+    7,
+    "Nha Trang",
+    "Central"
+   ]
+  ],
+  "ordered": false
+ },
+ "q2_product_prices": {
+  "columns": [
+   "name",
+   "price"
+  ],
+  "rows": [
+   [
+    "Galaxy A55",
+    9490000
+   ],
+   [
+    "iPhone 15",
+    19990000
+   ],
+   [
+    "Redmi Note 13",
+    4890000
+   ],
+   [
+    "Pixel 8a",
+    11990000
+   ],
+   [
+    "ThinkPad E14",
+    18500000
+   ],
+   [
+    "MacBook Air M3",
+    27990000
+   ],
+   [
+    "Vivobook 15",
+    12490000
+   ],
+   [
+    "Aspire 7",
+    16990000
+   ],
+   [
+    "USB-C Charger 65W",
+    450000
+   ],
+   [
+    "Wireless Mouse",
+    290000
+   ],
+   [
+    "Noise Cancelling Headphones",
+    3990000
+   ],
+   [
+    "Power Bank 20000mAh",
+    690000
+   ],
+   [
+    "Mechanical Keyboard",
+    1490000
+   ],
+   [
+    "Gaming Headset",
+    1190000
+   ],
+   [
+    "Rice Cooker",
+    1290000
+   ],
+   [
+    "Air Fryer",
+    2190000
+   ],
+   [
+    "Coffee Phin Set",
+    150000
+   ],
+   [
+    "Chef Knife",
+    590000
+   ],
+   [
+    "Study Desk",
+    2490000
+   ],
+   [
+    "Ergonomic Chair",
+    3890000
+   ],
+   [
+    "Bookshelf",
+    1690000
+   ],
+   [
+    "Python Crash Course",
+    420000
+   ],
+   [
+    "Clean Code",
+    380000
+   ],
+   [
+    "Designing Data-Intensive Applications",
+    690000
+   ],
+   [
+    "SQL for Data Analysis",
+    450000
+   ],
+   [
+    "Hands-On Machine Learning",
+    790000
+   ],
+   [
+    "De Men Phieu Luu Ky",
+    95000
+   ],
+   [
+    "Mat Biec",
+    110000
+   ],
+   [
+    "The Alchemist",
+    160000
+   ],
+   [
+    "Norwegian Wood",
+    185000
+   ],
+   [
+    "Linen Shirt",
+    450000
+   ],
+   [
+    "Chino Pants",
+    520000
+   ],
+   [
+    "Running Shoes",
+    1350000
+   ],
+   [
+    "Ao Dai Silk",
+    1800000
+   ],
+   [
+    "Summer Dress",
+    650000
+   ],
+   [
+    "Canvas Tote Bag",
+    220000
+   ]
+  ],
+  "ordered": false
+ },
+ "q3_customer_contacts": {
+  "columns": [
+   "first_name",
+   "last_name",
+   "email"
+  ],
+  "rows": [
+   [
+    "Dung",
+    "Vo",
+    "dung.vo1@gmail.com"
+   ],
+   [
+    "Khanh",
+    "Tran",
+    "khanh.tran2@swin.edu.au"
+   ],
+   [
+    "Khanh",
+    "Bui",
+    "khanh.bui3@outlook.com"
+   ],
+   [
+    "Long",
+    "Ho",
+    "long.ho4@gmail.com"
+   ],
+   [
+    "Viet",
+    "Nguyen",
+    "viet.nguyen5@gmail.com"
+   ],
+   [
+    "Tam",
+    "Hoang",
+    "tam.hoang6@swin.edu.au"
+   ],
+   [
+    "Bao",
+    "Bui",
+    "bao.bui7@yahoo.com"
+   ],
+   [
+    "Huy",
+    "Bui",
+    "huy.bui8@yahoo.com"
+   ],
+   [
+    "Minh",
+    "Ho",
+    "minh.ho9@gmail.com"
+   ],
+   [
+    "Tuan",
+    "Bui",
+    "tuan.bui10@yahoo.com"
+   ],
+   [
+    "Ngoc",
+    "Dang",
+    "ngoc.dang11@yahoo.com"
+   ],
+   [
+    "Ngoc",
+    "Bui",
+    "ngoc.bui12@outlook.com"
+   ],
+   [
+    "Quynh",
+    "Pham",
+    "quynh.pham13@gmail.com"
+   ],
+   [
+    "Son",
+    "Do",
+    "son.do14@yahoo.com"
+   ],
+   [
+    "Nam",
+    "Dang",
+    "nam.dang15@yahoo.com"
+   ],
+   [
+    "Mai",
+    "Do",
+    "mai.do16@yahoo.com"
+   ],
+   [
+    "Trang",
+    "Pham",
+    "trang.pham17@outlook.com"
+   ],
+   [
+    "Ngoc",
+    "Vo",
+    "ngoc.vo18@gmail.com"
+   ],
+   [
+    "Hoa",
+    "Nguyen",
+    "hoa.nguyen19@gmail.com"
+   ],
+   [
+    "Tam",
+    "Tran",
+    "tam.tran20@outlook.com"
+   ],
+   [
+    "Phuc",
+    "Vo",
+    "phuc.vo21@gmail.com"
+   ],
+   [
+    "An",
+    "Dang",
+    "an.dang22@outlook.com"
+   ],
+   [
+    "Yen",
+    "Hoang",
+    "yen.hoang23@yahoo.com"
+   ],
+   [
+    "Giang",
+    "Ho",
+    null
+   ],
+   [
+    "Tam",
+    "Do",
+    "tam.do25@swin.edu.au"
+   ],
+   [
+    "Yen",
+    "Ho",
+    "yen.ho26@yahoo.com"
+   ],
+   [
+    "Giang",
+    "Tran",
+    "giang.tran27@gmail.com"
+   ],
+   [
+    "Dung",
+    "Tran",
+    "dung.tran28@swin.edu.au"
+   ],
+   [
+    "Hieu",
+    "Nguyen",
+    "hieu.nguyen29@swin.edu.au"
+   ],
+   [
+    "Tam",
+    "Nguyen",
+    "tam.nguyen30@gmail.com"
+   ],
+   [
+    "Viet",
+    "Tran",
+    "viet.tran31@outlook.com"
+   ],
+   [
+    "Chau",
+    "Tran",
+    "chau.tran32@gmail.com"
+   ],
+   [
+    "Long",
+    "Vo",
+    "long.vo33@swin.edu.au"
+   ],
+   [
+    "Huy",
+    "Vo",
+    "huy.vo34@outlook.com"
+   ],
+   [
+    "Minh",
+    "Dang",
+    "minh.dang35@outlook.com"
+   ],
+   [
+    "An",
+    "Hoang",
+    "an.hoang36@outlook.com"
+   ],
+   [
+    "Vy",
+    "Bui",
+    "vy.bui37@gmail.com"
+   ],
+   [
+    "Thao",
+    "Pham",
+    "thao.pham38@gmail.com"
+   ],
+   [
+    "Giang",
+    "Tran",
+    null
+   ],
+   [
+    "Yen",
+    "Vo",
+    "yen.vo40@gmail.com"
+   ],
+   [
+    "Quan",
+    "Nguyen",
+    "quan.nguyen41@gmail.com"
+   ],
+   [
+    "Linh",
+    "Le",
+    null
+   ],
+   [
+    "Vy",
+    "Do",
+    "vy.do43@yahoo.com"
+   ],
+   [
+    "Thao",
+    "Le",
+    "thao.le44@yahoo.com"
+   ],
+   [
+    "Ha",
+    "Le",
+    "ha.le45@yahoo.com"
+   ],
+   [
+    "Tam",
+    "Dang",
+    "tam.dang46@outlook.com"
+   ],
+   [
+    "Dung",
+    "Vo",
+    "dung.vo47@outlook.com"
+   ],
+   [
+    "Hieu",
+    "Vo",
+    "hieu.vo48@swin.edu.au"
+   ],
+   [
+    "Tuan",
+    "Tran",
+    "tuan.tran49@yahoo.com"
+   ],
+   [
+    "An",
+    "Do",
+    "an.do50@outlook.com"
+   ],
+   [
+    "Giang",
+    "Do",
+    "giang.do51@outlook.com"
+   ],
+   [
+    "Viet",
+    "Do",
+    "viet.do52@outlook.com"
+   ],
+   [
+    "Quynh",
+    "Bui",
+    "quynh.bui53@yahoo.com"
+   ],
+   [
+    "Tuan",
+    "Ho",
+    "tuan.ho54@outlook.com"
+   ],
+   [
+    "Hoa",
+    "Ho",
+    "hoa.ho55@yahoo.com"
+   ],
+   [
+    "Minh",
+    "Le",
+    "minh.le56@outlook.com"
+   ],
+   [
+    "Phuc",
+    "Le",
+    "phuc.le57@gmail.com"
+   ],
+   [
+    "Ha",
+    "Nguyen",
+    "ha.nguyen58@gmail.com"
+   ],
+   [
+    "Huy",
+    "Pham",
+    null
+   ],
+   [
+    "Phuc",
+    "Vo",
+    "phuc.vo60@swin.edu.au"
+   ]
+  ],
+  "ordered": false
+ },
+ "q4_aliases": {
+  "columns": [
+   "product",
+   "price_vnd"
+  ],
+  "rows": [
+   [
+    "Galaxy A55",
+    9490000
+   ],
+   [
+    "iPhone 15",
+    19990000
+   ],
+   [
+    "Redmi Note 13",
+    4890000
+   ],
+   [
+    "Pixel 8a",
+    11990000
+   ],
+   [
+    "ThinkPad E14",
+    18500000
+   ],
+   [
+    "MacBook Air M3",
+    27990000
+   ],
+   [
+    "Vivobook 15",
+    12490000
+   ],
+   [
+    "Aspire 7",
+    16990000
+   ],
+   [
+    "USB-C Charger 65W",
+    450000
+   ],
+   [
+    "Wireless Mouse",
+    290000
+   ],
+   [
+    "Noise Cancelling Headphones",
+    3990000
+   ],
+   [
+    "Power Bank 20000mAh",
+    690000
+   ],
+   [
+    "Mechanical Keyboard",
+    1490000
+   ],
+   [
+    "Gaming Headset",
+    1190000
+   ],
+   [
+    "Rice Cooker",
+    1290000
+   ],
+   [
+    "Air Fryer",
+    2190000
+   ],
+   [
+    "Coffee Phin Set",
+    150000
+   ],
+   [
+    "Chef Knife",
+    590000
+   ],
+   [
+    "Study Desk",
+    2490000
+   ],
+   [
+    "Ergonomic Chair",
+    3890000
+   ],
+   [
+    "Bookshelf",
+    1690000
+   ],
+   [
+    "Python Crash Course",
+    420000
+   ],
+   [
+    "Clean Code",
+    380000
+   ],
+   [
+    "Designing Data-Intensive Applications",
+    690000
+   ],
+   [
+    "SQL for Data Analysis",
+    450000
+   ],
+   [
+    "Hands-On Machine Learning",
+    790000
+   ],
+   [
+    "De Men Phieu Luu Ky",
+    95000
+   ],
+   [
+    "Mat Biec",
+    110000
+   ],
+   [
+    "The Alchemist",
+    160000
+   ],
+   [
+    "Norwegian Wood",
+    185000
+   ],
+   [
+    "Linen Shirt",
+    450000
+   ],
+   [
+    "Chino Pants",
+    520000
+   ],
+   [
+    "Running Shoes",
+    1350000
+   ],
+   [
+    "Ao Dai Silk",
+    1800000
+   ],
+   [
+    "Summer Dress",
+    650000
+   ],
+   [
+    "Canvas Tote Bag",
+    220000
+   ]
+  ],
+  "ordered": false
+ },
+ "q5_price_in_usd": {
+  "columns": [
+   "name",
+   "price",
+   "price_usd"
+  ],
+  "rows": [
+   [
+    "Galaxy A55",
+    9490000,
+    379.6
+   ],
+   [
+    "iPhone 15",
+    19990000,
+    799.6
+   ],
+   [
+    "Redmi Note 13",
+    4890000,
+    195.6
+   ],
+   [
+    "Pixel 8a",
+    11990000,
+    479.6
+   ],
+   [
+    "ThinkPad E14",
+    18500000,
+    740.0
+   ],
+   [
+    "MacBook Air M3",
+    27990000,
+    1119.6
+   ],
+   [
+    "Vivobook 15",
+    12490000,
+    499.6
+   ],
+   [
+    "Aspire 7",
+    16990000,
+    679.6
+   ],
+   [
+    "USB-C Charger 65W",
+    450000,
+    18.0
+   ],
+   [
+    "Wireless Mouse",
+    290000,
+    11.6
+   ],
+   [
+    "Noise Cancelling Headphones",
+    3990000,
+    159.6
+   ],
+   [
+    "Power Bank 20000mAh",
+    690000,
+    27.6
+   ],
+   [
+    "Mechanical Keyboard",
+    1490000,
+    59.6
+   ],
+   [
+    "Gaming Headset",
+    1190000,
+    47.6
+   ],
+   [
+    "Rice Cooker",
+    1290000,
+    51.6
+   ],
+   [
+    "Air Fryer",
+    2190000,
+    87.6
+   ],
+   [
+    "Coffee Phin Set",
+    150000,
+    6.0
+   ],
+   [
+    "Chef Knife",
+    590000,
+    23.6
+   ],
+   [
+    "Study Desk",
+    2490000,
+    99.6
+   ],
+   [
+    "Ergonomic Chair",
+    3890000,
+    155.6
+   ],
+   [
+    "Bookshelf",
+    1690000,
+    67.6
+   ],
+   [
+    "Python Crash Course",
+    420000,
+    16.8
+   ],
+   [
+    "Clean Code",
+    380000,
+    15.2
+   ],
+   [
+    "Designing Data-Intensive Applications",
+    690000,
+    27.6
+   ],
+   [
+    "SQL for Data Analysis",
+    450000,
+    18.0
+   ],
+   [
+    "Hands-On Machine Learning",
+    790000,
+    31.6
+   ],
+   [
+    "De Men Phieu Luu Ky",
+    95000,
+    3.8
+   ],
+   [
+    "Mat Biec",
+    110000,
+    4.4
+   ],
+   [
+    "The Alchemist",
+    160000,
+    6.4
+   ],
+   [
+    "Norwegian Wood",
+    185000,
+    7.4
+   ],
+   [
+    "Linen Shirt",
+    450000,
+    18.0
+   ],
+   [
+    "Chino Pants",
+    520000,
+    20.8
+   ],
+   [
+    "Running Shoes",
+    1350000,
+    54.0
+   ],
+   [
+    "Ao Dai Silk",
+    1800000,
+    72.0
+   ],
+   [
+    "Summer Dress",
+    650000,
+    26.0
+   ],
+   [
+    "Canvas Tote Bag",
+    220000,
+    8.8
+   ]
+  ],
+  "ordered": false
+ },
+ "q6_first_five_employees": {
+  "columns": [
+   "full_name",
+   "title"
+  ],
+  "rows": [
+   [
+    "Tran Quoc Bao",
+    "CEO"
+   ],
+   [
+    "Le Thu Ha",
+    "Head of Sales"
+   ],
+   [
+    "Nguyen Van Khoa",
+    "CTO"
+   ],
+   [
+    "Pham Minh Tri",
+    "Regional Manager"
+   ],
+   [
+    "Hoang Lan Anh",
+    "Regional Manager"
+   ]
+  ],
+  "ordered": false
+ }
+}

@@ -1,0 +1,502 @@
+{
+ "q1_employee_manager": {
+  "columns": [
+   "employee",
+   "manager"
+  ],
+  "rows": [
+   [
+    "Tran Quoc Bao",
+    null
+   ],
+   [
+    "Le Thu Ha",
+    "Tran Quoc Bao"
+   ],
+   [
+    "Nguyen Van Khoa",
+    "Tran Quoc Bao"
+   ],
+   [
+    "Pham Minh Tri",
+    "Le Thu Ha"
+   ],
+   [
+    "Hoang Lan Anh",
+    "Le Thu Ha"
+   ],
+   [
+    "Vo Thanh Tam",
+    "Le Thu Ha"
+   ],
+   [
+    "Dang Ngoc Mai",
+    "Pham Minh Tri"
+   ],
+   [
+    "Bui Duc Huy",
+    "Pham Minh Tri"
+   ],
+   [
+    "Do Thi Yen",
+    "Pham Minh Tri"
+   ],
+   [
+    "Ho Gia Linh",
+    "Hoang Lan Anh"
+   ],
+   [
+    "Nguyen Hai Nam",
+    "Hoang Lan Anh"
+   ],
+   [
+    "Tran My Quynh",
+    "Vo Thanh Tam"
+   ],
+   [
+    "Le Hoang Son",
+    "Vo Thanh Tam"
+   ],
+   [
+    "Pham Thu Trang",
+    "Nguyen Van Khoa"
+   ],
+   [
+    "Vo Minh Quan",
+    "Nguyen Van Khoa"
+   ]
+  ],
+  "ordered": true
+ },
+ "q2_team_sizes": {
+  "columns": [
+   "manager",
+   "direct_reports"
+  ],
+  "rows": [
+   [
+    "Le Thu Ha",
+    3
+   ],
+   [
+    "Pham Minh Tri",
+    3
+   ],
+   [
+    "Hoang Lan Anh",
+    2
+   ],
+   [
+    "Nguyen Van Khoa",
+    2
+   ],
+   [
+    "Tran Quoc Bao",
+    2
+   ],
+   [
+    "Vo Thanh Tam",
+    2
+   ]
+  ],
+  "ordered": true
+ },
+ "q3_salary_gap": {
+  "columns": [
+   "employee",
+   "manager",
+   "salary_gap"
+  ],
+  "rows": [
+   [
+    "Pham Thu Trang",
+    "Nguyen Van Khoa",
+    60000000
+   ],
+   [
+    "Vo Minh Quan",
+    "Nguyen Van Khoa",
+    57000000
+   ],
+   [
+    "Le Thu Ha",
+    "Tran Quoc Bao",
+    45000000
+   ],
+   [
+    "Vo Thanh Tam",
+    "Le Thu Ha",
+    33000000
+   ],
+   [
+    "Nguyen Hai Nam",
+    "Hoang Lan Anh",
+    31000000
+   ]
+  ],
+  "ordered": true
+ },
+ "q4_similar_products": {
+  "columns": [
+   "product_a",
+   "product_b",
+   "price_diff"
+  ],
+  "rows": [
+   [
+    "Clean Code",
+    "SQL for Data Analysis",
+    70000
+   ],
+   [
+    "De Men Phieu Luu Ky",
+    "Mat Biec",
+    15000
+   ],
+   [
+    "De Men Phieu Luu Ky",
+    "Norwegian Wood",
+    90000
+   ],
+   [
+    "De Men Phieu Luu Ky",
+    "The Alchemist",
+    65000
+   ],
+   [
+    "Designing Data-Intensive Applications",
+    "Hands-On Machine Learning",
+    100000
+   ],
+   [
+    "Designing Data-Intensive Applications",
+    "SQL for Data Analysis",
+    240000
+   ],
+   [
+    "Linen Shirt",
+    "Chino Pants",
+    70000
+   ],
+   [
+    "Mat Biec",
+    "Norwegian Wood",
+    75000
+   ],
+   [
+    "Mat Biec",
+    "The Alchemist",
+    50000
+   ],
+   [
+    "Mechanical Keyboard",
+    "Gaming Headset",
+    300000
+   ],
+   [
+    "Python Crash Course",
+    "Clean Code",
+    40000
+   ],
+   [
+    "Python Crash Course",
+    "Designing Data-Intensive Applications",
+    270000
+   ],
+   [
+    "Python Crash Course",
+    "SQL for Data Analysis",
+    30000
+   ],
+   [
+    "The Alchemist",
+    "Norwegian Wood",
+    25000
+   ],
+   [
+    "USB-C Charger 65W",
+    "Power Bank 20000mAh",
+    240000
+   ],
+   [
+    "USB-C Charger 65W",
+    "Wireless Mouse",
+    160000
+   ]
+  ],
+  "ordered": true
+ },
+ "q5_category_tree": {
+  "columns": [
+   "category",
+   "parent"
+  ],
+  "rows": [
+   [
+    "Electronics",
+    null
+   ],
+   [
+    "Home",
+    null
+   ],
+   [
+    "Books",
+    null
+   ],
+   [
+    "Fashion",
+    null
+   ],
+   [
+    "Phones",
+    "Electronics"
+   ],
+   [
+    "Laptops",
+    "Electronics"
+   ],
+   [
+    "Accessories",
+    "Electronics"
+   ],
+   [
+    "Kitchen",
+    "Home"
+   ],
+   [
+    "Furniture",
+    "Home"
+   ],
+   [
+    "Tech Books",
+    "Books"
+   ],
+   [
+    "Novels",
+    "Books"
+   ],
+   [
+    "Men",
+    "Fashion"
+   ],
+   [
+    "Women",
+    "Fashion"
+   ],
+   [
+    "Gaming Accessories",
+    "Accessories"
+   ]
+  ],
+  "ordered": true
+ },
+ "q6_city_channel_grid": {
+  "columns": [
+   "city",
+   "channel"
+  ],
+  "rows": [
+   [
+    "Can Tho",
+    "app"
+   ],
+   [
+    "Can Tho",
+    "store"
+   ],
+   [
+    "Can Tho",
+    "web"
+   ],
+   [
+    "Da Nang",
+    "app"
+   ],
+   [
+    "Da Nang",
+    "store"
+   ],
+   [
+    "Da Nang",
+    "web"
+   ],
+   [
+    "Ha Noi",
+    "app"
+   ],
+   [
+    "Ha Noi",
+    "store"
+   ],
+   [
+    "Ha Noi",
+    "web"
+   ],
+   [
+    "Hai Phong",
+    "app"
+   ],
+   [
+    "Hai Phong",
+    "store"
+   ],
+   [
+    "Hai Phong",
+    "web"
+   ],
+   [
+    "Ho Chi Minh City",
+    "app"
+   ],
+   [
+    "Ho Chi Minh City",
+    "store"
+   ],
+   [
+    "Ho Chi Minh City",
+    "web"
+   ],
+   [
+    "Hue",
+    "app"
+   ],
+   [
+    "Hue",
+    "store"
+   ],
+   [
+    "Hue",
+    "web"
+   ],
+   [
+    "Nha Trang",
+    "app"
+   ],
+   [
+    "Nha Trang",
+    "store"
+   ],
+   [
+    "Nha Trang",
+    "web"
+   ]
+  ],
+  "ordered": true
+ },
+ "q7_city_channel_orders": {
+  "columns": [
+   "city",
+   "channel",
+   "orders"
+  ],
+  "rows": [
+   [
+    "Can Tho",
+    "app",
+    16
+   ],
+   [
+    "Can Tho",
+    "store",
+    6
+   ],
+   [
+    "Can Tho",
+    "web",
+    9
+   ],
+   [
+    "Da Nang",
+    "app",
+    21
+   ],
+   [
+    "Da Nang",
+    "store",
+    11
+   ],
+   [
+    "Da Nang",
+    "web",
+    20
+   ],
+   [
+    "Ha Noi",
+    "app",
+    43
+   ],
+   [
+    "Ha Noi",
+    "store",
+    22
+   ],
+   [
+    "Ha Noi",
+    "web",
+    50
+   ],
+   [
+    "Hai Phong",
+    "app",
+    1
+   ],
+   [
+    "Hai Phong",
+    "store",
+    4
+   ],
+   [
+    "Hai Phong",
+    "web",
+    2
+   ],
+   [
+    "Ho Chi Minh City",
+    "app",
+    33
+   ],
+   [
+    "Ho Chi Minh City",
+    "store",
+    13
+   ],
+   [
+    "Ho Chi Minh City",
+    "web",
+    34
+   ],
+   [
+    "Hue",
+    "app",
+    1
+   ],
+   [
+    "Hue",
+    "store",
+    0
+   ],
+   [
+    "Hue",
+    "web",
+    1
+   ],
+   [
+    "Nha Trang",
+    "app",
+    3
+   ],
+   [
+    "Nha Trang",
+    "store",
+    4
+   ],
+   [
+    "Nha Trang",
+    "web",
+    6
+   ]
+  ],
+  "ordered": true
+ }
+}

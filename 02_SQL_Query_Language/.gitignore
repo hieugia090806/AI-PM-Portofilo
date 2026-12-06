@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+*.db
+
+# created when you run Day 30
+Day30*/output/

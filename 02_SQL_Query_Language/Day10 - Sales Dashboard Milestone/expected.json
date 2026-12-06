@@ -1,0 +1,217 @@
+{
+ "q1_order_kpis": {
+  "columns": [
+   "total_orders",
+   "unique_customers",
+   "cancel_rate_pct"
+  ],
+  "rows": [
+   [
+    300,
+    52,
+    9.0
+   ]
+  ],
+  "ordered": false
+ },
+ "q2_monthly_revenue_2026": {
+  "columns": [
+   "month",
+   "revenue",
+   "avg_payment"
+  ],
+  "rows": [
+   [
+    "2026-01",
+    213198000,
+    8527920.0
+   ],
+   [
+    "2026-02",
+    178786000,
+    9409789.0
+   ],
+   [
+    "2026-03",
+    425384000,
+    14179467.0
+   ],
+   [
+    "2026-04",
+    181135250,
+    10655015.0
+   ],
+   [
+    "2026-05",
+    195924500,
+    9796225.0
+   ],
+   [
+    "2026-06",
+    260609000,
+    13030450.0
+   ]
+  ],
+  "ordered": true
+ },
+ "q3_channel_mix": {
+  "columns": [
+   "channel",
+   "orders",
+   "share_pct"
+  ],
+  "rows": [
+   [
+    "web",
+    122,
+    40.7
+   ],
+   [
+    "app",
+    118,
+    39.3
+   ],
+   [
+    "store",
+    60,
+    20.0
+   ]
+  ],
+  "ordered": true
+ },
+ "q4_top5_products_by_revenue": {
+  "columns": [
+   "product_id",
+   "units",
+   "revenue"
+  ],
+  "rows": [
+   [
+    6,
+    26,
+    698350500.0
+   ],
+   [
+    2,
+    29,
+    550724500.0
+   ],
+   [
+    5,
+    28,
+    484700000.0
+   ],
+   [
+    7,
+    29,
+    357214000.0
+   ],
+   [
+    4,
+    28,
+    327327000.0
+   ]
+  ],
+  "ordered": true
+ },
+ "q5_rating_distribution": {
+  "columns": [
+   "rating",
+   "reviews",
+   "pct"
+  ],
+  "rows": [
+   [
+    5,
+    63,
+    42.0
+   ],
+   [
+    4,
+    52,
+    34.7
+   ],
+   [
+    3,
+    21,
+    14.0
+   ],
+   [
+    2,
+    7,
+    4.7
+   ],
+   [
+    1,
+    7,
+    4.7
+   ]
+  ],
+  "ordered": true
+ },
+ "q6_quarterly_orders": {
+  "columns": [
+   "year",
+   "quarter",
+   "orders"
+  ],
+  "rows": [
+   [
+    2025,
+    1,
+    22
+   ],
+   [
+    2025,
+    2,
+    46
+   ],
+   [
+    2025,
+    3,
+    36
+   ],
+   [
+    2025,
+    4,
+    36
+   ],
+   [
+    2026,
+    1,
+    74
+   ],
+   [
+    2026,
+    2,
+    59
+   ]
+  ],
+  "ordered": true
+ },
+ "q7_price_band_summary": {
+  "columns": [
+   "price_band",
+   "products",
+   "avg_price"
+  ],
+  "rows": [
+   [
+    "budget",
+    18,
+    405000.0
+   ],
+   [
+    "mid-range",
+    12,
+    2979167.0
+   ],
+   [
+    "premium",
+    6,
+    17991667.0
+   ]
+  ],
+  "ordered": true
+ }
+}

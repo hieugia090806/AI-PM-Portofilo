@@ -1,0 +1,855 @@
+{
+ "q1_customer_360": {
+  "columns": [
+   "customer_id",
+   "full_name",
+   "city",
+   "valid_orders",
+   "total_spent",
+   "avg_rating_given",
+   "last_order_date"
+  ],
+  "rows": [
+   [
+    11,
+    "Ngoc Dang",
+    "Da Nang",
+    20,
+    333011500,
+    3.57,
+    "2026-06-29"
+   ],
+   [
+    25,
+    "Tam Do",
+    "Ha Noi",
+    12,
+    261526500,
+    3.71,
+    "2026-05-10"
+   ],
+   [
+    60,
+    "Phuc Vo",
+    "Can Tho",
+    14,
+    196545500,
+    3.67,
+    "2026-03-22"
+   ],
+   [
+    46,
+    "Tam Dang",
+    "Ha Noi",
+    10,
+    193854000,
+    4.0,
+    "2026-06-06"
+   ],
+   [
+    45,
+    "Ha Le",
+    "Ha Noi",
+    12,
+    141876750,
+    3.67,
+    "2026-06-10"
+   ],
+   [
+    3,
+    "Khanh Bui",
+    "Can Tho",
+    8,
+    136463500,
+    4.0,
+    "2026-06-17"
+   ],
+   [
+    14,
+    "Son Do",
+    "Ha Noi",
+    18,
+    133812500,
+    4.27,
+    "2026-05-22"
+   ],
+   [
+    15,
+    "Nam Dang",
+    "Ho Chi Minh City",
+    12,
+    104264000,
+    4.8,
+    "2026-04-25"
+   ],
+   [
+    12,
+    "Ngoc Bui",
+    "Ha Noi",
+    4,
+    94084500,
+    4.5,
+    "2026-04-13"
+   ],
+   [
+    52,
+    "Viet Do",
+    "Ha Noi",
+    8,
+    93321500,
+    4.57,
+    "2026-06-18"
+   ],
+   [
+    49,
+    "Tuan Tran",
+    "Ho Chi Minh City",
+    4,
+    84739000,
+    4.5,
+    "2026-04-13"
+   ],
+   [
+    35,
+    "Minh Dang",
+    "Da Nang",
+    2,
+    77498000,
+    3.5,
+    "2026-02-18"
+   ],
+   [
+    9,
+    "Minh Ho",
+    "Ho Chi Minh City",
+    14,
+    76953500,
+    4.0,
+    "2026-05-13"
+   ],
+   [
+    43,
+    "Vy Do",
+    "Da Nang",
+    2,
+    70830500,
+    3.0,
+    "2026-01-03"
+   ],
+   [
+    57,
+    "Phuc Le",
+    "Ha Noi",
+    7,
+    70451000,
+    3.0,
+    "2026-04-21"
+   ],
+   [
+    59,
+    "Huy Pham",
+    "Da Nang",
+    5,
+    68945500,
+    4.25,
+    "2025-10-15"
+   ],
+   [
+    39,
+    "Giang Tran",
+    "Ha Noi",
+    8,
+    66266750,
+    3.5,
+    "2026-05-03"
+   ],
+   [
+    27,
+    "Giang Tran",
+    "Hai Phong",
+    5,
+    64660500,
+    null,
+    "2026-06-20"
+   ],
+   [
+    18,
+    "Ngoc Vo",
+    "Ha Noi",
+    4,
+    63350500,
+    5.0,
+    "2025-12-25"
+   ],
+   [
+    32,
+    "Chau Tran",
+    "Ha Noi",
+    6,
+    53991000,
+    4.0,
+    "2026-06-30"
+   ],
+   [
+    34,
+    "Huy Vo",
+    "Da Nang",
+    5,
+    50763000,
+    1.0,
+    "2025-09-18"
+   ],
+   [
+    53,
+    "Quynh Bui",
+    "Ho Chi Minh City",
+    4,
+    49204500,
+    4.67,
+    "2025-07-25"
+   ],
+   [
+    56,
+    "Minh Le",
+    "Ho Chi Minh City",
+    5,
+    46525000,
+    5.0,
+    "2026-04-03"
+   ],
+   [
+    24,
+    "Giang Ho",
+    "Da Nang",
+    4,
+    44486500,
+    4.4,
+    "2026-06-10"
+   ],
+   [
+    16,
+    "Mai Do",
+    "Da Nang",
+    3,
+    38694000,
+    4.0,
+    "2025-12-01"
+   ],
+   [
+    4,
+    "Long Ho",
+    "Ha Noi",
+    5,
+    34693500,
+    3.0,
+    "2026-04-01"
+   ],
+   [
+    20,
+    "Tam Tran",
+    "Ho Chi Minh City",
+    5,
+    32979000,
+    3.75,
+    "2026-03-07"
+   ],
+   [
+    36,
+    "An Hoang",
+    "Da Nang",
+    2,
+    31407500,
+    4.0,
+    "2026-06-24"
+   ],
+   [
+    29,
+    "Hieu Nguyen",
+    "Ho Chi Minh City",
+    6,
+    29683000,
+    3.5,
+    "2025-12-22"
+   ],
+   [
+    26,
+    "Yen Ho",
+    "Ho Chi Minh City",
+    5,
+    28503500,
+    4.0,
+    "2026-02-27"
+   ],
+   [
+    55,
+    "Hoa Ho",
+    "Nha Trang",
+    5,
+    26154000,
+    3.0,
+    "2026-01-18"
+   ],
+   [
+    44,
+    "Thao Le",
+    "Nha Trang",
+    5,
+    24420500,
+    3.0,
+    "2026-06-25"
+   ],
+   [
+    23,
+    "Yen Hoang",
+    "Ho Chi Minh City",
+    5,
+    24394000,
+    4.0,
+    "2026-03-16"
+   ],
+   [
+    31,
+    "Viet Tran",
+    "Can Tho",
+    3,
+    23322500,
+    4.0,
+    "2026-03-17"
+   ],
+   [
+    30,
+    "Tam Nguyen",
+    "Nha Trang",
+    3,
+    21385500,
+    4.0,
+    "2026-01-29"
+   ],
+   [
+    38,
+    "Thao Pham",
+    "Ho Chi Minh City",
+    2,
+    17748000,
+    null,
+    "2025-06-20"
+   ],
+   [
+    1,
+    "Dung Vo",
+    "Ha Noi",
+    2,
+    17181500,
+    4.5,
+    "2025-07-25"
+   ],
+   [
+    8,
+    "Huy Bui",
+    "Ho Chi Minh City",
+    1,
+    15961500,
+    null,
+    "2025-04-02"
+   ],
+   [
+    5,
+    "Viet Nguyen",
+    "Can Tho",
+    3,
+    12693000,
+    5.0,
+    "2026-05-28"
+   ],
+   [
+    40,
+    "Yen Vo",
+    "Ho Chi Minh City",
+    5,
+    12537250,
+    4.5,
+    "2026-05-01"
+   ],
+   [
+    42,
+    "Linh Le",
+    "Ho Chi Minh City",
+    3,
+    10188000,
+    5.0,
+    "2026-01-05"
+   ],
+   [
+    54,
+    "Tuan Ho",
+    "Ha Noi",
+    3,
+    7788000,
+    4.0,
+    "2026-04-30"
+   ],
+   [
+    22,
+    "An Dang",
+    "Da Nang",
+    1,
+    6962500,
+    5.0,
+    "2026-02-28"
+   ],
+   [
+    51,
+    "Giang Do",
+    "Ha Noi",
+    2,
+    6583500,
+    5.0,
+    "2026-04-29"
+   ],
+   [
+    28,
+    "Dung Tran",
+    "Ha Noi",
+    1,
+    6095000,
+    null,
+    "2026-05-16"
+   ],
+   [
+    47,
+    "Dung Vo",
+    "Hue",
+    2,
+    5039500,
+    4.75,
+    "2026-05-24"
+   ],
+   [
+    17,
+    "Trang Pham",
+    "Hai Phong",
+    2,
+    4416000,
+    5.0,
+    "2026-06-29"
+   ],
+   [
+    21,
+    "Phuc Vo",
+    "Ha Noi",
+    1,
+    3010000,
+    null,
+    "2026-01-27"
+   ],
+   [
+    13,
+    "Quynh Pham",
+    "Ha Noi",
+    2,
+    1896000,
+    3.0,
+    "2026-06-22"
+   ],
+   [
+    6,
+    "Tam Hoang",
+    "Da Nang",
+    1,
+    1805000,
+    4.0,
+    "2026-03-24"
+   ],
+   [
+    10,
+    "Tuan Bui",
+    "Da Nang",
+    1,
+    1725000,
+    null,
+    "2025-01-31"
+   ],
+   [
+    37,
+    "Vy Bui",
+    "Da Nang",
+    1,
+    186000,
+    4.0,
+    "2025-05-20"
+   ],
+   [
+    2,
+    "Khanh Tran",
+    "Can Tho",
+    0,
+    0,
+    null,
+    null
+   ],
+   [
+    7,
+    "Bao Bui",
+    "Ha Noi",
+    0,
+    0,
+    null,
+    null
+   ],
+   [
+    19,
+    "Hoa Nguyen",
+    "Ha Noi",
+    0,
+    0,
+    null,
+    null
+   ],
+   [
+    33,
+    "Long Vo",
+    "Can Tho",
+    0,
+    0,
+    null,
+    null
+   ],
+   [
+    41,
+    "Quan Nguyen",
+    "Da Nang",
+    0,
+    0,
+    null,
+    null
+   ],
+   [
+    48,
+    "Hieu Vo",
+    "Ho Chi Minh City",
+    0,
+    0,
+    null,
+    null
+   ],
+   [
+    50,
+    "An Do",
+    "Ha Noi",
+    0,
+    0,
+    null,
+    null
+   ],
+   [
+    58,
+    "Ha Nguyen",
+    "Ho Chi Minh City",
+    0,
+    0,
+    null,
+    null
+   ]
+  ],
+  "ordered": true
+ },
+ "q2_city_leaderboard": {
+  "columns": [
+   "city",
+   "customers",
+   "buyers",
+   "revenue",
+   "revenue_per_customer"
+  ],
+  "rows": [
+   [
+    "Ha Noi",
+    20,
+    17,
+    1249782500,
+    62489125.0
+   ],
+   [
+    "Da Nang",
+    13,
+    12,
+    726315000,
+    55870385.0
+   ],
+   [
+    "Ho Chi Minh City",
+    15,
+    13,
+    533680250,
+    35578683.0
+   ],
+   [
+    "Can Tho",
+    6,
+    4,
+    369024500,
+    61504083.0
+   ],
+   [
+    "Nha Trang",
+    3,
+    3,
+    71960000,
+    23986667.0
+   ],
+   [
+    "Hai Phong",
+    2,
+    2,
+    69076500,
+    34538250.0
+   ],
+   [
+    "Hue",
+    1,
+    1,
+    5039500,
+    5039500.0
+   ]
+  ],
+  "ordered": true
+ },
+ "q3_product_scorecard": {
+  "columns": [
+   "product",
+   "category",
+   "units",
+   "revenue",
+   "avg_rating",
+   "reviews"
+  ],
+  "rows": [
+   [
+    "MacBook Air M3",
+    "Laptops",
+    24,
+    646569000.0,
+    3.83,
+    6
+   ],
+   [
+    "iPhone 15",
+    "Phones",
+    24,
+    462768500.0,
+    4.5,
+    6
+   ],
+   [
+    "ThinkPad E14",
+    "Laptops",
+    26,
+    447700000.0,
+    4.0,
+    4
+   ],
+   [
+    "Pixel 8a",
+    "Phones",
+    26,
+    303347000.0,
+    4.0,
+    5
+   ],
+   [
+    "Vivobook 15",
+    "Laptops",
+    23,
+    282274000.0,
+    3.25,
+    4
+   ],
+   [
+    "Galaxy A55",
+    "Phones",
+    17,
+    154687000.0,
+    5.0,
+    1
+   ],
+   [
+    "Redmi Note 13",
+    "Phones",
+    21,
+    100000500.0,
+    4.67,
+    3
+   ],
+   [
+    "Ergonomic Chair",
+    "Furniture",
+    22,
+    81106500.0,
+    4.6,
+    5
+   ],
+   [
+    "Study Desk",
+    "Furniture",
+    26,
+    61503000.0,
+    4.78,
+    9
+   ],
+   [
+    "Noise Cancelling Headphones",
+    "Accessories",
+    14,
+    51471000.0,
+    3.8,
+    5
+   ]
+  ],
+  "ordered": true
+ },
+ "q4_sales_rep_performance": {
+  "columns": [
+   "sales_rep",
+   "manager",
+   "store_orders",
+   "revenue"
+  ],
+  "rows": [
+   [
+    "Le Hoang Son",
+    "Vo Thanh Tam",
+    8,
+    148820000
+   ],
+   [
+    "Tran My Quynh",
+    "Vo Thanh Tam",
+    7,
+    134975500
+   ],
+   [
+    "Nguyen Hai Nam",
+    "Hoang Lan Anh",
+    12,
+    110152500
+   ],
+   [
+    "Do Thi Yen",
+    "Pham Minh Tri",
+    6,
+    78523500
+   ],
+   [
+    "Ho Gia Linh",
+    "Hoang Lan Anh",
+    11,
+    69968000
+   ],
+   [
+    "Dang Ngoc Mai",
+    "Pham Minh Tri",
+    7,
+    42882500
+   ],
+   [
+    "Bui Duc Huy",
+    "Pham Minh Tri",
+    3,
+    5072500
+   ]
+  ],
+  "ordered": false
+ },
+ "q5_repeat_rate": {
+  "columns": [
+   "buyers",
+   "repeat_buyers",
+   "repeat_rate_pct"
+  ],
+  "rows": [
+   [
+    52,
+    45,
+    86.5
+   ]
+  ],
+  "ordered": false
+ },
+ "q6_dormant_vips": {
+  "columns": [
+   "customer_id",
+   "full_name",
+   "total_spent",
+   "last_order_date"
+  ],
+  "rows": [
+   [
+    35,
+    "Minh Dang",
+    77498000,
+    "2026-02-18"
+   ],
+   [
+    43,
+    "Vy Do",
+    70830500,
+    "2026-01-03"
+   ],
+   [
+    59,
+    "Huy Pham",
+    68945500,
+    "2025-10-15"
+   ],
+   [
+    18,
+    "Ngoc Vo",
+    63350500,
+    "2025-12-25"
+   ],
+   [
+    34,
+    "Huy Vo",
+    50763000,
+    "2025-09-18"
+   ],
+   [
+    53,
+    "Quynh Bui",
+    49204500,
+    "2025-07-25"
+   ],
+   [
+    16,
+    "Mai Do",
+    38694000,
+    "2025-12-01"
+   ],
+   [
+    29,
+    "Hieu Nguyen",
+    29683000,
+    "2025-12-22"
+   ],
+   [
+    26,
+    "Yen Ho",
+    28503500,
+    "2026-02-27"
+   ],
+   [
+    55,
+    "Hoa Ho",
+    26154000,
+    "2026-01-18"
+   ],
+   [
+    30,
+    "Tam Nguyen",
+    21385500,
+    "2026-01-29"
+   ]
+  ],
+  "ordered": true
+ }
+}

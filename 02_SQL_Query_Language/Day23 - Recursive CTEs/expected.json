@@ -1,0 +1,533 @@
+{
+ "q1_numbers": {
+  "columns": [
+   "x"
+  ],
+  "rows": [
+   [
+    1
+   ],
+   [
+    2
+   ],
+   [
+    3
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    6
+   ],
+   [
+    7
+   ],
+   [
+    8
+   ],
+   [
+    9
+   ],
+   [
+    10
+   ]
+  ],
+  "ordered": true
+ },
+ "q2_june_calendar": {
+  "columns": [
+   "day"
+  ],
+  "rows": [
+   [
+    "2026-06-01"
+   ],
+   [
+    "2026-06-02"
+   ],
+   [
+    "2026-06-03"
+   ],
+   [
+    "2026-06-04"
+   ],
+   [
+    "2026-06-05"
+   ],
+   [
+    "2026-06-06"
+   ],
+   [
+    "2026-06-07"
+   ],
+   [
+    "2026-06-08"
+   ],
+   [
+    "2026-06-09"
+   ],
+   [
+    "2026-06-10"
+   ],
+   [
+    "2026-06-11"
+   ],
+   [
+    "2026-06-12"
+   ],
+   [
+    "2026-06-13"
+   ],
+   [
+    "2026-06-14"
+   ],
+   [
+    "2026-06-15"
+   ],
+   [
+    "2026-06-16"
+   ],
+   [
+    "2026-06-17"
+   ],
+   [
+    "2026-06-18"
+   ],
+   [
+    "2026-06-19"
+   ],
+   [
+    "2026-06-20"
+   ],
+   [
+    "2026-06-21"
+   ],
+   [
+    "2026-06-22"
+   ],
+   [
+    "2026-06-23"
+   ],
+   [
+    "2026-06-24"
+   ],
+   [
+    "2026-06-25"
+   ],
+   [
+    "2026-06-26"
+   ],
+   [
+    "2026-06-27"
+   ],
+   [
+    "2026-06-28"
+   ],
+   [
+    "2026-06-29"
+   ],
+   [
+    "2026-06-30"
+   ]
+  ],
+  "ordered": true
+ },
+ "q3_daily_orders_with_zeros": {
+  "columns": [
+   "day",
+   "orders"
+  ],
+  "rows": [
+   [
+    "2026-06-01",
+    1
+   ],
+   [
+    "2026-06-02",
+    1
+   ],
+   [
+    "2026-06-03",
+    0
+   ],
+   [
+    "2026-06-04",
+    0
+   ],
+   [
+    "2026-06-05",
+    0
+   ],
+   [
+    "2026-06-06",
+    2
+   ],
+   [
+    "2026-06-07",
+    0
+   ],
+   [
+    "2026-06-08",
+    1
+   ],
+   [
+    "2026-06-09",
+    0
+   ],
+   [
+    "2026-06-10",
+    2
+   ],
+   [
+    "2026-06-11",
+    0
+   ],
+   [
+    "2026-06-12",
+    2
+   ],
+   [
+    "2026-06-13",
+    0
+   ],
+   [
+    "2026-06-14",
+    2
+   ],
+   [
+    "2026-06-15",
+    2
+   ],
+   [
+    "2026-06-16",
+    0
+   ],
+   [
+    "2026-06-17",
+    1
+   ],
+   [
+    "2026-06-18",
+    1
+   ],
+   [
+    "2026-06-19",
+    2
+   ],
+   [
+    "2026-06-20",
+    1
+   ],
+   [
+    "2026-06-21",
+    1
+   ],
+   [
+    "2026-06-22",
+    2
+   ],
+   [
+    "2026-06-23",
+    0
+   ],
+   [
+    "2026-06-24",
+    1
+   ],
+   [
+    "2026-06-25",
+    1
+   ],
+   [
+    "2026-06-26",
+    0
+   ],
+   [
+    "2026-06-27",
+    1
+   ],
+   [
+    "2026-06-28",
+    0
+   ],
+   [
+    "2026-06-29",
+    2
+   ],
+   [
+    "2026-06-30",
+    1
+   ]
+  ],
+  "ordered": true
+ },
+ "q4_org_chart": {
+  "columns": [
+   "employee_id",
+   "full_name",
+   "level",
+   "path"
+  ],
+  "rows": [
+   [
+    1,
+    "Tran Quoc Bao",
+    1,
+    "Tran Quoc Bao"
+   ],
+   [
+    2,
+    "Le Thu Ha",
+    2,
+    "Tran Quoc Bao > Le Thu Ha"
+   ],
+   [
+    5,
+    "Hoang Lan Anh",
+    3,
+    "Tran Quoc Bao > Le Thu Ha > Hoang Lan Anh"
+   ],
+   [
+    10,
+    "Ho Gia Linh",
+    4,
+    "Tran Quoc Bao > Le Thu Ha > Hoang Lan Anh > Ho Gia Linh"
+   ],
+   [
+    11,
+    "Nguyen Hai Nam",
+    4,
+    "Tran Quoc Bao > Le Thu Ha > Hoang Lan Anh > Nguyen Hai Nam"
+   ],
+   [
+    4,
+    "Pham Minh Tri",
+    3,
+    "Tran Quoc Bao > Le Thu Ha > Pham Minh Tri"
+   ],
+   [
+    8,
+    "Bui Duc Huy",
+    4,
+    "Tran Quoc Bao > Le Thu Ha > Pham Minh Tri > Bui Duc Huy"
+   ],
+   [
+    7,
+    "Dang Ngoc Mai",
+    4,
+    "Tran Quoc Bao > Le Thu Ha > Pham Minh Tri > Dang Ngoc Mai"
+   ],
+   [
+    9,
+    "Do Thi Yen",
+    4,
+    "Tran Quoc Bao > Le Thu Ha > Pham Minh Tri > Do Thi Yen"
+   ],
+   [
+    6,
+    "Vo Thanh Tam",
+    3,
+    "Tran Quoc Bao > Le Thu Ha > Vo Thanh Tam"
+   ],
+   [
+    13,
+    "Le Hoang Son",
+    4,
+    "Tran Quoc Bao > Le Thu Ha > Vo Thanh Tam > Le Hoang Son"
+   ],
+   [
+    12,
+    "Tran My Quynh",
+    4,
+    "Tran Quoc Bao > Le Thu Ha > Vo Thanh Tam > Tran My Quynh"
+   ],
+   [
+    3,
+    "Nguyen Van Khoa",
+    2,
+    "Tran Quoc Bao > Nguyen Van Khoa"
+   ],
+   [
+    14,
+    "Pham Thu Trang",
+    3,
+    "Tran Quoc Bao > Nguyen Van Khoa > Pham Thu Trang"
+   ],
+   [
+    15,
+    "Vo Minh Quan",
+    3,
+    "Tran Quoc Bao > Nguyen Van Khoa > Vo Minh Quan"
+   ]
+  ],
+  "ordered": true
+ },
+ "q5_sales_organisation": {
+  "columns": [
+   "employee_id",
+   "full_name",
+   "title"
+  ],
+  "rows": [
+   [
+    4,
+    "Pham Minh Tri",
+    "Regional Manager"
+   ],
+   [
+    5,
+    "Hoang Lan Anh",
+    "Regional Manager"
+   ],
+   [
+    6,
+    "Vo Thanh Tam",
+    "Regional Manager"
+   ],
+   [
+    7,
+    "Dang Ngoc Mai",
+    "Sales Rep"
+   ],
+   [
+    8,
+    "Bui Duc Huy",
+    "Sales Rep"
+   ],
+   [
+    9,
+    "Do Thi Yen",
+    "Sales Rep"
+   ],
+   [
+    10,
+    "Ho Gia Linh",
+    "Sales Rep"
+   ],
+   [
+    11,
+    "Nguyen Hai Nam",
+    "Sales Rep"
+   ],
+   [
+    12,
+    "Tran My Quynh",
+    "Sales Rep"
+   ],
+   [
+    13,
+    "Le Hoang Son",
+    "Sales Rep"
+   ]
+  ],
+  "ordered": true
+ },
+ "q6_category_paths": {
+  "columns": [
+   "category_id",
+   "depth",
+   "path"
+  ],
+  "rows": [
+   [
+    3,
+    1,
+    "Books"
+   ],
+   [
+    11,
+    2,
+    "Books > Novels"
+   ],
+   [
+    10,
+    2,
+    "Books > Tech Books"
+   ],
+   [
+    1,
+    1,
+    "Electronics"
+   ],
+   [
+    7,
+    2,
+    "Electronics > Accessories"
+   ],
+   [
+    14,
+    3,
+    "Electronics > Accessories > Gaming Accessories"
+   ],
+   [
+    6,
+    2,
+    "Electronics > Laptops"
+   ],
+   [
+    5,
+    2,
+    "Electronics > Phones"
+   ],
+   [
+    4,
+    1,
+    "Fashion"
+   ],
+   [
+    12,
+    2,
+    "Fashion > Men"
+   ],
+   [
+    13,
+    2,
+    "Fashion > Women"
+   ],
+   [
+    2,
+    1,
+    "Home"
+   ],
+   [
+    9,
+    2,
+    "Home > Furniture"
+   ],
+   [
+    8,
+    2,
+    "Home > Kitchen"
+   ]
+  ],
+  "ordered": true
+ },
+ "q7_revenue_by_root_category": {
+  "columns": [
+   "root_category",
+   "revenue"
+  ],
+  "rows": [
+   [
+    "Electronics",
+    2574040500.0
+   ],
+   [
+    "Home",
+    274941500.0
+   ],
+   [
+    "Fashion",
+    109882500.0
+   ],
+   [
+    "Books",
+    64266750.0
+   ]
+  ],
+  "ordered": true
+ }
+}

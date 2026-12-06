@@ -1,0 +1,206 @@
+{
+ "q1_event_fields": {
+  "columns": [
+   "event_id",
+   "event_type",
+   "device",
+   "product_id"
+  ],
+  "rows": [
+   [
+    1,
+    "view",
+    "desktop",
+    14
+   ],
+   [
+    2,
+    "view",
+    "mobile",
+    33
+   ],
+   [
+    3,
+    "add_to_cart",
+    "mobile",
+    33
+   ],
+   [
+    4,
+    "checkout",
+    "mobile",
+    33
+   ],
+   [
+    5,
+    "purchase",
+    "mobile",
+    33
+   ],
+   [
+    6,
+    "view",
+    "desktop",
+    32
+   ],
+   [
+    7,
+    "view",
+    "mobile",
+    17
+   ],
+   [
+    8,
+    "view",
+    "desktop",
+    32
+   ]
+  ],
+  "ordered": true
+ },
+ "q2_traffic_sources": {
+  "columns": [
+   "source",
+   "events",
+   "customers"
+  ],
+  "rows": [
+   [
+    "google",
+    276,
+    55
+   ],
+   [
+    "facebook",
+    250,
+    53
+   ],
+   [
+    "direct",
+    147,
+    40
+   ],
+   [
+    "tiktok",
+    93,
+    34
+   ]
+  ],
+  "ordered": true
+ },
+ "q3_purchase_value_by_device": {
+  "columns": [
+   "device",
+   "purchases",
+   "revenue"
+  ],
+  "rows": [
+   [
+    "mobile",
+    46,
+    233910000
+   ],
+   [
+    "desktop",
+    25,
+    56780000
+   ],
+   [
+    "tablet",
+    7,
+    23870000
+   ]
+  ],
+  "ordered": true
+ },
+ "q4_most_viewed_products": {
+  "columns": [
+   "product",
+   "views"
+  ],
+  "rows": [
+   [
+    "Coffee Phin Set",
+    23
+   ],
+   [
+    "Chino Pants",
+    19
+   ],
+   [
+    "Linen Shirt",
+    19
+   ],
+   [
+    "Chef Knife",
+    18
+   ],
+   [
+    "Designing Data-Intensive Applications",
+    15
+   ]
+  ],
+  "ordered": true
+ },
+ "q5_customer_profile_json": {
+  "columns": [
+   "customer_id",
+   "profile"
+  ],
+  "rows": [
+   [
+    1,
+    "{\"name\":\"Dung Vo\",\"city\":\"Ha Noi\",\"birth_year\":1977}"
+   ],
+   [
+    2,
+    "{\"name\":\"Khanh Tran\",\"city\":\"Can Tho\",\"birth_year\":1988}"
+   ],
+   [
+    3,
+    "{\"name\":\"Khanh Bui\",\"city\":\"Can Tho\",\"birth_year\":1975}"
+   ],
+   [
+    4,
+    "{\"name\":\"Long Ho\",\"city\":\"Ha Noi\",\"birth_year\":1978}"
+   ],
+   [
+    5,
+    "{\"name\":\"Viet Nguyen\",\"city\":\"Can Tho\",\"birth_year\":1995}"
+   ]
+  ],
+  "ordered": true
+ },
+ "q6_products_as_json_array": {
+  "columns": [
+   "category",
+   "products"
+  ],
+  "rows": [
+   [
+    "Laptops",
+    "[\"Aspire 7\",\"MacBook Air M3\",\"ThinkPad E14\",\"Vivobook 15\"]"
+   ],
+   [
+    "Phones",
+    "[\"Galaxy A55\",\"Pixel 8a\",\"Redmi Note 13\",\"iPhone 15\"]"
+   ]
+  ],
+  "ordered": true
+ },
+ "q7_invalid_json_check": {
+  "columns": [
+   "total_events",
+   "valid_json",
+   "missing_source"
+  ],
+  "rows": [
+   [
+    766,
+    766,
+    0
+   ]
+  ],
+  "ordered": false
+ }
+}

@@ -1,0 +1,489 @@
+{
+ "q1_orders_with_customer": {
+  "columns": [
+   "order_id",
+   "order_date",
+   "first_name",
+   "last_name"
+  ],
+  "rows": [
+   [
+    1,
+    "2025-12-16",
+    "Viet",
+    "Nguyen"
+   ],
+   [
+    2,
+    "2026-03-08",
+    "Son",
+    "Do"
+   ],
+   [
+    3,
+    "2026-05-17",
+    "Ngoc",
+    "Dang"
+   ],
+   [
+    4,
+    "2025-12-22",
+    "Hieu",
+    "Nguyen"
+   ],
+   [
+    5,
+    "2025-07-15",
+    "Minh",
+    "Ho"
+   ],
+   [
+    6,
+    "2026-04-27",
+    "Ngoc",
+    "Dang"
+   ],
+   [
+    7,
+    "2025-05-21",
+    "Tam",
+    "Dang"
+   ],
+   [
+    8,
+    "2025-03-19",
+    "Son",
+    "Do"
+   ],
+   [
+    9,
+    "2026-03-29",
+    "Son",
+    "Do"
+   ],
+   [
+    10,
+    "2026-05-31",
+    "Ha",
+    "Le"
+   ]
+  ],
+  "ordered": true
+ },
+ "q2_products_with_category": {
+  "columns": [
+   "product",
+   "category"
+  ],
+  "rows": [
+   [
+    "Noise Cancelling Headphones",
+    "Accessories"
+   ],
+   [
+    "Power Bank 20000mAh",
+    "Accessories"
+   ],
+   [
+    "USB-C Charger 65W",
+    "Accessories"
+   ],
+   [
+    "Wireless Mouse",
+    "Accessories"
+   ],
+   [
+    "Bookshelf",
+    "Furniture"
+   ],
+   [
+    "Ergonomic Chair",
+    "Furniture"
+   ],
+   [
+    "Study Desk",
+    "Furniture"
+   ],
+   [
+    "Gaming Headset",
+    "Gaming Accessories"
+   ],
+   [
+    "Mechanical Keyboard",
+    "Gaming Accessories"
+   ],
+   [
+    "Air Fryer",
+    "Kitchen"
+   ],
+   [
+    "Chef Knife",
+    "Kitchen"
+   ],
+   [
+    "Coffee Phin Set",
+    "Kitchen"
+   ],
+   [
+    "Rice Cooker",
+    "Kitchen"
+   ],
+   [
+    "Aspire 7",
+    "Laptops"
+   ],
+   [
+    "MacBook Air M3",
+    "Laptops"
+   ],
+   [
+    "ThinkPad E14",
+    "Laptops"
+   ],
+   [
+    "Vivobook 15",
+    "Laptops"
+   ],
+   [
+    "Chino Pants",
+    "Men"
+   ],
+   [
+    "Linen Shirt",
+    "Men"
+   ],
+   [
+    "Running Shoes",
+    "Men"
+   ],
+   [
+    "De Men Phieu Luu Ky",
+    "Novels"
+   ],
+   [
+    "Mat Biec",
+    "Novels"
+   ],
+   [
+    "Norwegian Wood",
+    "Novels"
+   ],
+   [
+    "The Alchemist",
+    "Novels"
+   ],
+   [
+    "Galaxy A55",
+    "Phones"
+   ],
+   [
+    "Pixel 8a",
+    "Phones"
+   ],
+   [
+    "Redmi Note 13",
+    "Phones"
+   ],
+   [
+    "iPhone 15",
+    "Phones"
+   ],
+   [
+    "Clean Code",
+    "Tech Books"
+   ],
+   [
+    "Designing Data-Intensive Applications",
+    "Tech Books"
+   ],
+   [
+    "Hands-On Machine Learning",
+    "Tech Books"
+   ],
+   [
+    "Python Crash Course",
+    "Tech Books"
+   ],
+   [
+    "SQL for Data Analysis",
+    "Tech Books"
+   ],
+   [
+    "Ao Dai Silk",
+    "Women"
+   ],
+   [
+    "Canvas Tote Bag",
+    "Women"
+   ],
+   [
+    "Summer Dress",
+    "Women"
+   ]
+  ],
+  "ordered": true
+ },
+ "q3_central_customers": {
+  "columns": [
+   "first_name",
+   "last_name",
+   "city"
+  ],
+  "rows": [
+   [
+    "Tuan",
+    "Bui",
+    "Da Nang"
+   ],
+   [
+    "Vy",
+    "Bui",
+    "Da Nang"
+   ],
+   [
+    "An",
+    "Dang",
+    "Da Nang"
+   ],
+   [
+    "Minh",
+    "Dang",
+    "Da Nang"
+   ],
+   [
+    "Ngoc",
+    "Dang",
+    "Da Nang"
+   ],
+   [
+    "Mai",
+    "Do",
+    "Da Nang"
+   ],
+   [
+    "Vy",
+    "Do",
+    "Da Nang"
+   ],
+   [
+    "Giang",
+    "Ho",
+    "Da Nang"
+   ],
+   [
+    "An",
+    "Hoang",
+    "Da Nang"
+   ],
+   [
+    "Tam",
+    "Hoang",
+    "Da Nang"
+   ],
+   [
+    "Quan",
+    "Nguyen",
+    "Da Nang"
+   ],
+   [
+    "Huy",
+    "Pham",
+    "Da Nang"
+   ],
+   [
+    "Huy",
+    "Vo",
+    "Da Nang"
+   ],
+   [
+    "Dung",
+    "Vo",
+    "Hue"
+   ],
+   [
+    "Hoa",
+    "Ho",
+    "Nha Trang"
+   ],
+   [
+    "Thao",
+    "Le",
+    "Nha Trang"
+   ],
+   [
+    "Tam",
+    "Nguyen",
+    "Nha Trang"
+   ]
+  ],
+  "ordered": true
+ },
+ "q4_order_lines": {
+  "columns": [
+   "order_id",
+   "product",
+   "quantity",
+   "unit_price"
+  ],
+  "rows": [
+   [
+    1,
+    "Air Fryer",
+    1,
+    2190000
+   ],
+   [
+    1,
+    "Summer Dress",
+    2,
+    650000
+   ],
+   [
+    2,
+    "Hands-On Machine Learning",
+    1,
+    790000
+   ],
+   [
+    3,
+    "SQL for Data Analysis",
+    1,
+    450000
+   ]
+  ],
+  "ordered": true
+ },
+ "q5_store_orders_with_rep": {
+  "columns": [
+   "order_id",
+   "order_date",
+   "sales_rep"
+  ],
+  "rows": [
+   [
+    45,
+    "2026-06-20",
+    "Nguyen Hai Nam"
+   ],
+   [
+    56,
+    "2026-06-12",
+    "Dang Ngoc Mai"
+   ],
+   [
+    113,
+    "2026-06-02",
+    "Ho Gia Linh"
+   ],
+   [
+    137,
+    "2026-06-25",
+    "Le Hoang Son"
+   ],
+   [
+    147,
+    "2026-06-29",
+    "Nguyen Hai Nam"
+   ],
+   [
+    166,
+    "2026-06-27",
+    "Tran My Quynh"
+   ],
+   [
+    234,
+    "2026-06-17",
+    "Do Thi Yen"
+   ],
+   [
+    236,
+    "2026-06-22",
+    "Ho Gia Linh"
+   ],
+   [
+    295,
+    "2026-06-06",
+    "Ho Gia Linh"
+   ]
+  ],
+  "ordered": true
+ },
+ "q6_revenue_by_channel": {
+  "columns": [
+   "channel",
+   "payments",
+   "revenue"
+  ],
+  "rows": [
+   [
+    "web",
+    109,
+    1355024000
+   ],
+   [
+    "app",
+    109,
+    1079459750
+   ],
+   [
+    "store",
+    53,
+    590394500
+   ]
+  ],
+  "ordered": true
+ },
+ "q7_one_star_reviews": {
+  "columns": [
+   "product",
+   "rating",
+   "comment",
+   "created_at"
+  ],
+  "rows": [
+   [
+    "Linen Shirt",
+    1,
+    "Great value",
+    "2025-03-08"
+   ],
+   [
+    "Coffee Phin Set",
+    1,
+    "Too expensive",
+    "2025-05-27"
+   ],
+   [
+    "Ao Dai Silk",
+    1,
+    "Stopped working after a month",
+    "2025-06-04"
+   ],
+   [
+    "Linen Shirt",
+    1,
+    null,
+    "2025-06-07"
+   ],
+   [
+    "Designing Data-Intensive Applications",
+    1,
+    "Fast delivery",
+    "2025-09-27"
+   ],
+   [
+    "Vivobook 15",
+    1,
+    "Great value",
+    "2026-03-17"
+   ],
+   [
+    "Designing Data-Intensive Applications",
+    1,
+    "Not bad",
+    "2026-04-06"
+   ]
+  ],
+  "ordered": true
+ }
+}

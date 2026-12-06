@@ -1,0 +1,295 @@
+{
+ "q1_order_details": {
+  "columns": [
+   "order_id",
+   "customer",
+   "product",
+   "category",
+   "quantity"
+  ],
+  "rows": [
+   [
+    1,
+    "Viet Nguyen",
+    "Air Fryer",
+    "Kitchen",
+    1
+   ],
+   [
+    1,
+    "Viet Nguyen",
+    "Summer Dress",
+    "Women",
+    2
+   ],
+   [
+    2,
+    "Son Do",
+    "Hands-On Machine Learning",
+    "Tech Books",
+    1
+   ],
+   [
+    3,
+    "Ngoc Dang",
+    "SQL for Data Analysis",
+    "Tech Books",
+    1
+   ]
+  ],
+  "ordered": true
+ },
+ "q2_revenue_by_category": {
+  "columns": [
+   "category",
+   "revenue"
+  ],
+  "rows": [
+   [
+    "Laptops",
+    1289613500.0
+   ],
+   [
+    "Phones",
+    901890000.0
+   ],
+   [
+    "Furniture",
+    174598500.0
+   ],
+   [
+    "Kitchen",
+    87474000.0
+   ],
+   [
+    "Accessories",
+    84296000.0
+   ],
+   [
+    "Gaming Accessories",
+    60451000.0
+   ],
+   [
+    "Men",
+    57285000.0
+   ],
+   [
+    "Tech Books",
+    50101500.0
+   ],
+   [
+    "Women",
+    48165000.0
+   ],
+   [
+    "Novels",
+    8229750.0
+   ]
+  ],
+  "ordered": true
+ },
+ "q3_revenue_by_parent_category": {
+  "columns": [
+   "parent_category",
+   "revenue"
+  ],
+  "rows": [
+   [
+    "Electronics",
+    2275799500.0
+   ],
+   [
+    "Home",
+    262072500.0
+   ],
+   [
+    "Fashion",
+    105450000.0
+   ],
+   [
+    "Accessories",
+    60451000.0
+   ],
+   [
+    "Books",
+    58331250.0
+   ]
+  ],
+  "ordered": true
+ },
+ "q4_revenue_by_region": {
+  "columns": [
+   "region",
+   "revenue"
+  ],
+  "rows": [
+   [
+    "North",
+    1318859000
+   ],
+   [
+    "South",
+    902704750
+   ],
+   [
+    "Central",
+    803314500
+   ]
+  ],
+  "ordered": true
+ },
+ "q5_top_customers": {
+  "columns": [
+   "customer_id",
+   "customer",
+   "city",
+   "total_spent"
+  ],
+  "rows": [
+   [
+    11,
+    "Ngoc Dang",
+    "Da Nang",
+    333011500
+   ],
+   [
+    25,
+    "Tam Do",
+    "Ha Noi",
+    261526500
+   ],
+   [
+    60,
+    "Phuc Vo",
+    "Can Tho",
+    196545500
+   ],
+   [
+    46,
+    "Tam Dang",
+    "Ha Noi",
+    193854000
+   ],
+   [
+    45,
+    "Ha Le",
+    "Ha Noi",
+    141876750
+   ]
+  ],
+  "ordered": true
+ },
+ "q6_sales_rep_revenue": {
+  "columns": [
+   "sales_rep",
+   "office",
+   "orders",
+   "revenue"
+  ],
+  "rows": [
+   [
+    "Le Hoang Son",
+    "Nha Trang",
+    8,
+    148820000
+   ],
+   [
+    "Tran My Quynh",
+    "Da Nang",
+    7,
+    134975500
+   ],
+   [
+    "Nguyen Hai Nam",
+    "Hai Phong",
+    11,
+    110152500
+   ],
+   [
+    "Do Thi Yen",
+    "Can Tho",
+    6,
+    78523500
+   ],
+   [
+    "Ho Gia Linh",
+    "Ha Noi",
+    11,
+    69968000
+   ],
+   [
+    "Dang Ngoc Mai",
+    "Ho Chi Minh City",
+    7,
+    42882500
+   ],
+   [
+    "Bui Duc Huy",
+    "Ho Chi Minh City",
+    3,
+    5072500
+   ]
+  ],
+  "ordered": true
+ },
+ "q7_rating_by_category": {
+  "columns": [
+   "category",
+   "avg_rating",
+   "reviews"
+  ],
+  "rows": [
+   [
+    "Furniture",
+    4.76,
+    17
+   ],
+   [
+    "Gaming Accessories",
+    4.5,
+    12
+   ],
+   [
+    "Phones",
+    4.4,
+    15
+   ],
+   [
+    "Novels",
+    4.08,
+    12
+   ],
+   [
+    "Accessories",
+    4.0,
+    17
+   ],
+   [
+    "Kitchen",
+    3.94,
+    17
+   ],
+   [
+    "Men",
+    3.8,
+    15
+   ],
+   [
+    "Women",
+    3.75,
+    8
+   ],
+   [
+    "Laptops",
+    3.71,
+    14
+   ],
+   [
+    "Tech Books",
+    3.61,
+    23
+   ]
+  ],
+  "ordered": true
+ }
+}

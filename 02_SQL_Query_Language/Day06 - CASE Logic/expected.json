@@ -1,0 +1,1158 @@
+{
+ "q1_price_band": {
+  "columns": [
+   "name",
+   "price",
+   "price_band"
+  ],
+  "rows": [
+   [
+    "Galaxy A55",
+    9490000,
+    "mid-range"
+   ],
+   [
+    "iPhone 15",
+    19990000,
+    "premium"
+   ],
+   [
+    "Redmi Note 13",
+    4890000,
+    "mid-range"
+   ],
+   [
+    "Pixel 8a",
+    11990000,
+    "premium"
+   ],
+   [
+    "ThinkPad E14",
+    18500000,
+    "premium"
+   ],
+   [
+    "MacBook Air M3",
+    27990000,
+    "premium"
+   ],
+   [
+    "Vivobook 15",
+    12490000,
+    "premium"
+   ],
+   [
+    "Aspire 7",
+    16990000,
+    "premium"
+   ],
+   [
+    "USB-C Charger 65W",
+    450000,
+    "budget"
+   ],
+   [
+    "Wireless Mouse",
+    290000,
+    "budget"
+   ],
+   [
+    "Noise Cancelling Headphones",
+    3990000,
+    "mid-range"
+   ],
+   [
+    "Power Bank 20000mAh",
+    690000,
+    "budget"
+   ],
+   [
+    "Mechanical Keyboard",
+    1490000,
+    "mid-range"
+   ],
+   [
+    "Gaming Headset",
+    1190000,
+    "mid-range"
+   ],
+   [
+    "Rice Cooker",
+    1290000,
+    "mid-range"
+   ],
+   [
+    "Air Fryer",
+    2190000,
+    "mid-range"
+   ],
+   [
+    "Coffee Phin Set",
+    150000,
+    "budget"
+   ],
+   [
+    "Chef Knife",
+    590000,
+    "budget"
+   ],
+   [
+    "Study Desk",
+    2490000,
+    "mid-range"
+   ],
+   [
+    "Ergonomic Chair",
+    3890000,
+    "mid-range"
+   ],
+   [
+    "Bookshelf",
+    1690000,
+    "mid-range"
+   ],
+   [
+    "Python Crash Course",
+    420000,
+    "budget"
+   ],
+   [
+    "Clean Code",
+    380000,
+    "budget"
+   ],
+   [
+    "Designing Data-Intensive Applications",
+    690000,
+    "budget"
+   ],
+   [
+    "SQL for Data Analysis",
+    450000,
+    "budget"
+   ],
+   [
+    "Hands-On Machine Learning",
+    790000,
+    "budget"
+   ],
+   [
+    "De Men Phieu Luu Ky",
+    95000,
+    "budget"
+   ],
+   [
+    "Mat Biec",
+    110000,
+    "budget"
+   ],
+   [
+    "The Alchemist",
+    160000,
+    "budget"
+   ],
+   [
+    "Norwegian Wood",
+    185000,
+    "budget"
+   ],
+   [
+    "Linen Shirt",
+    450000,
+    "budget"
+   ],
+   [
+    "Chino Pants",
+    520000,
+    "budget"
+   ],
+   [
+    "Running Shoes",
+    1350000,
+    "mid-range"
+   ],
+   [
+    "Ao Dai Silk",
+    1800000,
+    "mid-range"
+   ],
+   [
+    "Summer Dress",
+    650000,
+    "budget"
+   ],
+   [
+    "Canvas Tote Bag",
+    220000,
+    "budget"
+   ]
+  ],
+  "ordered": true
+ },
+ "q2_age_group": {
+  "columns": [
+   "customer_id",
+   "birth_year",
+   "age_group"
+  ],
+  "rows": [
+   [
+    1,
+    1977,
+    "40+"
+   ],
+   [
+    2,
+    1988,
+    "25-39"
+   ],
+   [
+    3,
+    1975,
+    "40+"
+   ],
+   [
+    4,
+    1978,
+    "40+"
+   ],
+   [
+    5,
+    1995,
+    "25-39"
+   ],
+   [
+    6,
+    2003,
+    "under 25"
+   ],
+   [
+    7,
+    2002,
+    "under 25"
+   ],
+   [
+    8,
+    null,
+    "unknown"
+   ],
+   [
+    9,
+    2006,
+    "under 25"
+   ],
+   [
+    10,
+    1989,
+    "25-39"
+   ],
+   [
+    11,
+    1971,
+    "40+"
+   ],
+   [
+    12,
+    1999,
+    "25-39"
+   ],
+   [
+    13,
+    1978,
+    "40+"
+   ],
+   [
+    14,
+    1999,
+    "25-39"
+   ],
+   [
+    15,
+    1991,
+    "25-39"
+   ],
+   [
+    16,
+    2006,
+    "under 25"
+   ],
+   [
+    17,
+    1976,
+    "40+"
+   ],
+   [
+    18,
+    null,
+    "unknown"
+   ],
+   [
+    19,
+    1997,
+    "25-39"
+   ],
+   [
+    20,
+    1971,
+    "40+"
+   ],
+   [
+    21,
+    1989,
+    "25-39"
+   ],
+   [
+    22,
+    1995,
+    "25-39"
+   ],
+   [
+    23,
+    1990,
+    "25-39"
+   ],
+   [
+    24,
+    1984,
+    "40+"
+   ],
+   [
+    25,
+    2000,
+    "25-39"
+   ],
+   [
+    26,
+    1986,
+    "40+"
+   ],
+   [
+    27,
+    2002,
+    "under 25"
+   ],
+   [
+    28,
+    1994,
+    "25-39"
+   ],
+   [
+    29,
+    2002,
+    "under 25"
+   ],
+   [
+    30,
+    null,
+    "unknown"
+   ],
+   [
+    31,
+    1992,
+    "25-39"
+   ],
+   [
+    32,
+    2001,
+    "25-39"
+   ],
+   [
+    33,
+    1997,
+    "25-39"
+   ],
+   [
+    34,
+    2006,
+    "under 25"
+   ],
+   [
+    35,
+    1981,
+    "40+"
+   ],
+   [
+    36,
+    2000,
+    "25-39"
+   ],
+   [
+    37,
+    null,
+    "unknown"
+   ],
+   [
+    38,
+    2005,
+    "under 25"
+   ],
+   [
+    39,
+    2001,
+    "25-39"
+   ],
+   [
+    40,
+    1983,
+    "40+"
+   ],
+   [
+    41,
+    1991,
+    "25-39"
+   ],
+   [
+    42,
+    2002,
+    "under 25"
+   ],
+   [
+    43,
+    2005,
+    "under 25"
+   ],
+   [
+    44,
+    1999,
+    "25-39"
+   ],
+   [
+    45,
+    null,
+    "unknown"
+   ],
+   [
+    46,
+    null,
+    "unknown"
+   ],
+   [
+    47,
+    2001,
+    "25-39"
+   ],
+   [
+    48,
+    1977,
+    "40+"
+   ],
+   [
+    49,
+    1997,
+    "25-39"
+   ],
+   [
+    50,
+    null,
+    "unknown"
+   ],
+   [
+    51,
+    2003,
+    "under 25"
+   ],
+   [
+    52,
+    1999,
+    "25-39"
+   ],
+   [
+    53,
+    1974,
+    "40+"
+   ],
+   [
+    54,
+    2001,
+    "25-39"
+   ],
+   [
+    55,
+    2003,
+    "under 25"
+   ],
+   [
+    56,
+    1974,
+    "40+"
+   ],
+   [
+    57,
+    null,
+    "unknown"
+   ],
+   [
+    58,
+    1974,
+    "40+"
+   ],
+   [
+    59,
+    1973,
+    "40+"
+   ],
+   [
+    60,
+    1980,
+    "40+"
+   ]
+  ],
+  "ordered": true
+ },
+ "q3_stock_status": {
+  "columns": [
+   "name",
+   "stock",
+   "stock_status"
+  ],
+  "rows": [
+   [
+    "Galaxy A55",
+    132,
+    "ok"
+   ],
+   [
+    "iPhone 15",
+    74,
+    "ok"
+   ],
+   [
+    "Redmi Note 13",
+    122,
+    "ok"
+   ],
+   [
+    "Pixel 8a",
+    0,
+    "out of stock"
+   ],
+   [
+    "ThinkPad E14",
+    36,
+    "ok"
+   ],
+   [
+    "MacBook Air M3",
+    65,
+    "ok"
+   ],
+   [
+    "Vivobook 15",
+    180,
+    "ok"
+   ],
+   [
+    "Aspire 7",
+    85,
+    "discontinued"
+   ],
+   [
+    "USB-C Charger 65W",
+    32,
+    "ok"
+   ],
+   [
+    "Wireless Mouse",
+    100,
+    "ok"
+   ],
+   [
+    "Noise Cancelling Headphones",
+    130,
+    "ok"
+   ],
+   [
+    "Power Bank 20000mAh",
+    148,
+    "ok"
+   ],
+   [
+    "Mechanical Keyboard",
+    94,
+    "ok"
+   ],
+   [
+    "Gaming Headset",
+    154,
+    "ok"
+   ],
+   [
+    "Rice Cooker",
+    63,
+    "ok"
+   ],
+   [
+    "Air Fryer",
+    65,
+    "ok"
+   ],
+   [
+    "Coffee Phin Set",
+    150,
+    "ok"
+   ],
+   [
+    "Chef Knife",
+    48,
+    "ok"
+   ],
+   [
+    "Study Desk",
+    0,
+    "out of stock"
+   ],
+   [
+    "Ergonomic Chair",
+    90,
+    "ok"
+   ],
+   [
+    "Bookshelf",
+    120,
+    "ok"
+   ],
+   [
+    "Python Crash Course",
+    173,
+    "ok"
+   ],
+   [
+    "Clean Code",
+    43,
+    "ok"
+   ],
+   [
+    "Designing Data-Intensive Applications",
+    172,
+    "ok"
+   ],
+   [
+    "SQL for Data Analysis",
+    35,
+    "ok"
+   ],
+   [
+    "Hands-On Machine Learning",
+    82,
+    "ok"
+   ],
+   [
+    "De Men Phieu Luu Ky",
+    67,
+    "ok"
+   ],
+   [
+    "Mat Biec",
+    78,
+    "ok"
+   ],
+   [
+    "The Alchemist",
+    163,
+    "ok"
+   ],
+   [
+    "Norwegian Wood",
+    34,
+    "discontinued"
+   ],
+   [
+    "Linen Shirt",
+    86,
+    "ok"
+   ],
+   [
+    "Chino Pants",
+    101,
+    "ok"
+   ],
+   [
+    "Running Shoes",
+    116,
+    "ok"
+   ],
+   [
+    "Ao Dai Silk",
+    0,
+    "out of stock"
+   ],
+   [
+    "Summer Dress",
+    162,
+    "ok"
+   ],
+   [
+    "Canvas Tote Bag",
+    83,
+    "ok"
+   ]
+  ],
+  "ordered": true
+ },
+ "q4_shipping_label": {
+  "columns": [
+   "order_id",
+   "shipping_fee",
+   "shipping"
+  ],
+  "rows": [
+   [
+    1,
+    30000,
+    "paid"
+   ],
+   [
+    2,
+    30000,
+    "paid"
+   ],
+   [
+    3,
+    15000,
+    "paid"
+   ],
+   [
+    4,
+    15000,
+    "paid"
+   ],
+   [
+    5,
+    0,
+    "free"
+   ],
+   [
+    6,
+    0,
+    "free"
+   ],
+   [
+    7,
+    15000,
+    "paid"
+   ],
+   [
+    8,
+    30000,
+    "paid"
+   ],
+   [
+    9,
+    30000,
+    "paid"
+   ],
+   [
+    10,
+    30000,
+    "paid"
+   ]
+  ],
+  "ordered": true
+ },
+ "q5_rating_label": {
+  "columns": [
+   "review_id",
+   "rating",
+   "label"
+  ],
+  "rows": [
+   [
+    3,
+    4,
+    "good"
+   ],
+   [
+    6,
+    5,
+    "excellent"
+   ],
+   [
+    7,
+    5,
+    "excellent"
+   ],
+   [
+    34,
+    5,
+    "excellent"
+   ],
+   [
+    47,
+    4,
+    "good"
+   ],
+   [
+    51,
+    4,
+    "good"
+   ]
+  ],
+  "ordered": true
+ },
+ "q6_custom_status_order": {
+  "columns": [
+   "order_id",
+   "status"
+  ],
+  "rows": [
+   [
+    49,
+    "pending"
+   ],
+   [
+    147,
+    "pending"
+   ],
+   [
+    166,
+    "pending"
+   ],
+   [
+    168,
+    "pending"
+   ],
+   [
+    184,
+    "pending"
+   ],
+   [
+    45,
+    "shipped"
+   ],
+   [
+    56,
+    "shipped"
+   ],
+   [
+    60,
+    "shipped"
+   ],
+   [
+    137,
+    "shipped"
+   ],
+   [
+    251,
+    "shipped"
+   ],
+   [
+    11,
+    "delivered"
+   ],
+   [
+    106,
+    "delivered"
+   ],
+   [
+    128,
+    "delivered"
+   ],
+   [
+    134,
+    "delivered"
+   ],
+   [
+    153,
+    "delivered"
+   ],
+   [
+    157,
+    "delivered"
+   ],
+   [
+    196,
+    "delivered"
+   ],
+   [
+    234,
+    "delivered"
+   ],
+   [
+    236,
+    "delivered"
+   ],
+   [
+    279,
+    "delivered"
+   ],
+   [
+    295,
+    "delivered"
+   ],
+   [
+    113,
+    "returned"
+   ],
+   [
+    15,
+    "cancelled"
+   ],
+   [
+    39,
+    "cancelled"
+   ],
+   [
+    76,
+    "cancelled"
+   ],
+   [
+    94,
+    "cancelled"
+   ],
+   [
+    266,
+    "cancelled"
+   ]
+  ],
+  "ordered": true
+ },
+ "q7_student_flag": {
+  "columns": [
+   "customer_id",
+   "is_student"
+  ],
+  "rows": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    8,
+    0
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    10,
+    0
+   ],
+   [
+    11,
+    0
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    13,
+    0
+   ],
+   [
+    14,
+    0
+   ],
+   [
+    15,
+    0
+   ],
+   [
+    16,
+    0
+   ],
+   [
+    17,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    19,
+    0
+   ],
+   [
+    20,
+    0
+   ],
+   [
+    21,
+    0
+   ],
+   [
+    22,
+    0
+   ],
+   [
+    23,
+    0
+   ],
+   [
+    24,
+    0
+   ],
+   [
+    25,
+    1
+   ],
+   [
+    26,
+    0
+   ],
+   [
+    27,
+    0
+   ],
+   [
+    28,
+    1
+   ],
+   [
+    29,
+    1
+   ],
+   [
+    30,
+    0
+   ],
+   [
+    31,
+    0
+   ],
+   [
+    32,
+    0
+   ],
+   [
+    33,
+    1
+   ],
+   [
+    34,
+    0
+   ],
+   [
+    35,
+    0
+   ],
+   [
+    36,
+    0
+   ],
+   [
+    37,
+    0
+   ],
+   [
+    38,
+    0
+   ],
+   [
+    39,
+    0
+   ],
+   [
+    40,
+    0
+   ],
+   [
+    41,
+    0
+   ],
+   [
+    42,
+    0
+   ],
+   [
+    43,
+    0
+   ],
+   [
+    44,
+    0
+   ],
+   [
+    45,
+    0
+   ],
+   [
+    46,
+    0
+   ],
+   [
+    47,
+    0
+   ],
+   [
+    48,
+    1
+   ],
+   [
+    49,
+    0
+   ],
+   [
+    50,
+    0
+   ],
+   [
+    51,
+    0
+   ],
+   [
+    52,
+    0
+   ],
+   [
+    53,
+    0
+   ],
+   [
+    54,
+    0
+   ],
+   [
+    55,
+    0
+   ],
+   [
+    56,
+    0
+   ],
+   [
+    57,
+    0
+   ],
+   [
+    58,
+    0
+   ],
+   [
+    59,
+    0
+   ],
+   [
+    60,
+    1
+   ]
+  ],
+  "ordered": true
+ }
+}

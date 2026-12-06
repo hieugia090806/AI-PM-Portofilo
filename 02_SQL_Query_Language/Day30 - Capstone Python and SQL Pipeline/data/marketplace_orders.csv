@@ -1,0 +1,49 @@
+order_code,order_date,buyer_email,province,product_name,quantity,unit_price,status
+SPX26001,09/06/2026,BUYER15@GMAIL.COM,Da Nang,Rice Cooker,1,1.290.000đ,Completed
+SPX26002,2026-06-17,buyer07@yahoo.com,Đà Nẵng,Air Fryer,1,2.190.000đ,Completed
+SPX26003,2026-06-28,buyer09@gmail.com,TP. HCM,Clean Code,2,380000,Completed
+SPX26004,2026-06-09, buyer15@gmail.com,Da Nang,Clean Code,1,"380,000 VND",Completed
+SPX26005,2026-06-17,buyer14@gmail.com,Hà Nội,Power Bank 20000mAh,1,"690,000 VND",Completed
+SPX26006,2026-06-29, buyer15@gmail.com,Đà Nẵng,Clean Code,1,380000,Returned
+SPX26007,2026-06-21,buyer13@gmail.com,Da Nang,Mechanical Keyboard,1,"1,490,000 VND",Completed
+SPX26008,01/06/2026, buyer09@gmail.com,TP. HCM,Rice Cooker,3,1.290.000đ,Completed
+SPX26009,2026-06-28, buyer09@gmail.com,TP. HCM,Rice Cooker,2,1290000,Completed
+SPX26010,2026-06-05,BUYER11@GMAIL.COM,tp hcm,Wireless Mouse,3,290000,Cancelled
+SPX26100,31/02/2026,x@gmail.com,HN,Clean Code,1,380.000đ,Completed
+SPX26011,2026-06-28,BUYER03@GMAIL.COM,TP. HCM,Power Bank 20000mAh,1,690000,Completed
+SPX26012,16/06/2026,buyer07@yahoo.com,Đà Nẵng,Linen Shirt,1,450.000đ,Returned
+SPX26013,2026-06-25,BUYER13@GMAIL.COM,Đà Nẵng,Rice Cooker,1,1290000,Completed
+SPX26014,15/06/2026,BUYER08@GMAIL.COM,Can Tho,Mechanical Keyboard,1,"1,490,000 VND",Completed
+SPX26015,2026-06-16,BUYER04@YAHOO.COM,Can Tho,Rice Cooker,1,1.290.000đ,Completed
+SPX26016,06/06/2026,buyer07@yahoo.com,Da Nang,Wireless Mouse,1,290000,Completed
+SPX26017,10/06/2026, buyer09@gmail.com,Ho Chi Minh,Linen Shirt,1,450000,Completed
+SPX26018,20/06/2026, buyer12@gmail.com,Can Tho,Linen Shirt,1,450.000đ,Completed
+SPX26019,05/06/2026,buyer11@gmail.com,HCMC,Linen Shirt,1,450.000đ,Completed
+SPX26101,2026-06-12,y@gmail.com,HCMC,Air Fryer,0,2.190.000đ,Completed
+SPX26020,2026-06-14,BUYER12@GMAIL.COM,Can Tho,Mechanical Keyboard,2,1.490.000đ,Cancelled
+SPX26021,2026-06-14,buyer05@gmail.com,Ho Chi Minh,Wireless Mouse,1,290000,Completed
+SPX26022,15/06/2026,buyer09@gmail.com,tp hcm,Air Fryer,3,2190000,Completed
+SPX26023,01/06/2026,BUYER13@GMAIL.COM,Đà Nẵng,Rice Cooker,2,"1,290,000 VND",Completed
+SPX26024,14/06/2026,buyer11@gmail.com,TP. HCM,Clean Code,3,380.000đ,Completed
+SPX26025,03/06/2026,BUYER10@YAHOO.COM,Da Nang,Wireless Mouse,3,"290,000 VND",Completed
+SPX26026,2026-06-12, buyer08@gmail.com,Can Tho,Air Fryer,1,2.190.000đ,Completed
+SPX26027,2026-06-26,buyer15@gmail.com,Đà Nẵng,Linen Shirt,1,"450,000 VND",Completed
+SPX26028,2026-06-04, buyer05@gmail.com,HCMC,Wireless Mouse,1,"290,000 VND",Completed
+SPX26102,2026-06-15,z@gmail.com,Da Nang,Linen Shirt,2,free,Completed
+SPX26029,03/06/2026,buyer15@gmail.com,Đà Nẵng,Clean Code,1,380000,Cancelled
+SPX26030,2026-06-15, buyer06@yahoo.com,HN,Power Bank 20000mAh,1,"690,000 VND",Completed
+SPX26031,21/06/2026,buyer09@gmail.com,TP. HCM,Rice Cooker,1,"1,290,000 VND",Completed
+SPX26032,2026-06-11, buyer01@yahoo.com,Can Tho,Linen Shirt,1,450000,Completed
+SPX26033,08/06/2026,buyer10@yahoo.com,Đà Nẵng,Power Bank 20000mAh,3,690000,Returned
+SPX26034,27/06/2026,BUYER01@YAHOO.COM,Cần Thơ,Mechanical Keyboard,1,1.490.000đ,Completed
+SPX26035,09/06/2026,BUYER09@GMAIL.COM,Ho Chi Minh,Power Bank 20000mAh,1,"690,000 VND",Completed
+SPX26036,16/06/2026, buyer04@yahoo.com,Can Tho,Rice Cooker,1,1.290.000đ,Completed
+SPX26037,24/06/2026, buyer06@yahoo.com,HN,Linen Shirt,3,450000,Completed
+SPX26038,18/06/2026,buyer09@gmail.com,HCMC,Linen Shirt,2,450.000đ,Completed
+SPX26039,2026-06-29,buyer10@yahoo.com,Đà Nẵng,Clean Code,1,380000,Completed
+SPX26040,2026-06-16, buyer04@yahoo.com,Can Tho,Air Fryer,3,"2,190,000 VND",Returned
+SPX26041,10/06/2026,BUYER13@GMAIL.COM,Da Nang,Linen Shirt,1,"450,000 VND",Completed
+SPX26042,03/06/2026,BUYER15@GMAIL.COM,Da Nang,Power Bank 20000mAh,3,690000,Completed
+SPX26043,07/06/2026,buyer11@gmail.com,tp hcm,Mechanical Keyboard,1,1.490.000đ,Completed
+SPX26044,2026-06-01,buyer08@gmail.com,Cần Thơ,Wireless Mouse,1,290000,Completed
+SPX26045,2026-06-09,BUYER03@GMAIL.COM,HCMC,Clean Code,1,"380,000 VND",Completed

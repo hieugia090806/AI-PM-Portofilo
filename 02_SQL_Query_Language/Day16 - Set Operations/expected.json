@@ -1,0 +1,531 @@
+{
+ "q1_people_directory": {
+  "columns": [
+   "name",
+   "type"
+  ],
+  "rows": [
+   [
+    "An Dang",
+    "customer"
+   ],
+   [
+    "An Do",
+    "customer"
+   ],
+   [
+    "An Hoang",
+    "customer"
+   ],
+   [
+    "Bao Bui",
+    "customer"
+   ],
+   [
+    "Chau Tran",
+    "customer"
+   ],
+   [
+    "Dung Tran",
+    "customer"
+   ],
+   [
+    "Dung Vo",
+    "customer"
+   ],
+   [
+    "Dung Vo",
+    "customer"
+   ],
+   [
+    "Giang Do",
+    "customer"
+   ],
+   [
+    "Giang Ho",
+    "customer"
+   ],
+   [
+    "Giang Tran",
+    "customer"
+   ],
+   [
+    "Giang Tran",
+    "customer"
+   ],
+   [
+    "Ha Le",
+    "customer"
+   ],
+   [
+    "Ha Nguyen",
+    "customer"
+   ],
+   [
+    "Hieu Nguyen",
+    "customer"
+   ],
+   [
+    "Hieu Vo",
+    "customer"
+   ],
+   [
+    "Hoa Ho",
+    "customer"
+   ],
+   [
+    "Hoa Nguyen",
+    "customer"
+   ],
+   [
+    "Huy Bui",
+    "customer"
+   ],
+   [
+    "Huy Pham",
+    "customer"
+   ],
+   [
+    "Huy Vo",
+    "customer"
+   ],
+   [
+    "Khanh Bui",
+    "customer"
+   ],
+   [
+    "Khanh Tran",
+    "customer"
+   ],
+   [
+    "Linh Le",
+    "customer"
+   ],
+   [
+    "Long Ho",
+    "customer"
+   ],
+   [
+    "Long Vo",
+    "customer"
+   ],
+   [
+    "Mai Do",
+    "customer"
+   ],
+   [
+    "Minh Dang",
+    "customer"
+   ],
+   [
+    "Minh Ho",
+    "customer"
+   ],
+   [
+    "Minh Le",
+    "customer"
+   ],
+   [
+    "Nam Dang",
+    "customer"
+   ],
+   [
+    "Ngoc Bui",
+    "customer"
+   ],
+   [
+    "Ngoc Dang",
+    "customer"
+   ],
+   [
+    "Ngoc Vo",
+    "customer"
+   ],
+   [
+    "Phuc Le",
+    "customer"
+   ],
+   [
+    "Phuc Vo",
+    "customer"
+   ],
+   [
+    "Phuc Vo",
+    "customer"
+   ],
+   [
+    "Quan Nguyen",
+    "customer"
+   ],
+   [
+    "Quynh Bui",
+    "customer"
+   ],
+   [
+    "Quynh Pham",
+    "customer"
+   ],
+   [
+    "Son Do",
+    "customer"
+   ],
+   [
+    "Tam Dang",
+    "customer"
+   ],
+   [
+    "Tam Do",
+    "customer"
+   ],
+   [
+    "Tam Hoang",
+    "customer"
+   ],
+   [
+    "Tam Nguyen",
+    "customer"
+   ],
+   [
+    "Tam Tran",
+    "customer"
+   ],
+   [
+    "Thao Le",
+    "customer"
+   ],
+   [
+    "Thao Pham",
+    "customer"
+   ],
+   [
+    "Trang Pham",
+    "customer"
+   ],
+   [
+    "Tuan Bui",
+    "customer"
+   ],
+   [
+    "Tuan Ho",
+    "customer"
+   ],
+   [
+    "Tuan Tran",
+    "customer"
+   ],
+   [
+    "Viet Do",
+    "customer"
+   ],
+   [
+    "Viet Nguyen",
+    "customer"
+   ],
+   [
+    "Viet Tran",
+    "customer"
+   ],
+   [
+    "Vy Bui",
+    "customer"
+   ],
+   [
+    "Vy Do",
+    "customer"
+   ],
+   [
+    "Yen Ho",
+    "customer"
+   ],
+   [
+    "Yen Hoang",
+    "customer"
+   ],
+   [
+    "Yen Vo",
+    "customer"
+   ],
+   [
+    "Bui Duc Huy",
+    "employee"
+   ],
+   [
+    "Dang Ngoc Mai",
+    "employee"
+   ],
+   [
+    "Do Thi Yen",
+    "employee"
+   ],
+   [
+    "Ho Gia Linh",
+    "employee"
+   ],
+   [
+    "Hoang Lan Anh",
+    "employee"
+   ],
+   [
+    "Le Hoang Son",
+    "employee"
+   ],
+   [
+    "Le Thu Ha",
+    "employee"
+   ],
+   [
+    "Nguyen Hai Nam",
+    "employee"
+   ],
+   [
+    "Nguyen Van Khoa",
+    "employee"
+   ],
+   [
+    "Pham Minh Tri",
+    "employee"
+   ],
+   [
+    "Pham Thu Trang",
+    "employee"
+   ],
+   [
+    "Tran My Quynh",
+    "employee"
+   ],
+   [
+    "Tran Quoc Bao",
+    "employee"
+   ],
+   [
+    "Vo Minh Quan",
+    "employee"
+   ],
+   [
+    "Vo Thanh Tam",
+    "employee"
+   ]
+  ],
+  "ordered": true
+ },
+ "q2_active_cities": {
+  "columns": [
+   "city_id"
+  ],
+  "rows": [
+   [
+    1
+   ],
+   [
+    2
+   ],
+   [
+    3
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    6
+   ],
+   [
+    7
+   ]
+  ],
+  "ordered": true
+ },
+ "q3_reviewed_and_sold_in_june": {
+  "columns": [
+   "product_id"
+  ],
+  "rows": [
+   [
+    1
+   ],
+   [
+    2
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ],
+   [
+    6
+   ],
+   [
+    7
+   ],
+   [
+    9
+   ],
+   [
+    11
+   ],
+   [
+    12
+   ],
+   [
+    13
+   ],
+   [
+    14
+   ],
+   [
+    15
+   ],
+   [
+    16
+   ],
+   [
+    17
+   ],
+   [
+    18
+   ],
+   [
+    21
+   ],
+   [
+    23
+   ],
+   [
+    24
+   ],
+   [
+    25
+   ],
+   [
+    26
+   ],
+   [
+    27
+   ],
+   [
+    28
+   ],
+   [
+    29
+   ],
+   [
+    31
+   ],
+   [
+    32
+   ],
+   [
+    33
+   ],
+   [
+    34
+   ],
+   [
+    35
+   ]
+  ],
+  "ordered": true
+ },
+ "q4_buyers_without_reviews": {
+  "columns": [
+   "customer_id"
+  ],
+  "rows": [
+   [
+    8
+   ],
+   [
+    10
+   ],
+   [
+    21
+   ],
+   [
+    27
+   ],
+   [
+    28
+   ],
+   [
+    38
+   ]
+  ],
+  "ordered": true
+ },
+ "q5_union_vs_union_all": {
+  "columns": [
+   "union_all_rows",
+   "union_rows"
+  ],
+  "rows": [
+   [
+    450,
+    52
+   ]
+  ],
+  "ordered": false
+ },
+ "q6_activity_feed": {
+  "columns": [
+   "day",
+   "kind",
+   "customer_id"
+  ],
+  "rows": [
+   [
+    "2026-06-30",
+    "order",
+    32
+   ],
+   [
+    "2026-06-29",
+    "order",
+    11
+   ],
+   [
+    "2026-06-29",
+    "order",
+    17
+   ],
+   [
+    "2026-06-27",
+    "order",
+    11
+   ],
+   [
+    "2026-06-25",
+    "order",
+    44
+   ],
+   [
+    "2026-06-24",
+    "order",
+    36
+   ],
+   [
+    "2026-06-22",
+    "order",
+    3
+   ],
+   [
+    "2026-06-22",
+    "order",
+    13
+   ],
+   [
+    "2026-06-21",
+    "order",
+    23
+   ],
+   [
+    "2026-06-20",
+    "order",
+    27
+   ]
+  ],
+  "ordered": true
+ }
+}

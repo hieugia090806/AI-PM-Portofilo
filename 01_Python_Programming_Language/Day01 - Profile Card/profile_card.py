@@ -1,56 +1,44 @@
-"""Day 01: Profile Card.
-
-Fill in every TODO. Do not rename functions or parameters: the tests use them.
-Run the tests with:  python -m pytest -v
-"""
-
+print("---- Profile Card Program --")
 CARD_WIDTH = 40  # every line of the card is exactly 40 characters
 
-
+#-- make_greeting() function. --#
 def make_greeting(name):
-    """Return 'Hello, <name>! Welcome to Python.'"""
-    # TODO: use an f-string
-    raise NotImplementedError("TODO: implement this")
-
-
+    #-- Return greeting sentences to the screen. --#
+    return(f"Hello, {name}! Welcome to Python.")
+    
+#-- calculate_age() function. --#
 def calculate_age(birth_year, current_year):
-    """Return the age in whole years (simple subtraction)."""
-    # TODO
-    raise NotImplementedError("TODO: implement this")
-
-
+    #-- Return age by subtracting birth_year from current_year. --#
+    return current_year - birth_year
+    
+#-- years_until() function. --#
 def years_until(target_age, age):
-    """Return how many years are left until target_age."""
-    # TODO
-    raise NotImplementedError("TODO: implement this")
+    return(target_age - age)
 
-
+#-- type_name() function. --#
 def type_name(value):
-    """Return the name of the value's type, e.g. 'int', 'str', 'float', 'bool'."""
-    # TODO: type(value) gives the class, .__name__ gives its name as text
-    raise NotImplementedError("TODO: implement this")
+    return type(value).__name__
 
-
+#-- format_profile() function. --#
 def format_profile(name, age, university, course):
-    """Return the profile card as a single string (lines joined by newlines).
+    border = "+" + "-" * (CARD_WIDTH - 2) + "+"
+    def make_row(label, value):
+        content = f"{label:<10} : {value}"
+        return "| " + f"{content:<{CARD_WIDTH - 4}}" + " |"
+    return "\n".join([border, make_row("Name", name), make_row("Age", age), make_row("University", university), make_row("Course", course), border])
 
-    The card has 6 lines: border, 4 rows (Name, Age, University, Course), border.
-    Each line is exactly CARD_WIDTH characters long.
-    """
-    # TODO 1: border = "+" + "-" * (CARD_WIDTH - 2) + "+"
-    # TODO 2: write a small helper inside this function, or repeat yourself:
-    #         content = f"{'Name':<10} : {name}"
-    #         row = "| " + f"{content:<{CARD_WIDTH - 4}}" + " |"
-    # TODO 3: return "\n".join([...all six lines...])
-    raise NotImplementedError("TODO: implement this")
-
-
+#-- main() function. --#
 def main():
-    # TODO 1: ask for name, birth year (convert to int), university, course
-    # TODO 2: compute the age with calculate_age(birth_year, 2026)
-    # TODO 3: print format_profile(...), then make_greeting(name)
-    # TODO 4: print f"You will turn 30 in {years_until(30, age)} years."
-    raise NotImplementedError("TODO: implement this")
+    #-- Enter BASIC iNFORMATION. --#
+    name = str(input("Enter your name: "))
+    birth_year = int(input("Enter your birth year: "))
+    university = str(input("Enter your university: "))
+    course = str(input("Enter your course: "))
+    #-- Calculate age. --#
+    age = calculate_age(birth_year, 2026)
+    print(format_profile(name, age, university, course))
+    print(make_greeting(name))
+    print(years_until(30, age))
 
 
 if __name__ == "__main__":

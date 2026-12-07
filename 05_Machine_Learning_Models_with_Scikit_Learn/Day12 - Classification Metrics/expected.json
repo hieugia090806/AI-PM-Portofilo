@@ -1,0 +1,44 @@
+{
+ "at_half": {
+  "value": {
+   "__type__": "dict",
+   "items": [
+    [
+     "precision",
+     0.728972
+    ],
+    [
+     "recall",
+     0.557143
+    ],
+    [
+     "f1",
+     0.631579
+    ],
+    [
+     "accuracy",
+     0.797778
+    ]
+   ]
+  },
+  "ordered": true
+ },
+ "t70": {
+  "value": 0.349803,
+  "ordered": true
+ },
+ "ranking": {
+  "value": [
+   0.830547,
+   0.714783
+  ],
+  "ordered": true
+ },
+ "cheapest": {
+  "value": [
+   0.15,
+   44000.0
+  ],
+  "ordered": true
+ }
+}

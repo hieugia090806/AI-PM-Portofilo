@@ -1,0 +1,23 @@
+{
+ "cv": {
+  "value": [
+   0.282394,
+   0.873659,
+   0.869938
+  ],
+  "ordered": true
+ },
+ "val": {
+  "value": {
+   "__type__": "ndarray",
+   "shape": [
+    2
+   ],
+   "values": [
+    0.282394,
+    0.873659
+   ]
+  },
+  "ordered": true
+ }
+}

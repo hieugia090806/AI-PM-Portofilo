@@ -1,0 +1,55 @@
+{
+ "contrib": {
+  "value": {
+   "__type__": "Series",
+   "name": null,
+   "index": [
+    "tenure_months",
+    "age",
+    "monthly_spend_k",
+    "orders_last_90d",
+    "days_since_last_order",
+    "support_tickets",
+    "avg_rating_given",
+    "app_sessions_30d",
+    "uses_voucher",
+    "city_Can Tho",
+    "city_Da Nang",
+    "city_Ha Noi",
+    "city_Hai Phong",
+    "city_Ho Chi Minh City",
+    "plan_basic",
+    "plan_plus",
+    "plan_premium",
+    "payment_method_bank_transfer",
+    "payment_method_card",
+    "payment_method_cod",
+    "payment_method_momo"
+   ],
+   "values": [
+    -0.73693745,
+    -0.00535862,
+    0.14241798,
+    -0.3137059,
+    -1.14974666,
+    0.06168129,
+    -0.49127243,
+    -0.26909425,
+    0.20847821,
+    0.00280745,
+    0.00815918,
+    -0.07365629,
+    0.0064692,
+    -0.06194204,
+    -0.15488556,
+    -0.16576836,
+    0.02483729,
+    0.02112646,
+    0.03644202,
+    0.16746294,
+    0.01953723
+   ]
+  },
+  "ordered": true
+ }
+}

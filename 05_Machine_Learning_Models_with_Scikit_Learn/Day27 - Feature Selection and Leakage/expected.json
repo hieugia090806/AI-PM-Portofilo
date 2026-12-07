@@ -1,0 +1,13 @@
+{
+ "rfe": {
+  "value": [
+   "tenure_months",
+   "orders_last_90d",
+   "days_since_last_order",
+   "support_tickets",
+   "avg_rating_given",
+   "uses_voucher"
+  ],
+  "ordered": true
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "proba_first5": {
+  "value": {
+   "__type__": "ndarray",
+   "shape": [
+    5
+   ],
+   "values": [
+    0.99968,
+    0.02841,
+    0.04168,
+    0.01481,
+    0.32936
+   ]
+  },
+  "ordered": true
+ },
+ "top_names": {
+  "value": [
+   "radius error",
+   "worst radius",
+   "worst symmetry",
+   "worst concave points",
+   "mean concave points"
+  ],
+  "ordered": true
+ },
+ "sweep": {
+  "value": {
+   "__type__": "dict",
+   "items": [
+    [
+     "0.0001",
+     0.636364
+    ],
+    [
+     "1.0",
+     0.986014
+    ]
+   ]
+  },
+  "ordered": true
+ }
+}

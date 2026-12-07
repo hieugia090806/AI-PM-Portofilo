@@ -1,0 +1,35 @@
+{
+ "f1": {
+  "value": [
+   0.881278,
+   0.89754,
+   0.871748
+  ],
+  "ordered": true
+ },
+ "words": {
+  "value": [
+   [
+    "good",
+    "beautiful",
+    "great",
+    "fast",
+    "excellent",
+    "worth",
+    "amazing",
+    "super"
+   ],
+   [
+    "late",
+    "awful",
+    "poor",
+    "returned",
+    "fake",
+    "bad",
+    "disappointed",
+    "broken"
+   ]
+  ],
+  "ordered": true
+ }
+}

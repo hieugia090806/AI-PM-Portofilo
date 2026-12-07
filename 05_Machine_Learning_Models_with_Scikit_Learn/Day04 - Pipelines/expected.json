@@ -1,0 +1,14 @@
+{
+ "r2": {
+  "value": 0.8659118392685236,
+  "ordered": true
+ },
+ "cv_rmse": {
+  "value": 0.9748950588066364,
+  "ordered": true
+ },
+ "flat_price": {
+  "value": 5.121811653867598,
+  "ordered": true
+ }
+}

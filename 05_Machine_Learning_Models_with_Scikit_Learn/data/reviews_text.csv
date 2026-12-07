@@ -1,0 +1,1501 @@
+review_id,category,text,rating,sentiment
+1,headphones,On amazing packaging sound good quality,4,positive
+2,laptop,Highly recommend laptop super keyboard worth the money worth the money screen,5,positive
+3,books,Shop fast delivery seller,4,positive
+4,books,Fast delivery super happy with the story excellent print very bad cover love the box,5,positive
+5,books,On excellent arrived beautiful print stopped working print on cover disappointed with the very bad,1,negative
+6,kitchen,Box seller fast delivery box awful on!,5,positive
+7,headphones,Arrived noise cancelling very bad box noise cancelling stopped working!,2,negative
+8,books,Super seller price super print super book beautiful cover,4,positive
+9,headphones,Love the beautiful it,4,positive
+10,phone,Worth the money color packaging screen very good,4,positive
+11,laptop,Color keyboard works perfectly good quality box works perfectly,5,positive
+12,shoes,Worth the money great sole works perfectly,4,positive
+13,laptop,Poor quality keyboard highly recommend awful price stopped working returned the price laptop color!,1,negative
+14,kitchen,The fake terrible handle ok pan stopped working ok blender never again lid worth the money,2,negative
+15,books,Packaging story shop love the story color works perfectly story amazing late delivery,5,positive
+16,shoes,Poor quality amazing fit shop,5,positive
+17,phone,Worth the money ok works perfectly arrived works perfectly phone color shop phone on!,5,positive
+18,books,Seller ok great book!,4,positive
+19,shoes,Poor quality on monday,2,negative
+20,headphones,Late delivery disappointed with the it waste of money bass arrived packaging!,3,neutral
+21,books,Box book fast delivery very bad book disappointed with the story never again shop print ok,2,negative
+22,kitchen,Packaging on it lid stopped working pan awful lid great lid shop seller,3,neutral
+23,laptop,Price awful keyboard box laptop price color cheap plastic laptop ok!,1,negative
+24,headphones,Color awful stopped working broken broken poor quality headphones disappointed with the noise cancelling,2,negative
+25,books,Cheap plastic works perfectly print very good book price book super seller book great,4,positive
+26,kitchen,Price worth the money worth the money amazing lid the worth the money seller pan,4,positive
+27,books,Works perfectly print monday book it ok print packaging super it highly recommend,5,positive
+28,kitchen,Happy with the box packaging blender fake highly recommend good quality pan,4,positive
+29,books,Super waste of money cover fast delivery,5,positive
+30,kitchen,Ok lid happy with the amazing pan excellent handle arrived happy with the fast delivery very good lid!,4,positive
+31,kitchen,Terrible good quality fast delivery it on box!,3,neutral
+32,laptop,Cheap plastic happy with the fast delivery keyboard happy with the seller keyboard shop color amazing,5,positive
+33,books,Good quality cover disappointed with the box book the print!,3,neutral
+34,shoes,Poor quality fit the highly recommend sole awful awful the color late delivery shoes,1,negative
+35,headphones,Poor quality good quality very bad bass packaging bass seller!,1,negative
+36,shoes,The cheap plastic monday,3,neutral
+37,laptop,Seller packaging stopped working battery color fake battery packaging cheap plastic disappointed with the,2,negative
+38,kitchen,Shop handle love the monday price works perfectly blender,5,positive
+39,shoes,Ok fit love the seller ok sole beautiful sole worth the money seller disappointed with the!,4,positive
+40,headphones,Never again noise cancelling happy with the bass super it returned the packaging noise cancelling price,5,positive
+41,books,Works perfectly works perfectly story super on print on,4,positive
+42,books,Monday story stopped working cover monday book!,3,neutral
+43,kitchen,Seller packaging monday very good blender excellent,5,positive
+44,headphones,Great monday noise cancelling color cheap plastic ok ok sound,5,positive
+45,headphones,Fast delivery price worth the money good quality bass box headphones!,5,positive
+46,headphones,Shop sound arrived color noise cancelling great,4,positive
+47,phone,Broken monday very good shop,4,positive
+48,kitchen,Packaging fast delivery good quality ok fast delivery,5,positive
+49,phone,Love the returned the screen beautiful camera beautiful battery awful screen arrived very good phone!,5,positive
+50,books,Highly recommend works perfectly color book,4,positive
+51,shoes,It size great happy with the good quality fit packaging shoes price it good quality,5,positive
+52,phone,Happy with the camera very good color battery broken the camera happy with the beautiful,4,positive
+53,books,Price the excellent highly recommend love the book price,5,positive
+54,shoes,Ok works perfectly box happy with the good quality works perfectly!,4,positive
+55,shoes,Late delivery waste of money shop!,3,neutral
+56,kitchen,The handle shop super happy with the disappointed with the pan,4,positive
+57,headphones,Ok shop excellent headphones shop noise cancelling!,4,positive
+58,books,Cheap plastic story it shop amazing the book,3,neutral
+59,laptop,Super arrived laptop good quality laptop happy with the!,3,neutral
+60,phone,Very good fake phone packaging fast delivery battery box,5,positive
+61,shoes,Ok happy with the fit seller fit cheap plastic,3,neutral
+62,headphones,Price seller noise cancelling monday monday,4,positive
+63,kitchen,Ok ok amazing seller on,3,neutral
+64,laptop,Ok shop battery beautiful worth the money happy with the screen,4,positive
+65,headphones,On headphones fast delivery very good packaging price noise cancelling good quality ok box bass,5,positive
+66,laptop,Packaging battery on beautiful excellent broken waste of money keyboard works perfectly on,5,positive
+67,laptop,Great laptop arrived shop cheap plastic battery the arrived waste of money,4,positive
+68,laptop,Box battery it keyboard great love the keyboard fast delivery fast delivery keyboard!,4,positive
+69,laptop,Waste of money cheap plastic color battery on very good on late delivery screen box,1,negative
+70,kitchen,Monday ok very good!,5,positive
+71,shoes,Fast delivery sole disappointed with the great fast delivery highly recommend it happy with the,4,positive
+72,books,On story very good worth the money beautiful book,4,positive
+73,headphones,Awful box bass packaging the,1,negative
+74,books,Super beautiful great print box the story!,5,positive
+75,laptop,Arrived battery fast delivery disappointed with the,3,neutral
+76,kitchen,Love the fast delivery love the lid,5,positive
+77,books,Poor quality book color print color late delivery!,1,negative
+78,phone,Highly recommend screen color camera cheap plastic phone amazing great arrived phone!,5,positive
+79,books,Seller box love the book monday price color story very good!,5,positive
+80,kitchen,Very good box pan arrived handle price handle the price pan arrived,5,positive
+81,shoes,Works perfectly shoes shop color happy with the fit good quality the never again on,4,positive
+82,books,Stopped working book monday late delivery color stopped working the book shop,1,negative
+83,shoes,Very good love the size super fast delivery color,5,positive
+84,shoes,Love the price great on size packaging color shoes,4,positive
+85,phone,Fake the screen beautiful the good quality never again on!,3,neutral
+86,headphones,Ok amazing sound on headphones excellent super noise cancelling very good color noise cancelling,4,positive
+87,shoes,Excellent shoes color works perfectly color on amazing on size highly recommend!,5,positive
+88,books,Beautiful print very good the packaging shop cover very good packaging packaging,4,positive
+89,books,Price book seller seller,5,positive
+90,laptop,Stopped working amazing battery good quality,5,positive
+91,books,Shop box box stopped working!,3,neutral
+92,laptop,Seller it broken battery!,3,neutral
+93,kitchen,Good quality handle seller love the lid!,4,positive
+94,books,Seller cover highly recommend price print color amazing book!,3,neutral
+95,shoes,Shop fake late delivery sole terrible shoes it fit price size late delivery on,2,negative
+96,laptop,Price excellent worth the money keyboard good quality,4,positive
+97,shoes,Highly recommend shoes amazing fit packaging very good monday!,5,positive
+98,shoes,Highly recommend amazing size on packaging size good quality monday size ok fit the,3,neutral
+99,books,Works perfectly print love the color works perfectly worth the money print seller cover fast delivery,4,positive
+100,laptop,Monday on battery awful shop super screen ok the laptop,4,positive
+101,phone,Arrived phone beautiful packaging super super phone,5,positive
+102,kitchen,Worth the money excellent price it excellent blender price pan late delivery lid,4,positive
+103,headphones,Highly recommend super price excellent sound on bass,4,positive
+104,laptop,On broken packaging poor quality,1,negative
+105,shoes,Monday cheap plastic color size ok fit awful shoes packaging sole,2,negative
+106,kitchen,Worth the money works perfectly happy with the seller blender box,3,neutral
+107,headphones,Worth the money bass returned the noise cancelling highly recommend great arrived headphones works perfectly very good noise cancelling packaging,4,positive
+108,phone,Ok worth the money screen price arrived it,3,neutral
+109,laptop,Stopped working keyboard broken very good packaging battery great!,5,positive
+110,books,Ok monday story shop highly recommend book!,4,positive
+111,phone,Great never again color on ok worth the money phone fake,5,positive
+112,headphones,Waste of money noise cancelling broken sound shop it sound stopped working on bass monday headphones,1,negative
+113,phone,Ok it shop battery very bad battery love the poor quality battery super phone it!,3,neutral
+114,laptop,Great laptop it good quality screen,4,positive
+115,phone,Amazing battery shop box!,5,positive
+116,shoes,It shoes seller fake size waste of money!,2,negative
+117,laptop,Highly recommend seller battery shop great keyboard shop,5,positive
+118,shoes,Excellent worth the money shoes cheap plastic shoes,5,positive
+119,phone,Shop seller happy with the on,5,positive
+120,books,Late delivery print very bad very good shop story happy with the late delivery arrived story,3,neutral
+121,shoes,Ok monday worth the money sole color size the sole works perfectly,4,positive
+122,headphones,Seller it noise cancelling poor quality very bad love the bass,1,negative
+123,kitchen,Shop blender fake highly recommend pan love the,3,neutral
+124,shoes,Great box size love the fit love the never again color,5,positive
+125,headphones,Late delivery seller great noise cancelling it on!,1,negative
+126,headphones,Packaging headphones excellent color amazing beautiful super!,5,positive
+127,laptop,Happy with the box laptop ok it highly recommend!,5,positive
+128,kitchen,It on handle monday shop handle excellent love the blender very good,5,positive
+129,headphones,Box packaging noise cancelling very good broken noise cancelling!,3,neutral
+130,phone,Ok arrived disappointed with the price color camera very bad!,1,negative
+131,shoes,Shop sole beautiful price!,4,positive
+132,phone,Very good excellent camera box battery,5,positive
+133,headphones,Love the headphones love the noise cancelling terrible amazing great very bad!,5,positive
+134,books,Monday cheap plastic seller,1,negative
+135,headphones,Disappointed with the fake returned the sound late delivery bass monday fake!,1,negative
+136,headphones,Packaging box the stopped working noise cancelling,5,positive
+137,laptop,Color love the arrived laptop color the keyboard,3,neutral
+138,phone,Awful on battery ok stopped working box phone!,5,positive
+139,laptop,Box keyboard it battery it box love the!,4,positive
+140,kitchen,Shop stopped working packaging handle good quality broken poor quality!,1,negative
+141,laptop,Packaging great arrived laptop!,2,negative
+142,headphones,Monday noise cancelling good quality monday noise cancelling awful worth the money beautiful,5,positive
+143,shoes,Price seller excellent shoes good quality price,5,positive
+144,shoes,Seller fit very good good quality seller size seller worth the money worth the money!,5,positive
+145,phone,Late delivery seller on battery seller excellent ok,2,negative
+146,books,Love the great good quality great price,4,positive
+147,books,Monday print on cover amazing!,3,neutral
+148,headphones,Terrible highly recommend very good shop sound good quality box works perfectly,4,positive
+149,kitchen,Broken pan returned the late delivery on!,2,negative
+150,kitchen,Awful blender terrible cheap plastic never again handle very bad handle never again handle shop,1,negative
+151,phone,Seller phone it color it packaging monday battery,2,negative
+152,laptop,Arrived late delivery disappointed with the ok laptop waste of money late delivery,1,negative
+153,books,Arrived it good quality arrived cover,5,positive
+154,shoes,Waste of money shoes terrible shoes beautiful broken!,2,negative
+155,phone,Price color highly recommend battery,4,positive
+156,books,It disappointed with the stopped working color monday very bad story on,1,negative
+157,headphones,Seller bass ok headphones beautiful it seller on shop works perfectly,4,positive
+158,shoes,Box size super price shop size,3,neutral
+159,headphones,Beautiful color bass super the monday noise cancelling on stopped working!,5,positive
+160,shoes,Good quality size super works perfectly fit packaging beautiful shoes beautiful,4,positive
+161,phone,Fast delivery color phone love the on screen worth the money!,5,positive
+162,phone,Broken phone fake battery worth the money late delivery on screen waste of money on beautiful,3,neutral
+163,books,Excellent beautiful highly recommend amazing monday!,4,positive
+164,books,Amazing super love the print packaging super arrived beautiful book,4,positive
+165,books,Late delivery packaging good quality cover monday print arrived story seller book ok seller,3,neutral
+166,headphones,Late delivery noise cancelling packaging headphones waste of money awful waste of money bass stopped working price noise cancelling on!,2,negative
+167,headphones,Broken cheap plastic noise cancelling price terrible ok,2,negative
+168,laptop,Very bad broken price price ok screen!,1,negative
+169,books,It ok book ok story love the amazing very good color story happy with the,5,positive
+170,headphones,Happy with the shop price packaging!,2,negative
+171,books,Works perfectly story worth the money box it happy with the!,5,positive
+172,laptop,Packaging on price laptop returned the laptop,5,positive
+173,books,On the book awful story it cover on book great,4,positive
+174,kitchen,Great handle ok amazing blender excellent pan fast delivery pan monday,4,positive
+175,phone,Amazing battery waste of money happy with the battery,5,positive
+176,headphones,Happy with the bass the on bass packaging seller headphones love the sound,3,neutral
+177,headphones,Box headphones monday noise cancelling shop works perfectly sound!,5,positive
+178,phone,Good quality love the battery monday screen,4,positive
+179,kitchen,Box seller blender it seller handle on blender!,3,neutral
+180,books,Price print monday shop!,5,positive
+181,headphones,Seller headphones arrived sound disappointed with the bass amazing noise cancelling!,3,neutral
+182,shoes,Color fit ok excellent size seller size shop terrible late delivery fit highly recommend shoes!,4,positive
+183,books,Fast delivery cover shop story awful story,5,positive
+184,shoes,Amazing shoes it shoes highly recommend very good fit!,4,positive
+185,shoes,Works perfectly it highly recommend packaging size!,4,positive
+186,books,Box super it shop box good quality story!,5,positive
+187,shoes,Waste of money late delivery sole arrived seller sole,2,negative
+188,kitchen,Monday disappointed with the beautiful great blender fake it box box,5,positive
+189,laptop,Awful late delivery screen disappointed with the stopped working color waste of money keyboard,2,negative
+190,books,Excellent arrived seller monday monday beautiful book beautiful story,5,positive
+191,kitchen,It price seller very good late delivery,2,negative
+192,kitchen,Beautiful good quality amazing packaging lid box lid arrived,5,positive
+193,kitchen,The good quality pan good quality packaging happy with the handle arrived pan,4,positive
+194,headphones,Arrived ok bass fake monday bass,2,negative
+195,books,Shop love the cover broken on broken book,2,negative
+196,laptop,Awful fake keyboard packaging laptop arrived battery on monday on battery,2,negative
+197,kitchen,Highly recommend lid excellent fast delivery blender arrived the worth the money shop pan shop blender,5,positive
+198,shoes,Shop great monday size price!,5,positive
+199,books,It highly recommend works perfectly print great,4,positive
+200,laptop,Good quality screen shop ok the keyboard stopped working it keyboard!,3,neutral
+201,headphones,Arrived happy with the beautiful,4,positive
+202,shoes,Ok seller packaging!,4,positive
+203,books,Super book arrived the the amazing great price highly recommend!,5,positive
+204,kitchen,Fast delivery handle cheap plastic pan very good packaging pan monday worth the money on!,5,positive
+205,laptop,Packaging monday color it screen box the late delivery!,3,neutral
+206,shoes,Price sole it ok!,5,positive
+207,shoes,On sole the on good quality packaging shoes worth the money on monday!,5,positive
+208,kitchen,Poor quality lid works perfectly blender returned the price packaging pan late delivery arrived,2,negative
+209,laptop,Arrived monday monday fake color battery packaging never again battery,2,negative
+210,headphones,Packaging sound packaging great fast delivery noise cancelling monday box good quality noise cancelling,4,positive
+211,kitchen,Shop good quality works perfectly amazing great disappointed with the pan color!,5,positive
+212,laptop,The screen disappointed with the ok on color laptop works perfectly screen packaging the,5,positive
+213,books,The print box story excellent arrived excellent on,5,positive
+214,laptop,Amazing keyboard waste of money keyboard on battery awful seller late delivery screen excellent keyboard box,1,negative
+215,phone,Packaging camera monday works perfectly works perfectly beautiful battery beautiful cheap plastic,5,positive
+216,books,Love the great cover beautiful story great amazing!,4,positive
+217,kitchen,Monday blender ok handle great packaging great packaging handle good quality!,5,positive
+218,books,Color story terrible cover price book super book returned the monday disappointed with the terrible,1,negative
+219,headphones,It terrible sound late delivery awful,2,negative
+220,laptop,Ok screen shop good quality battery packaging keyboard excellent monday keyboard,5,positive
+221,laptop,Great arrived keyboard beautiful box,4,positive
+222,books,Broken highly recommend love the book great book monday story very bad story monday on cover!,4,positive
+223,phone,Color monday color disappointed with the phone excellent battery excellent,4,positive
+224,headphones,Great headphones monday headphones box very good sound packaging love the amazing sound arrived,4,positive
+225,books,Worth the money cover seller cheap plastic box print worth the money print,5,positive
+226,kitchen,Packaging handle monday cheap plastic stopped working blender monday,2,negative
+227,kitchen,Works perfectly good quality worth the money!,5,positive
+228,headphones,Disappointed with the ok on,4,positive
+229,phone,On color packaging,1,negative
+230,books,Stopped working story terrible love the arrived never again shop it book!,3,neutral
+231,headphones,Great noise cancelling excellent headphones box,5,positive
+232,laptop,Packaging poor quality on keyboard box fake seller battery the poor quality,1,negative
+233,headphones,Monday seller headphones monday sound arrived!,5,positive
+234,headphones,Seller on bass awful bass stopped working bass awful packaging sound broken!,2,negative
+235,kitchen,Very good arrived good quality returned the handle seller,4,positive
+236,shoes,Returned the packaging arrived terrible size returned the never again worth the money,3,neutral
+237,shoes,Packaging highly recommend fast delivery shoes good quality shoes it terrible sole shop,5,positive
+238,shoes,Excellent excellent works perfectly monday sole arrived!,5,positive
+239,headphones,Amazing love the monday box sound amazing monday the,5,positive
+240,shoes,Arrived good quality stopped working,5,positive
+241,kitchen,Shop amazing amazing arrived the arrived box lid color handle,4,positive
+242,books,Arrived arrived good quality waste of money waste of money on it cover stopped working!,2,negative
+243,shoes,Awful size seller box ok color color size,1,negative
+244,headphones,Poor quality highly recommend terrible very good,5,positive
+245,phone,Cheap plastic phone ok seller shop on!,3,neutral
+246,shoes,Box monday waste of money very good ok fit!,2,negative
+247,laptop,Monday awful terrible battery broken battery late delivery keyboard,1,negative
+248,shoes,Highly recommend sole works perfectly the amazing it excellent the ok,4,positive
+249,laptop,Good quality it excellent fast delivery laptop ok,5,positive
+250,laptop,Box battery shop arrived,3,neutral
+251,kitchen,Very bad awful shop seller it it blender ok color,2,negative
+252,books,Monday love the price happy with the it cover very good good quality story never again book,5,positive
+253,headphones,Shop headphones awful fake,1,negative
+254,phone,Stopped working screen worth the money battery seller screen it camera!,4,positive
+255,phone,On awful battery fake phone returned the!,1,negative
+256,shoes,Excellent seller poor quality sole price size price price happy with the,3,neutral
+257,laptop,Amazing late delivery seller price screen,3,neutral
+258,phone,Price happy with the phone excellent highly recommend battery super seller camera price camera price,5,positive
+259,headphones,Very good shop cheap plastic bass on good quality monday cheap plastic love the,5,positive
+260,phone,Arrived cheap plastic phone ok returned the never again phone returned the price camera shop,1,negative
+261,headphones,Cheap plastic on beautiful fast delivery!,3,neutral
+262,phone,Love the arrived phone awful beautiful camera,3,neutral
+263,shoes,Amazing sole the amazing on size super fit,4,positive
+264,books,Great very good story beautiful highly recommend beautiful monday story highly recommend,5,positive
+265,kitchen,Ok ok color!,4,positive
+266,kitchen,Ok ok lid happy with the pan highly recommend,3,neutral
+267,kitchen,Terrible lid the arrived pan returned the awful,2,negative
+268,phone,Ok late delivery shop price battery worth the money,4,positive
+269,laptop,Arrived battery price screen disappointed with the box price late delivery,1,negative
+270,kitchen,Box poor quality the lid!,2,negative
+271,laptop,Seller keyboard arrived battery color,5,positive
+272,books,Works perfectly happy with the price love the book super story amazing cover,5,positive
+273,headphones,Fast delivery monday noise cancelling it ok sound seller bass!,5,positive
+274,headphones,Excellent happy with the on bass fast delivery love the,4,positive
+275,books,Beautiful good quality cover it ok,4,positive
+276,shoes,Shop sole seller size love the fit worth the money fit,4,positive
+277,phone,Box love the box color camera the beautiful,5,positive
+278,laptop,Very bad keyboard shop beautiful screen monday,5,positive
+279,laptop,Terrible battery monday screen disappointed with the waste of money screen broken shop screen,1,negative
+280,laptop,Never again laptop disappointed with the color,1,negative
+281,headphones,Disappointed with the super cheap plastic,4,positive
+282,books,Very good fast delivery happy with the!,5,positive
+283,books,Highly recommend shop fast delivery story good quality story works perfectly good quality book monday box print,5,positive
+284,headphones,Price noise cancelling seller late delivery poor quality sound monday returned the sound very bad on,1,negative
+285,books,Ok print packaging very bad returned the disappointed with the,3,neutral
+286,phone,Arrived super good quality fast delivery,4,positive
+287,kitchen,It worth the money it lid fast delivery very bad blender amazing!,5,positive
+288,phone,Worth the money worth the money arrived screen!,4,positive
+289,books,Excellent worth the money cover color love the it packaging love the,4,positive
+290,shoes,Price fit price fit arrived monday monday amazing,5,positive
+291,laptop,Shop poor quality it shop keyboard ok keyboard,2,negative
+292,kitchen,Ok handle packaging the handle highly recommend handle on very good works perfectly lid,5,positive
+293,headphones,Fast delivery packaging sound very good bass seller!,3,neutral
+294,kitchen,Great good quality great very good box blender arrived amazing,4,positive
+295,headphones,Poor quality noise cancelling on headphones worth the money seller packaging the bass works perfectly headphones,5,positive
+296,phone,Excellent box box the worth the money battery!,4,positive
+297,laptop,Color fast delivery battery shop amazing screen it color color,5,positive
+298,shoes,Color waste of money beautiful fit color size color price size returned the fit,4,positive
+299,shoes,On great shoes beautiful it!,5,positive
+300,phone,Arrived poor quality disappointed with the camera on terrible arrived price shop!,1,negative
+301,headphones,Great beautiful works perfectly color disappointed with the the bass love the bass works perfectly sound,5,positive
+302,headphones,Arrived bass seller headphones very good,5,positive
+303,phone,Seller ok beautiful shop!,4,positive
+304,shoes,Never again good quality very good fit highly recommend size color fit waste of money sole,5,positive
+305,headphones,Amazing on the happy with the monday super,5,positive
+306,laptop,Ok terrible box box broken,1,negative
+307,phone,Shop price screen never again good quality works perfectly love the,5,positive
+308,headphones,Fast delivery super cheap plastic bass,3,neutral
+309,kitchen,Amazing ok lid beautiful amazing handle the super color,5,positive
+310,books,Disappointed with the color seller shop cheap plastic story stopped working!,1,negative
+311,shoes,Amazing shop love the shoes the it,5,positive
+312,kitchen,Excellent blender very good waste of money monday blender good quality!,4,positive
+313,phone,It beautiful fast delivery beautiful box battery happy with the camera,5,positive
+314,shoes,Beautiful shop price,4,positive
+315,kitchen,Seller color lid great super lid good quality,4,positive
+316,phone,On fast delivery phone late delivery highly recommend phone cheap plastic battery amazing poor quality,3,neutral
+317,shoes,Never again love the shoes it cheap plastic shoes box color arrived shoes!,2,negative
+318,headphones,Shop price it box bass very good color,4,positive
+319,headphones,Box headphones the works perfectly headphones happy with the monday monday headphones color great,4,positive
+320,laptop,Excellent battery very bad screen monday shop shop worth the money,1,negative
+321,phone,Good quality camera box happy with the great screen price very good camera disappointed with the!,5,positive
+322,headphones,Worth the money sound packaging packaging headphones,5,positive
+323,kitchen,Love the shop very good,5,positive
+324,phone,It seller broken beautiful battery packaging!,4,positive
+325,kitchen,Color terrible lid shop handle arrived late delivery super handle!,3,neutral
+326,phone,On seller battery ok stopped working screen excellent shop,4,positive
+327,phone,Amazing packaging shop works perfectly camera!,5,positive
+328,headphones,The good quality monday excellent sound works perfectly bass beautiful super happy with the,4,positive
+329,headphones,Amazing excellent sound very good,4,positive
+330,headphones,Worth the money color good quality good quality late delivery ok!,5,positive
+331,books,Super on shop book awful print,1,negative
+332,books,Packaging story shop print price book ok story ok late delivery shop,3,neutral
+333,laptop,Worth the money arrived beautiful keyboard terrible late delivery excellent battery!,4,positive
+334,headphones,The price noise cancelling packaging bass very good it sound,4,positive
+335,kitchen,Monday lid worth the money great love the highly recommend fast delivery super pan super!,4,positive
+336,headphones,Arrived color poor quality price noise cancelling box,4,positive
+337,books,Returned the seller stopped working print returned the terrible arrived fake!,1,negative
+338,phone,Awful battery good quality phone ok on,3,neutral
+339,headphones,Seller bass price price packaging very bad bass on broken bass disappointed with the noise cancelling!,1,negative
+340,headphones,Good quality color noise cancelling shop!,4,positive
+341,laptop,Monday never again seller on price screen amazing stopped working keyboard,3,neutral
+342,headphones,Cheap plastic sound ok headphones fake,3,neutral
+343,headphones,On packaging very bad amazing happy with the noise cancelling!,4,positive
+344,headphones,Monday never again headphones packaging,2,negative
+345,shoes,Works perfectly worth the money shoes monday on fit good quality fit shop monday excellent fit,4,positive
+346,headphones,Amazing super bass very good bass beautiful fast delivery,4,positive
+347,headphones,Highly recommend bass cheap plastic ok noise cancelling returned the worth the money it,3,neutral
+348,headphones,It arrived sound arrived headphones the good quality color arrived,4,positive
+349,phone,Works perfectly arrived camera on worth the money amazing box good quality,5,positive
+350,kitchen,The lid late delivery blender awful blender,1,negative
+351,kitchen,Highly recommend good quality super it price happy with the,4,positive
+352,kitchen,On very good price lid packaging pan,5,positive
+353,phone,Seller on battery seller it battery worth the money camera super battery packaging phone price!,5,positive
+354,books,Great price highly recommend excellent packaging arrived book great,5,positive
+355,kitchen,Very good very good amazing lid waste of money lid beautiful,5,positive
+356,kitchen,Monday great the arrived the box,5,positive
+357,kitchen,Never again poor quality ok handle stopped working stopped working stopped working handle,1,negative
+358,headphones,Works perfectly very bad sound fast delivery headphones works perfectly ok shop!,5,positive
+359,shoes,Ok never again shop cheap plastic,1,negative
+360,laptop,It on happy with the arrived works perfectly,4,positive
+361,books,Arrived super color cover worth the money highly recommend excellent color story very good,5,positive
+362,shoes,Good quality poor quality seller shoes never again very bad amazing ok,3,neutral
+363,phone,It price arrived color fake!,1,negative
+364,phone,Fast delivery super ok shop,4,positive
+365,kitchen,Very good handle the lid shop blender box lid very bad super blender great handle,4,positive
+366,laptop,Arrived on screen price terrible keyboard!,1,negative
+367,shoes,Color poor quality sole arrived,4,positive
+368,shoes,Seller seller fit the ok price shop packaging,3,neutral
+369,headphones,Awful noise cancelling late delivery sound it headphones!,2,negative
+370,laptop,Poor quality beautiful works perfectly screen ok super good quality laptop on laptop highly recommend,5,positive
+371,phone,Worth the money phone it excellent great highly recommend camera love the!,5,positive
+372,laptop,Amazing laptop broken ok fake screen on beautiful!,4,positive
+373,books,Monday great color cover very bad packaging book,4,positive
+374,kitchen,The excellent happy with the very bad lid works perfectly cheap plastic handle cheap plastic packaging!,3,neutral
+375,laptop,Works perfectly beautiful arrived keyboard!,4,positive
+376,laptop,Happy with the disappointed with the it love the arrived packaging amazing seller screen!,5,positive
+377,shoes,Worth the money sole amazing shoes it fit amazing fit!,5,positive
+378,books,Color book amazing happy with the beautiful story works perfectly,4,positive
+379,books,Amazing good quality monday story amazing color,4,positive
+380,phone,It battery arrived stopped working camera packaging fake it it poor quality camera,3,neutral
+381,phone,Happy with the great camera shop phone ok,4,positive
+382,shoes,Love the shoes the it very good sole seller shoes on,4,positive
+383,kitchen,Happy with the excellent handle good quality blender,5,positive
+384,phone,Color phone super battery box phone poor quality happy with the box beautiful excellent,5,positive
+385,kitchen,Love the lid it color on blender ok price,5,positive
+386,laptop,Arrived laptop great it screen color on screen the,5,positive
+387,kitchen,Happy with the stopped working pan price poor quality blender,3,neutral
+388,books,Price beautiful on highly recommend it it awful,5,positive
+389,headphones,Monday box excellent bass on!,4,positive
+390,phone,Awful the battery fast delivery very good camera shop camera happy with the worth the money battery,3,neutral
+391,shoes,On size price great,5,positive
+392,laptop,Super keyboard very good battery late delivery keyboard ok screen the screen!,4,positive
+393,shoes,Ok it price seller size price box color late delivery size,5,positive
+394,books,Monday story happy with the cover late delivery shop works perfectly,5,positive
+395,shoes,On works perfectly ok size price size the awful,4,positive
+396,kitchen,It lid color on pan monday handle,5,positive
+397,laptop,Beautiful laptop returned the very good seller screen very good it screen very good,5,positive
+398,headphones,Excellent bass color the it amazing worth the money it worth the money,5,positive
+399,shoes,Shop box disappointed with the very bad size,1,negative
+400,laptop,Beautiful highly recommend ok!,4,positive
+401,shoes,Super sole on size arrived works perfectly sole waste of money disappointed with the shoes,3,neutral
+402,headphones,Never again ok headphones fake sound monday bass shop stopped working,1,negative
+403,kitchen,Cheap plastic pan terrible stopped working waste of money never again handle very bad handle monday!,1,negative
+404,kitchen,Ok handle works perfectly color box,4,positive
+405,phone,Fake ok screen packaging monday,1,negative
+406,phone,On seller fast delivery seller screen beautiful screen,4,positive
+407,books,On it story excellent beautiful it cover price good quality,4,positive
+408,laptop,Late delivery late delivery box awful laptop monday keyboard it highly recommend shop keyboard!,1,negative
+409,headphones,Price fast delivery bass love the the bass box headphones,4,positive
+410,shoes,The fit price size fake very bad sole fast delivery worth the money size,1,negative
+411,shoes,Seller super shoes fake monday box sole box size seller shoes!,5,positive
+412,laptop,On price keyboard color screen poor quality keyboard disappointed with the terrible battery fake keyboard awful battery!,2,negative
+413,kitchen,Works perfectly blender ok waste of money shop,3,neutral
+414,kitchen,Very bad handle packaging handle returned the pan terrible,1,negative
+415,laptop,Monday keyboard happy with the screen ok happy with the box highly recommend screen fast delivery!,5,positive
+416,shoes,Arrived highly recommend sole broken shoes,3,neutral
+417,phone,Packaging packaging it monday camera color,1,negative
+418,kitchen,Super works perfectly pan color worth the money love the pan super lid seller handle fast delivery,5,positive
+419,laptop,On laptop broken laptop stopped working seller monday screen,2,negative
+420,shoes,Shop color size disappointed with the seller box the on,1,negative
+421,headphones,Returned the returned the seller bass late delivery color seller headphones,1,negative
+422,kitchen,The works perfectly arrived handle returned the waste of money love the pan on blender,5,positive
+423,books,The cover it packaging highly recommend seller story love the beautiful book,4,positive
+424,books,The cover monday super good quality,5,positive
+425,phone,Terrible phone on box screen stopped working seller phone disappointed with the,3,neutral
+426,headphones,Disappointed with the sound color bass cheap plastic waste of money bass color very bad,1,negative
+427,phone,The screen excellent works perfectly great amazing fast delivery,5,positive
+428,shoes,Shop price shoes price fit packaging size happy with the super color happy with the size,4,positive
+429,laptop,On arrived good quality monday great screen seller laptop super,5,positive
+430,laptop,Never again screen cheap plastic stopped working late delivery on keyboard stopped working awful,2,negative
+431,laptop,Very good keyboard beautiful beautiful price excellent screen,5,positive
+432,shoes,Box fit price fast delivery stopped working on size works perfectly stopped working,1,negative
+433,kitchen,Waste of money lid awful the lid on great disappointed with the it lid box!,1,negative
+434,shoes,Ok worth the money monday sole shop the,2,negative
+435,books,Awful the cheap plastic waste of money cover monday cover the cover!,2,negative
+436,phone,It color battery fast delivery price seller the phone!,5,positive
+437,headphones,Very bad monday amazing sound beautiful headphones color sound cheap plastic seller sound box noise cancelling!,3,neutral
+438,headphones,Happy with the headphones it headphones box!,5,positive
+439,kitchen,The lid price never again love the handle box handle super ok blender color,4,positive
+440,shoes,Packaging on price fit,2,negative
+441,phone,Fast delivery color works perfectly battery box monday camera color,5,positive
+442,laptop,On arrived screen seller,2,negative
+443,kitchen,Excellent packaging on never again!,1,negative
+444,kitchen,Arrived fast delivery it,1,negative
+445,headphones,Beautiful happy with the super highly recommend ok color great works perfectly,5,positive
+446,kitchen,Fast delivery fast delivery very good handle!,5,positive
+447,phone,The battery ok shop box!,4,positive
+448,headphones,Late delivery sound the color headphones great!,3,neutral
+449,books,Fast delivery print happy with the happy with the monday book cheap plastic on excellent cover beautiful!,4,positive
+450,kitchen,Works perfectly worth the money the beautiful shop on,4,positive
+451,kitchen,Never again box never again!,1,negative
+452,headphones,Arrived returned the bass shop price very bad headphones,2,negative
+453,phone,Arrived box price phone waste of money screen disappointed with the arrived!,1,negative
+454,phone,Monday fast delivery arrived phone fast delivery arrived very good battery box camera stopped working phone,5,positive
+455,shoes,Waste of money very bad broken size cheap plastic poor quality,2,negative
+456,phone,Great arrived camera good quality camera beautiful camera highly recommend love the camera seller shop!,4,positive
+457,shoes,Worth the money arrived sole very good fit arrived never again fast delivery great shoes shop!,4,positive
+458,headphones,Stopped working excellent headphones very bad color packaging awful bass,1,negative
+459,laptop,It laptop great cheap plastic excellent,4,positive
+460,kitchen,Amazing price handle shop handle poor quality,4,positive
+461,shoes,Fast delivery packaging it beautiful never again happy with the fit packaging fast delivery,5,positive
+462,phone,Great box monday phone price color it,4,positive
+463,laptop,Ok terrible screen on,1,negative
+464,laptop,Super arrived color color packaging packaging packaging color,3,neutral
+465,headphones,It box headphones terrible sound,3,neutral
+466,laptop,Highly recommend keyboard price keyboard broken excellent!,3,neutral
+467,books,Late delivery box cover the monday fake price,4,positive
+468,shoes,Stopped working on great sole broken monday size it sole packaging,3,neutral
+469,laptop,On stopped working returned the battery!,2,negative
+470,books,Very bad returned the story super book ok returned the cover highly recommend arrived,3,neutral
+471,headphones,Returned the ok broken price headphones love the bass waste of money poor quality!,1,negative
+472,shoes,Broken great highly recommend arrived,5,positive
+473,laptop,Broken great never again cheap plastic battery awful keyboard arrived screen color!,2,negative
+474,books,Fake seller print disappointed with the story waste of money on very bad waste of money book seller,1,negative
+475,kitchen,Price seller lid late delivery packaging arrived,3,neutral
+476,phone,Late delivery camera highly recommend battery price camera packaging camera it highly recommend screen love the battery works perfectly,5,positive
+477,phone,Amazing battery seller excellent screen very good highly recommend color phone color phone!,5,positive
+478,books,Color price never again super color fast delivery seller print!,5,positive
+479,books,Arrived highly recommend price story box story box print happy with the broken print,4,positive
+480,headphones,Love the bass shop shop bass fake headphones fast delivery!,4,positive
+481,books,Arrived price monday stopped working seller,3,neutral
+482,laptop,Fast delivery color fast delivery fake screen returned the,4,positive
+483,kitchen,Seller fake disappointed with the returned the lid returned the,1,negative
+484,books,The very good story worth the money story worth the money it very good works perfectly story monday print,4,positive
+485,headphones,Highly recommend excellent monday it the on,4,positive
+486,headphones,Returned the the headphones beautiful,3,neutral
+487,shoes,Fast delivery great very good shoes happy with the shop sole super arrived,4,positive
+488,laptop,Good quality screen amazing good quality works perfectly keyboard works perfectly,4,positive
+489,phone,Works perfectly phone happy with the box camera,4,positive
+490,books,Box print good quality ok,5,positive
+491,headphones,Monday price arrived,1,negative
+492,kitchen,Shop it on pan the,5,positive
+493,shoes,Fast delivery shoes ok price great good quality shoes it shoes the it!,4,positive
+494,kitchen,Very good pan arrived color box pan highly recommend packaging pan!,5,positive
+495,books,Color shop works perfectly story late delivery happy with the story happy with the print,4,positive
+496,shoes,Great shoes arrived love the terrible works perfectly never again!,3,neutral
+497,headphones,On noise cancelling amazing sound box bass beautiful on headphones super noise cancelling price!,4,positive
+498,kitchen,Color beautiful disappointed with the handle packaging shop stopped working fake pan never again handle,1,negative
+499,shoes,Shop excellent waste of money monday fake sole,1,negative
+500,laptop,Arrived super happy with the laptop ok packaging,4,positive
+501,headphones,Broken box noise cancelling late delivery sound box poor quality monday disappointed with the sound poor quality bass,1,negative
+502,kitchen,Color pan arrived handle super love the terrible,5,positive
+503,phone,Good quality battery happy with the excellent it battery disappointed with the arrived,5,positive
+504,books,It shop it it story color good quality!,4,positive
+505,phone,Shop highly recommend color fake monday camera poor quality shop,5,positive
+506,phone,Broken highly recommend battery good quality fake disappointed with the,3,neutral
+507,phone,Arrived monday price amazing phone it phone,5,positive
+508,books,Highly recommend returned the print seller shop cover,2,negative
+509,phone,Returned the battery the the battery late delivery,2,negative
+510,laptop,Color seller packaging screen seller keyboard color screen seller laptop,5,positive
+511,books,Poor quality print price on print the shop highly recommend,4,positive
+512,books,It packaging great monday story the print!,5,positive
+513,laptop,Highly recommend fast delivery box battery price worth the money,5,positive
+514,shoes,Highly recommend fast delivery sole highly recommend shop arrived fit it waste of money size!,5,positive
+515,headphones,Never again works perfectly price arrived shop box,3,neutral
+516,phone,Very good very good phone beautiful shop price phone arrived color!,5,positive
+517,books,Amazing returned the excellent cover packaging price box book!,5,positive
+518,shoes,Excellent beautiful the fast delivery!,4,positive
+519,books,Very bad book it broken cover broken book on seller poor quality book awful book,1,negative
+520,laptop,Awful on the battery amazing beautiful super the screen highly recommend screen!,5,positive
+521,books,Stopped working price print price print,2,negative
+522,kitchen,Box color handle broken super lid happy with the!,5,positive
+523,kitchen,Amazing fast delivery fast delivery lid amazing love the love the,4,positive
+524,books,The cover happy with the story it story the on super print happy with the great book,5,positive
+525,phone,Excellent shop camera shop screen,5,positive
+526,headphones,Fast delivery returned the noise cancelling excellent seller noise cancelling excellent beautiful,5,positive
+527,phone,Very bad price phone packaging stopped working it screen!,1,negative
+528,phone,Packaging screen worth the money screen love the arrived battery beautiful very good seller!,4,positive
+529,books,Packaging cover works perfectly beautiful monday worth the money print super it!,4,positive
+530,headphones,Works perfectly on fast delivery sound,5,positive
+531,kitchen,Fast delivery pan waste of money seller awful monday cheap plastic pan!,3,neutral
+532,shoes,Super highly recommend arrived fast delivery seller shoes love the!,5,positive
+533,books,Good quality fast delivery late delivery color highly recommend cover,5,positive
+534,laptop,Arrived keyboard works perfectly it keyboard great screen arrived works perfectly,3,neutral
+535,shoes,Super it on,3,neutral
+536,shoes,Arrived shop sole monday shoes arrived shoes highly recommend monday works perfectly it shoes,4,positive
+537,phone,Monday cheap plastic it screen,2,negative
+538,kitchen,Good quality blender happy with the handle packaging lid super price packaging!,5,positive
+539,laptop,Excellent box arrived,4,positive
+540,shoes,Packaging late delivery fake sole seller fake color shoes shop shoes disappointed with the fit,3,neutral
+541,kitchen,Packaging highly recommend monday amazing super it pan very good,4,positive
+542,headphones,Monday bass shop on beautiful,4,positive
+543,phone,Broken battery broken arrived phone late delivery it ok box phone price!,2,negative
+544,headphones,Box shop broken,5,positive
+545,shoes,Excellent size love the color size!,4,positive
+546,laptop,The screen super seller seller,2,negative
+547,phone,Never again broken great shop it battery,3,neutral
+548,shoes,Returned the monday shoes on size,2,negative
+549,books,Never again story fake arrived very bad cover late delivery box book returned the,1,negative
+550,headphones,Beautiful monday the broken cheap plastic late delivery noise cancelling color,1,negative
+551,kitchen,Very bad awful terrible pan packaging lid shop monday blender,2,negative
+552,headphones,Worth the money amazing seller shop ok noise cancelling,4,positive
+553,phone,Highly recommend worth the money box returned the highly recommend battery,4,positive
+554,phone,Fast delivery phone excellent phone highly recommend worth the money beautiful packaging shop color,5,positive
+555,books,Excellent cover worth the money story highly recommend shop very good story!,5,positive
+556,headphones,Great fast delivery headphones happy with the!,3,neutral
+557,shoes,It shop shop sole monday sole worth the money sole highly recommend packaging very good,4,positive
+558,kitchen,Returned the handle packaging poor quality lid seller never again on lid late delivery shop,2,negative
+559,laptop,Shop screen works perfectly highly recommend laptop beautiful seller screen on on screen it,5,positive
+560,kitchen,Arrived lid highly recommend blender amazing handle the blender price handle color handle!,5,positive
+561,laptop,Great screen price it shop it waste of money laptop it fast delivery!,5,positive
+562,phone,Very good screen box beautiful stopped working arrived very bad color,4,positive
+563,headphones,Fast delivery sound fast delivery fast delivery bass waste of money,5,positive
+564,books,The super box it price highly recommend cover awful amazing,5,positive
+565,phone,Works perfectly battery the very good battery!,4,positive
+566,books,Ok arrived it book very bad shop cover,2,negative
+567,phone,Ok on screen late delivery phone disappointed with the,2,negative
+568,laptop,Works perfectly battery very good excellent broken laptop color works perfectly great super,4,positive
+569,headphones,Fake very bad seller headphones box bass never again seller headphones arrived headphones cheap plastic,2,negative
+570,laptop,Ok very good keyboard color,5,positive
+571,kitchen,Box price blender broken color pan,3,neutral
+572,books,Broken the story packaging beautiful seller the!,3,neutral
+573,phone,Price battery arrived screen fast delivery happy with the!,4,positive
+574,kitchen,Terrible blender very bad the pan monday handle broken!,2,negative
+575,headphones,Very good packaging sound monday color cheap plastic monday,3,neutral
+576,headphones,Box sound packaging it,1,negative
+577,laptop,It laptop super fake fast delivery keyboard arrived,3,neutral
+578,laptop,Happy with the keyboard seller battery amazing very good price great!,5,positive
+579,books,Returned the color ok print amazing,5,positive
+580,headphones,Packaging sound highly recommend ok great good quality the arrived,4,positive
+581,laptop,Excellent screen monday the fake box!,2,negative
+582,shoes,Love the packaging cheap plastic beautiful highly recommend size shop,4,positive
+583,laptop,Fast delivery stopped working amazing keyboard packaging amazing keyboard super screen arrived very good,5,positive
+584,shoes,Very bad sole happy with the works perfectly fit very good it very good shoes excellent fit,4,positive
+585,kitchen,Box price good quality on beautiful cheap plastic happy with the,4,positive
+586,kitchen,Love the the monday lid great!,5,positive
+587,laptop,Worth the money shop battery awful battery good quality box color battery very bad box,2,negative
+588,books,Very good cover box great,5,positive
+589,books,Love the book the book monday good quality good quality color amazing story amazing!,4,positive
+590,books,Beautiful story price color cover price works perfectly,1,negative
+591,phone,Great very bad ok arrived on camera box battery the,4,positive
+592,headphones,Beautiful price seller headphones box amazing,5,positive
+593,headphones,Price returned the sound box headphones seller waste of money never again!,1,negative
+594,laptop,Great excellent great!,4,positive
+595,books,Broken love the price arrived ok poor quality very bad cover,3,neutral
+596,shoes,Seller very bad size price never again seller size shop sole shop fit,3,neutral
+597,laptop,Terrible monday screen happy with the arrived battery color battery monday!,4,positive
+598,books,Ok the box color monday cover shop book love the book highly recommend,4,positive
+599,headphones,Very good excellent beautiful price beautiful headphones,4,positive
+600,phone,Great awful waste of money waste of money phone box,1,negative
+601,phone,On screen ok fast delivery beautiful the amazing seller worth the money,4,positive
+602,shoes,Broken sole shop on monday arrived sole awful sole it,2,negative
+603,shoes,Shop ok arrived packaging fit the arrived shoes,5,positive
+604,shoes,Box arrived size returned the shop super sole arrived shoes,4,positive
+605,headphones,Love the fast delivery on headphones good quality,4,positive
+606,phone,Returned the price battery super monday phone packaging,4,positive
+607,shoes,Seller shoes highly recommend fit box size great box ok size the the sole,4,positive
+608,books,Arrived broken story arrived fake book monday,1,negative
+609,headphones,Fast delivery headphones happy with the packaging headphones fast delivery!,5,positive
+610,phone,Excellent screen love the phone very good love the battery!,5,positive
+611,shoes,Monday packaging sole shop fit love the size packaging,3,neutral
+612,phone,It camera on fast delivery!,4,positive
+613,kitchen,Packaging lid good quality monday seller lid!,5,positive
+614,kitchen,Cheap plastic poor quality blender good quality broken pan price blender it highly recommend color!,4,positive
+615,kitchen,Beautiful handle shop handle it,5,positive
+616,shoes,Fast delivery size excellent happy with the ok sole stopped working size the sole it size amazing,4,positive
+617,shoes,Broken size fast delivery poor quality sole,2,negative
+618,phone,Love the packaging box on battery happy with the beautiful beautiful,5,positive
+619,shoes,Ok shoes super on size,4,positive
+620,shoes,It on size love the shoes amazing shoes,5,positive
+621,shoes,Disappointed with the returned the fit fake fit cheap plastic seller monday,2,negative
+622,headphones,Happy with the seller noise cancelling worth the money fast delivery ok sound love the arrived box sound,4,positive
+623,phone,The very bad phone waste of money never again seller screen good quality beautiful battery!,5,positive
+624,kitchen,Shop packaging beautiful shop super,4,positive
+625,phone,Highly recommend happy with the worth the money battery seller shop on camera,5,positive
+626,books,Monday shop book beautiful print fast delivery cover shop,5,positive
+627,books,Highly recommend print monday on ok the print,5,positive
+628,laptop,Very good it amazing beautiful highly recommend laptop very good!,5,positive
+629,headphones,Excellent terrible ok color bass poor quality works perfectly noise cancelling,5,positive
+630,laptop,Stopped working screen price laptop stopped working it keyboard never again battery terrible keyboard fake,1,negative
+631,headphones,Highly recommend on the shop noise cancelling color headphones returned the the box,4,positive
+632,shoes,Beautiful fit fake size monday size returned the works perfectly poor quality love the beautiful,3,neutral
+633,headphones,It it noise cancelling box amazing bass,4,positive
+634,books,On print good quality story fast delivery amazing,5,positive
+635,phone,Works perfectly never again box phone happy with the super screen great packaging camera amazing,4,positive
+636,phone,Super ok camera great camera,4,positive
+637,books,Packaging print broken it disappointed with the price price,1,negative
+638,kitchen,On lid packaging terrible,5,positive
+639,kitchen,Shop on the pan works perfectly packaging amazing excellent,4,positive
+640,shoes,Late delivery shoes awful it shop on,2,negative
+641,headphones,Returned the sound monday sound late delivery terrible,2,negative
+642,laptop,Super beautiful screen great broken price laptop monday keyboard shop keyboard,5,positive
+643,shoes,Packaging good quality sole shop amazing the size stopped working!,3,neutral
+644,headphones,On poor quality amazing sound on sound,3,neutral
+645,shoes,Great fit box shop amazing seller waste of money shoes super arrived,3,neutral
+646,kitchen,Stopped working handle worth the money pan works perfectly returned the very good handle love the lid super lid disappointed with the handle,5,positive
+647,phone,Monday phone highly recommend color beautiful very good the fast delivery color battery!,5,positive
+648,shoes,Super box fast delivery fit amazing fit ok box shop shoes color shoes,4,positive
+649,headphones,Excellent seller monday returned the,5,positive
+650,phone,Late delivery battery great price shop excellent screen disappointed with the battery,4,positive
+651,shoes,Awful fake terrible price very bad sole,1,negative
+652,books,The poor quality monday book disappointed with the ok the cover waste of money,1,negative
+653,headphones,Amazing worth the money box bass color!,3,neutral
+654,phone,Super box screen it very good color battery monday,5,positive
+655,phone,Highly recommend worth the money excellent never again monday battery worth the money the,5,positive
+656,kitchen,On beautiful beautiful pan the,5,positive
+657,shoes,Packaging happy with the arrived ok great beautiful,4,positive
+658,laptop,Fake waste of money packaging seller fake screen,1,negative
+659,shoes,Disappointed with the it shoes stopped working size color great good quality size good quality sole ok fit,5,positive
+660,shoes,Monday very good size fast delivery box fit ok the good quality,4,positive
+661,phone,Late delivery screen poor quality on camera stopped working broken monday cheap plastic,2,negative
+662,books,Highly recommend print beautiful print super cover works perfectly arrived!,5,positive
+663,shoes,Price arrived size amazing fit box seller fit box sole ok the,5,positive
+664,shoes,The size shop size broken awful excellent highly recommend it excellent,3,neutral
+665,phone,Stopped working arrived arrived awful phone,1,negative
+666,laptop,Late delivery excellent screen packaging!,4,positive
+667,kitchen,Never again seller pan color blender color lid price on box,2,negative
+668,headphones,Works perfectly great very good bass broken on,3,neutral
+669,shoes,Great packaging beautiful,4,positive
+670,kitchen,Very bad box pan the blender the handle box handle seller,3,neutral
+671,laptop,On battery love the it laptop love the super!,4,positive
+672,headphones,Very bad price late delivery it shop bass on noise cancelling color bass terrible sound,2,negative
+673,shoes,Arrived works perfectly great size never again,4,positive
+674,phone,Fast delivery monday shop screen packaging super phone,5,positive
+675,books,Seller super book ok on story,5,positive
+676,laptop,Box battery it box arrived box great!,4,positive
+677,kitchen,Monday excellent monday excellent!,5,positive
+678,kitchen,The blender terrible shop love the pan color pan,1,negative
+679,kitchen,It blender happy with the on lid worth the money color pan!,4,positive
+680,books,Love the love the box print amazing worth the money,5,positive
+681,books,Color story waste of money fast delivery seller stopped working cover worth the money print it good quality,3,neutral
+682,kitchen,Color worth the money arrived terrible!,5,positive
+683,kitchen,Works perfectly amazing arrived blender,4,positive
+684,phone,Ok very bad camera returned the on screen arrived never again super,3,neutral
+685,books,Monday print ok shop book,5,positive
+686,phone,The phone packaging box price the monday screen box love the!,5,positive
+687,shoes,Shop sole great shop good quality shoes fast delivery excellent super!,5,positive
+688,laptop,Great amazing keyboard fast delivery highly recommend monday,5,positive
+689,phone,Shop happy with the packaging fast delivery monday camera,4,positive
+690,shoes,Terrible fit color the size returned the color monday seller,3,neutral
+691,phone,Fake worth the money shop highly recommend very good camera the it price phone,4,positive
+692,headphones,Box sound box on noise cancelling highly recommend packaging arrived great,5,positive
+693,phone,Amazing screen amazing beautiful worth the money screen arrived phone super box phone!,5,positive
+694,shoes,Stopped working fit stopped working packaging waste of money good quality,1,negative
+695,books,Packaging print color book fast delivery worth the money story,5,positive
+696,headphones,Price waste of money ok packaging noise cancelling,2,negative
+697,kitchen,Box lid love the arrived box great love the lid amazing handle amazing pan,5,positive
+698,laptop,Terrible happy with the love the price works perfectly screen color,5,positive
+699,laptop,Works perfectly battery worth the money battery beautiful,5,positive
+700,phone,Excellent fast delivery box screen worth the money super works perfectly screen super ok,4,positive
+701,kitchen,Super seller handle happy with the pan,4,positive
+702,headphones,The sound very good highly recommend,5,positive
+703,headphones,Worth the money bass broken headphones highly recommend arrived worth the money,4,positive
+704,kitchen,Ok shop late delivery seller pan good quality on pan awful lid works perfectly blender,3,neutral
+705,laptop,Box beautiful keyboard seller color packaging laptop,5,positive
+706,kitchen,Worth the money excellent pan returned the amazing!,4,positive
+707,phone,Amazing amazing seller works perfectly battery!,4,positive
+708,phone,Terrible color the phone late delivery,1,negative
+709,phone,Love the super ok arrived,4,positive
+710,books,Amazing cover beautiful print price price seller arrived story great works perfectly!,5,positive
+711,laptop,Terrible ok awful screen cheap plastic,1,negative
+712,shoes,Fake awful late delivery shoes returned the sole stopped working!,2,negative
+713,headphones,On excellent ok headphones the arrived noise cancelling,5,positive
+714,phone,Seller worth the money phone worth the money worth the money excellent!,4,positive
+715,kitchen,Late delivery handle terrible cheap plastic it stopped working broken cheap plastic,2,negative
+716,kitchen,Packaging lid excellent awful shop pan returned the very bad,1,negative
+717,headphones,Disappointed with the poor quality love the headphones good quality works perfectly noise cancelling,4,positive
+718,headphones,Amazing happy with the beautiful,5,positive
+719,laptop,Love the box keyboard amazing it,3,neutral
+720,phone,Works perfectly very good screen monday camera super happy with the beautiful arrived color,4,positive
+721,laptop,Terrible keyboard box stopped working keyboard super seller terrible battery it disappointed with the battery!,1,negative
+722,phone,Super super price phone the phone color,4,positive
+723,kitchen,Beautiful super pan seller stopped working packaging the lid,5,positive
+724,phone,Shop price arrived seller worth the money ok,4,positive
+725,laptop,Seller good quality shop screen,5,positive
+726,phone,The price battery excellent phone works perfectly highly recommend screen very good phone,5,positive
+727,phone,Beautiful love the camera works perfectly amazing beautiful happy with the fast delivery,5,positive
+728,books,Color book arrived it print excellent super,3,neutral
+729,kitchen,Amazing monday box lid good quality pan on worth the money monday packaging pan,4,positive
+730,kitchen,Worth the money pan price arrived blender the lid worth the money,5,positive
+731,laptop,On ok disappointed with the stopped working terrible fake late delivery!,2,negative
+732,phone,Stopped working returned the returned the screen never again camera waste of money camera,1,negative
+733,shoes,The highly recommend on monday monday fast delivery amazing!,4,positive
+734,laptop,Highly recommend laptop color laptop seller ok screen worth the money works perfectly works perfectly battery,4,positive
+735,phone,Stopped working screen waste of money phone arrived very bad very good phone,2,negative
+736,books,Fake very good monday print price,3,neutral
+737,books,Shop excellent cheap plastic!,5,positive
+738,books,Happy with the good quality highly recommend,4,positive
+739,shoes,Monday size amazing color on,4,positive
+740,laptop,Amazing terrible fast delivery beautiful!,5,positive
+741,books,Arrived happy with the amazing,5,positive
+742,phone,Ok great phone super amazing price battery,5,positive
+743,laptop,Beautiful on ok highly recommend highly recommend box fast delivery screen ok!,4,positive
+744,kitchen,Monday blender great the blender,4,positive
+745,phone,Late delivery poor quality ok screen returned the terrible,1,negative
+746,books,Disappointed with the awful late delivery disappointed with the,1,negative
+747,kitchen,Amazing on beautiful handle ok never again the waste of money blender,3,neutral
+748,laptop,Late delivery battery color on fast delivery screen ok monday keyboard returned the the,4,positive
+749,laptop,On screen excellent screen great good quality the laptop ok,5,positive
+750,phone,Love the screen love the phone seller super it!,4,positive
+751,phone,Stopped working ok excellent terrible good quality awful works perfectly,4,positive
+752,laptop,Worth the money price keyboard super screen!,4,positive
+753,books,Returned the worth the money the works perfectly,4,positive
+754,books,Stopped working awful story seller print,3,neutral
+755,laptop,Color laptop beautiful it!,5,positive
+756,kitchen,Box arrived seller lid highly recommend happy with the excellent happy with the,4,positive
+757,books,Arrived box awful price story amazing!,4,positive
+758,shoes,Terrible fit seller fit on,5,positive
+759,kitchen,Arrived price excellent poor quality great pan beautiful very good,4,positive
+760,kitchen,Disappointed with the ok beautiful poor quality waste of money pan waste of money,2,negative
+761,books,On never again book seller book!,3,neutral
+762,kitchen,The blender fast delivery handle box the ok,4,positive
+763,phone,Price phone beautiful the,4,positive
+764,laptop,Very good works perfectly worth the money works perfectly battery,4,positive
+765,laptop,Arrived waste of money laptop seller!,3,neutral
+766,laptop,Amazing works perfectly ok packaging!,4,positive
+767,laptop,Late delivery very bad terrible,1,negative
+768,headphones,Awful worth the money noise cancelling highly recommend,4,positive
+769,phone,It the on arrived shop phone,4,positive
+770,kitchen,Seller late delivery broken pan,1,negative
+771,kitchen,Very good seller worth the money lid love the packaging super packaging fast delivery,4,positive
+772,kitchen,Excellent handle great great pan it pan!,5,positive
+773,laptop,Seller battery color screen poor quality screen awful,1,negative
+774,phone,Stopped working seller cheap plastic it!,1,negative
+775,books,Box it arrived print shop print waste of money packaging,4,positive
+776,headphones,Late delivery noise cancelling monday awful noise cancelling good quality bass very good sound it headphones love the bass seller headphones,3,neutral
+777,laptop,Fake disappointed with the broken keyboard broken monday keyboard,1,negative
+778,headphones,It sound shop on!,4,positive
+779,phone,Works perfectly battery packaging price seller camera cheap plastic phone!,5,positive
+780,phone,Packaging awful terrible phone packaging returned the!,3,neutral
+781,headphones,Broken very bad headphones super sound never again never again terrible noise cancelling terrible poor quality headphones,2,negative
+782,kitchen,Highly recommend arrived packaging on shop handle price handle the pan,5,positive
+783,laptop,Excellent keyboard seller worth the money it,5,positive
+784,phone,Happy with the battery shop screen arrived color battery on box battery color camera,4,positive
+785,books,Monday arrived amazing amazing story price print!,5,positive
+786,headphones,Ok sound highly recommend price sound seller sound ok love the,5,positive
+787,kitchen,Packaging late delivery good quality waste of money worth the money blender box box terrible,5,positive
+788,shoes,It packaging fast delivery shoes!,5,positive
+789,phone,Ok very bad screen it battery very bad phone the,1,negative
+790,books,Great happy with the awful works perfectly story the book cheap plastic ok cover stopped working,5,positive
+791,shoes,Broken size amazing arrived size great shoes color shoes!,4,positive
+792,books,Seller ok color print it,4,positive
+793,phone,Box love the love the works perfectly arrived!,4,positive
+794,books,Packaging story ok love the,5,positive
+795,kitchen,Price very good seller ok very good,5,positive
+796,books,Monday worth the money box print on color the print worth the money book amazing print,4,positive
+797,headphones,Returned the good quality highly recommend noise cancelling the,3,neutral
+798,phone,Happy with the love the box price super super works perfectly box,5,positive
+799,headphones,Great the bass highly recommend noise cancelling on great bass good quality worth the money fast delivery,4,positive
+800,laptop,Disappointed with the box love the packaging it keyboard!,5,positive
+801,books,It seller cover the price very good shop never again seller,5,positive
+802,kitchen,Late delivery handle broken ok seller arrived pan,1,negative
+803,kitchen,Shop blender worth the money blender price lid broken packaging pan!,4,positive
+804,headphones,Very good monday excellent sound arrived sound,4,positive
+805,laptop,Beautiful keyboard seller screen beautiful laptop seller box,5,positive
+806,phone,It super monday color phone the battery,4,positive
+807,phone,Packaging happy with the packaging battery monday battery packaging packaging phone shop box!,5,positive
+808,phone,Great battery it screen color box love the phone box very good screen seller!,5,positive
+809,books,Seller story returned the print ok print,3,neutral
+810,headphones,Excellent excellent monday excellent monday,5,positive
+811,kitchen,Monday monday works perfectly,4,positive
+812,laptop,Arrived battery fake terrible packaging it!,1,negative
+813,kitchen,Poor quality handle box handle monday handle beautiful blender on fast delivery!,3,neutral
+814,kitchen,Great color pan on highly recommend blender excellent arrived lid the pan,5,positive
+815,phone,Shop arrived battery arrived camera on happy with the battery,3,neutral
+816,kitchen,Shop very bad highly recommend happy with the the terrible it lid price!,4,positive
+817,headphones,Arrived noise cancelling fake ok broken seller sound the on cheap plastic bass!,1,negative
+818,phone,Packaging battery price phone very good,5,positive
+819,books,Super monday print arrived good quality!,4,positive
+820,shoes,Happy with the fit good quality shoes shop shoes never again ok great beautiful shoes color,5,positive
+821,headphones,Love the love the shop stopped working noise cancelling amazing bass poor quality!,3,neutral
+822,shoes,Packaging fit never again color packaging size,3,neutral
+823,laptop,Poor quality battery disappointed with the the packaging,4,positive
+824,shoes,Highly recommend shoes shop works perfectly super size monday the beautiful sole love the fit,4,positive
+825,phone,It super screen seller screen the fast delivery box,5,positive
+826,laptop,The on monday!,2,negative
+827,laptop,Worth the money battery poor quality screen never again screen box laptop works perfectly terrible laptop packaging battery,3,neutral
+828,headphones,Monday seller never again noise cancelling,4,positive
+829,headphones,Box color fake highly recommend monday bass works perfectly color bass arrived headphones!,5,positive
+830,kitchen,Late delivery blender great awful packaging arrived blender beautiful,3,neutral
+831,headphones,It noise cancelling ok packaging noise cancelling broken headphones!,2,negative
+832,shoes,Very good sole worth the money beautiful seller shoes fast delivery great fast delivery,4,positive
+833,headphones,Late delivery bass shop monday!,3,neutral
+834,shoes,Beautiful price poor quality waste of money size box price sole poor quality shop!,1,negative
+835,kitchen,Cheap plastic color packaging,4,positive
+836,books,On packaging story happy with the print great poor quality color cover color,5,positive
+837,shoes,Fast delivery packaging it very good shoes color never again,5,positive
+838,books,Box great super,5,positive
+839,headphones,Box sound broken excellent sound box the!,4,positive
+840,kitchen,Happy with the it blender worth the money fake handle on price great,5,positive
+841,laptop,Worth the money laptop returned the ok excellent battery packaging seller shop laptop price,2,negative
+842,books,Great story terrible highly recommend book on worth the money book price,4,positive
+843,headphones,Never again bass stopped working broken bass late delivery never again sound broken love the headphones,1,negative
+844,kitchen,Ok highly recommend arrived stopped working handle seller,3,neutral
+845,kitchen,Cheap plastic love the seller happy with the,3,neutral
+846,books,Cheap plastic story price cover ok packaging love the story packaging highly recommend very good,4,positive
+847,kitchen,Packaging handle on disappointed with the pan it pan,4,positive
+848,laptop,Amazing battery happy with the very good!,4,positive
+849,shoes,Price highly recommend great arrived price beautiful,4,positive
+850,laptop,Amazing beautiful laptop great battery!,5,positive
+851,phone,Fast delivery battery great screen very bad happy with the it packaging phone it,3,neutral
+852,laptop,Disappointed with the fast delivery keyboard on,4,positive
+853,kitchen,Worth the money handle very bad the pan the shop arrived pan amazing blender!,5,positive
+854,shoes,Excellent fit on size works perfectly it size price beautiful shoes,4,positive
+855,books,Monday story excellent print happy with the returned the beautiful,5,positive
+856,laptop,Seller laptop it keyboard excellent laptop broken poor quality keyboard returned the shop laptop,1,negative
+857,laptop,Poor quality monday the laptop late delivery keyboard fake,3,neutral
+858,headphones,Never again awful ok noise cancelling very bad cheap plastic headphones waste of money on shop bass,1,negative
+859,books,Worth the money story worth the money story poor quality book!,3,neutral
+860,headphones,Monday fast delivery good quality price price,5,positive
+861,headphones,Monday it noise cancelling the sound works perfectly bass love the fast delivery it great,5,positive
+862,books,Worth the money excellent print amazing print highly recommend late delivery worth the money book it cover,5,positive
+863,phone,Beautiful battery super phone the worth the money love the screen!,4,positive
+864,phone,Good quality battery the camera box it camera very good amazing phone very good camera!,4,positive
+865,headphones,Terrible color bass price shop broken,3,neutral
+866,shoes,Monday size price color fit,4,positive
+867,kitchen,Fast delivery blender love the ok box it blender great handle it lid amazing,5,positive
+868,shoes,Broken size very bad size box stopped working waste of money shoes ok shoes cheap plastic size,1,negative
+869,laptop,Arrived cheap plastic very good laptop shop it keyboard,4,positive
+870,phone,Seller great on phone love the super seller!,5,positive
+871,shoes,Late delivery works perfectly terrible,3,neutral
+872,books,Monday color cover box good quality book amazing returned the box book color,4,positive
+873,laptop,It beautiful keyboard shop keyboard fast delivery keyboard monday great the packaging,4,positive
+874,shoes,Good quality sole price size works perfectly shoes box shop,4,positive
+875,headphones,Arrived disappointed with the very bad awful super headphones highly recommend bass,3,neutral
+876,headphones,On color ok it packaging on ok,4,positive
+877,headphones,Love the cheap plastic good quality headphones arrived great,5,positive
+878,shoes,Love the arrived size color monday shop price size,5,positive
+879,phone,Seller terrible camera shop arrived stopped working,1,negative
+880,phone,Love the arrived super beautiful battery on,5,positive
+881,shoes,Packaging color fit shop works perfectly size amazing size seller very good,5,positive
+882,kitchen,Shop monday beautiful amazing blender shop lid ok handle ok handle seller handle,4,positive
+883,kitchen,Late delivery on the shop super!,5,positive
+884,phone,Excellent camera the beautiful the the very good screen broken,5,positive
+885,laptop,On beautiful monday arrived,5,positive
+886,laptop,Beautiful box ok works perfectly great works perfectly love the,5,positive
+887,books,On book ok story the color ok awful color it,4,positive
+888,phone,Monday price the!,1,negative
+889,shoes,Price it returned the price fit,3,neutral
+890,kitchen,Arrived blender fast delivery excellent arrived,4,positive
+891,shoes,The love the great price arrived size seller,5,positive
+892,phone,Broken disappointed with the returned the poor quality,1,negative
+893,phone,Excellent camera highly recommend battery waste of money phone works perfectly ok amazing!,5,positive
+894,phone,Ok it very good phone highly recommend!,3,neutral
+895,laptop,Price on screen box color screen color beautiful!,5,positive
+896,headphones,Happy with the headphones waste of money noise cancelling beautiful packaging bass highly recommend noise cancelling it ok,3,neutral
+897,books,Arrived terrible packaging cover!,4,positive
+898,kitchen,Seller ok pan very bad seller,3,neutral
+899,kitchen,Seller color awful blender!,3,neutral
+900,shoes,Box packaging sole happy with the happy with the excellent fit works perfectly the it,5,positive
+901,phone,Love the amazing very good amazing on box phone,5,positive
+902,shoes,Color on shoes the returned the highly recommend super ok sole terrible,3,neutral
+903,phone,Love the excellent great box!,5,positive
+904,laptop,Ok beautiful monday the keyboard monday laptop ok price battery,5,positive
+905,headphones,Works perfectly bass on color sound good quality sound love the,4,positive
+906,kitchen,Super blender the price love the blender it it amazing lid on,4,positive
+907,headphones,Terrible very bad it seller noise cancelling!,1,negative
+908,phone,Shop phone ok terrible packaging it fast delivery great battery,4,positive
+909,shoes,Never again fit awful price seller,3,neutral
+910,phone,Beautiful phone beautiful screen ok camera love the shop packaging screen box,5,positive
+911,kitchen,Price pan price happy with the happy with the handle on lid very good,5,positive
+912,headphones,It noise cancelling great sound happy with the great headphones,5,positive
+913,laptop,Arrived shop seller battery seller laptop monday super color on screen,5,positive
+914,shoes,Disappointed with the size beautiful color fake sole shop disappointed with the waste of money shoes terrible size,2,negative
+915,kitchen,Seller highly recommend on handle it on lid price,4,positive
+916,shoes,Shop sole happy with the size good quality shoes late delivery it sole amazing fit ok,5,positive
+917,kitchen,Arrived excellent lid seller disappointed with the on the handle happy with the,5,positive
+918,phone,Box arrived fast delivery poor quality fake,5,positive
+919,shoes,Arrived late delivery great fit price the color stopped working,3,neutral
+920,phone,Love the on the on box excellent great,4,positive
+921,kitchen,Disappointed with the handle never again lid poor quality cheap plastic box fake seller!,1,negative
+922,books,Very good happy with the print arrived,5,positive
+923,shoes,Ok color shoes disappointed with the sole,1,negative
+924,phone,Box great very good price camera very good battery shop phone box!,5,positive
+925,phone,Amazing camera shop phone ok phone!,3,neutral
+926,shoes,Works perfectly great on sole the shoes!,4,positive
+927,shoes,Late delivery size ok awful size ok works perfectly fit,3,neutral
+928,books,Packaging story seller great on it,4,positive
+929,kitchen,Love the pan amazing on seller pan good quality packaging returned the packaging!,3,neutral
+930,headphones,Color amazing worth the money sound arrived bass the stopped working fast delivery!,5,positive
+931,shoes,Happy with the shoes price size worth the money highly recommend box box!,4,positive
+932,phone,Color never again battery on shop phone price it,3,neutral
+933,phone,Monday camera the shop good quality returned the monday camera fake camera!,1,negative
+934,kitchen,Very bad blender broken poor quality fake disappointed with the lid shop pan price,1,negative
+935,shoes,Terrible stopped working broken works perfectly,2,negative
+936,headphones,Very good headphones highly recommend monday,5,positive
+937,phone,Shop camera box very good,5,positive
+938,kitchen,Arrived beautiful lid happy with the,5,positive
+939,headphones,Never again headphones price bass monday on never again!,1,negative
+940,shoes,Ok size awful sole monday packaging box on size!,4,positive
+941,laptop,On love the battery highly recommend screen box battery!,5,positive
+942,kitchen,Late delivery box super handle happy with the pan box waste of money works perfectly ok,4,positive
+943,shoes,Amazing very good fit great works perfectly the!,4,positive
+944,laptop,Great price price,4,positive
+945,laptop,Poor quality never again late delivery keyboard,2,negative
+946,books,Happy with the box terrible price very good book box color print,5,positive
+947,books,Monday book the amazing!,5,positive
+948,laptop,Seller shop laptop poor quality very bad late delivery screen fake screen,1,negative
+949,phone,Highly recommend it phone monday the!,3,neutral
+950,phone,On camera disappointed with the packaging camera disappointed with the box screen late delivery the shop,1,negative
+951,books,Amazing packaging cover packaging fast delivery seller print works perfectly!,4,positive
+952,books,Shop shop color beautiful shop book,4,positive
+953,phone,On color seller camera on screen ok excellent very good monday battery,5,positive
+954,laptop,Cheap plastic poor quality packaging screen fast delivery keyboard cheap plastic screen price keyboard!,1,negative
+955,shoes,Terrible terrible color,1,negative
+956,shoes,Ok shoes price happy with the,4,positive
+957,phone,Packaging excellent phone shop screen good quality disappointed with the,4,positive
+958,shoes,Excellent highly recommend worth the money sole fast delivery very good size super good quality,5,positive
+959,phone,Seller waste of money monday disappointed with the broken battery!,2,negative
+960,books,Beautiful good quality broken shop packaging disappointed with the print terrible print on,3,neutral
+961,phone,It awful screen works perfectly,4,positive
+962,headphones,Shop headphones price works perfectly price price headphones love the!,4,positive
+963,headphones,Awful shop packaging on shop headphones poor quality noise cancelling returned the noise cancelling on headphones,1,negative
+964,phone,Super monday phone monday phone,4,positive
+965,headphones,Shop seller shop!,3,neutral
+966,shoes,Box cheap plastic box sole fake amazing sole ok!,3,neutral
+967,shoes,Shop waste of money ok size very bad shoes,4,positive
+968,headphones,Happy with the super price bass,4,positive
+969,shoes,Price love the the,5,positive
+970,headphones,Worth the money worth the money headphones worth the money good quality headphones,5,positive
+971,headphones,Stopped working fake returned the seller noise cancelling ok box!,1,negative
+972,books,Box it it excellent!,5,positive
+973,kitchen,Amazing arrived fast delivery happy with the!,5,positive
+974,books,Ok works perfectly story amazing print excellent price beautiful on story,4,positive
+975,phone,Terrible seller beautiful great works perfectly worth the money beautiful color,5,positive
+976,books,Cheap plastic cheap plastic book packaging cover seller story beautiful arrived story shop,5,positive
+977,books,Box cover stopped working monday packaging price cover monday cheap plastic cover stopped working,2,negative
+978,phone,The battery packaging on price!,5,positive
+979,phone,Works perfectly good quality price battery,4,positive
+980,books,Price story cheap plastic story very good excellent super book,3,neutral
+981,shoes,Excellent it love the size stopped working packaging,5,positive
+982,laptop,Arrived ok never again awful,2,negative
+983,headphones,Price on color bass seller price monday headphones packaging!,5,positive
+984,books,Great works perfectly excellent on,4,positive
+985,kitchen,Waste of money packaging cheap plastic terrible arrived pan,1,negative
+986,shoes,Awful price highly recommend shop color sole,3,neutral
+987,kitchen,Packaging late delivery stopped working,2,negative
+988,headphones,Ok great headphones fast delivery headphones shop happy with the,5,positive
+989,headphones,Super highly recommend highly recommend sound works perfectly works perfectly!,4,positive
+990,kitchen,Great box super blender works perfectly,4,positive
+991,kitchen,Works perfectly pan excellent worth the money packaging lid disappointed with the,4,positive
+992,shoes,It fit shop worth the money fit!,4,positive
+993,shoes,It amazing great super shoes works perfectly fit super sole color sole great,5,positive
+994,laptop,Arrived excellent ok battery beautiful price,4,positive
+995,shoes,Box sole seller price fit late delivery!,3,neutral
+996,headphones,Highly recommend excellent color great super box it noise cancelling shop,5,positive
+997,phone,Love the amazing never again screen worth the money love the late delivery returned the amazing,3,neutral
+998,shoes,Beautiful sole price fit broken great size super sole,4,positive
+999,laptop,Amazing excellent happy with the battery worth the money worth the money very good screen!,5,positive
+1000,phone,Amazing very bad great screen amazing phone highly recommend packaging screen happy with the camera it battery,5,positive
+1001,shoes,On seller broken size shop on happy with the great very good shoes!,4,positive
+1002,shoes,Stopped working color awful shoes disappointed with the sole box sole very bad broken disappointed with the sole,1,negative
+1003,laptop,The cheap plastic ok laptop late delivery screen packaging terrible cheap plastic broken laptop,2,negative
+1004,shoes,Super on size worth the money seller excellent very bad fit color terrible,4,positive
+1005,shoes,The monday highly recommend size very good sole!,4,positive
+1006,phone,Seller it terrible!,5,positive
+1007,kitchen,Price packaging seller pan worth the money love the the arrived handle,4,positive
+1008,kitchen,Beautiful pan ok poor quality shop the,5,positive
+1009,laptop,Very bad the screen the keyboard,1,negative
+1010,phone,Worth the money love the great seller it phone the screen monday super battery!,4,positive
+1011,laptop,Love the laptop happy with the battery seller!,3,neutral
+1012,phone,Worth the money battery on great battery amazing shop ok color,5,positive
+1013,headphones,Color color shop worth the money,4,positive
+1014,books,Poor quality waste of money stopped working cover it cover,2,negative
+1015,headphones,Works perfectly seller sound seller headphones broken headphones ok!,1,negative
+1016,books,Worth the money beautiful print beautiful cover!,4,positive
+1017,shoes,Seller seller fit box highly recommend,4,positive
+1018,phone,Good quality screen the screen box shop returned the arrived,5,positive
+1019,phone,Excellent packaging never again the screen monday on!,5,positive
+1020,headphones,Returned the ok price monday the bass!,2,negative
+1021,laptop,Seller happy with the very good box,4,positive
+1022,phone,Color monday screen box works perfectly excellent fast delivery good quality camera happy with the,5,positive
+1023,kitchen,Super pan awful never again pan shop lid,2,negative
+1024,kitchen,Fake blender worth the money price,5,positive
+1025,books,Never again good quality very bad ok highly recommend book excellent print!,3,neutral
+1026,shoes,Worth the money sole arrived great price shoes it stopped working happy with the,3,neutral
+1027,headphones,Beautiful sound worth the money bass good quality excellent sound it bass!,4,positive
+1028,kitchen,Monday packaging pan good quality works perfectly handle very good packaging shop,3,neutral
+1029,shoes,On shoes beautiful love the fit ok shoes worth the money ok shop fit,5,positive
+1030,shoes,Worth the money excellent shoes the late delivery sole,3,neutral
+1031,books,Monday print ok color worth the money box happy with the works perfectly stopped working!,5,positive
+1032,phone,Price phone very good screen on screen color seller battery color screen,3,neutral
+1033,laptop,Ok never again it price screen the,2,negative
+1034,phone,Disappointed with the screen poor quality camera packaging box price broken,1,negative
+1035,shoes,Happy with the love the fit very good the super,5,positive
+1036,kitchen,Happy with the the pan monday,4,positive
+1037,shoes,The on very good ok never again sole monday,5,positive
+1038,books,Seller love the print seller story!,4,positive
+1039,books,Shop arrived works perfectly beautiful cover highly recommend cover highly recommend book excellent happy with the!,4,positive
+1040,shoes,Happy with the seller the happy with the great,5,positive
+1041,books,Amazing excellent story waste of money cover seller works perfectly,4,positive
+1042,laptop,Price on box beautiful,4,positive
+1043,headphones,Very good sound worth the money beautiful excellent seller bass,5,positive
+1044,phone,It ok screen color works perfectly waste of money broken camera box battery,2,negative
+1045,kitchen,Shop the highly recommend box on,3,neutral
+1046,shoes,Color happy with the size waste of money price cheap plastic price shoes never again shoes!,1,negative
+1047,headphones,Happy with the poor quality monday on headphones monday,4,positive
+1048,shoes,Fake ok broken disappointed with the it shoes,2,negative
+1049,shoes,Packaging monday monday fit,2,negative
+1050,headphones,Arrived very bad sound highly recommend late delivery,1,negative
+1051,phone,On packaging seller awful disappointed with the battery shop,2,negative
+1052,kitchen,Disappointed with the awful blender color on works perfectly pan seller,2,negative
+1053,shoes,The stopped working on packaging great shoes,5,positive
+1054,headphones,Monday color color,2,negative
+1055,books,Ok seller book on cheap plastic color packaging happy with the,4,positive
+1056,phone,Price price awful seller,4,positive
+1057,shoes,Good quality size fast delivery seller price arrived very good!,4,positive
+1058,shoes,The on shoes cheap plastic seller fake very bad box!,2,negative
+1059,laptop,Seller seller screen happy with the battery it laptop it color!,5,positive
+1060,kitchen,Amazing worth the money blender ok!,4,positive
+1061,books,Late delivery cover super story packaging shop worth the money monday excellent great cover,4,positive
+1062,shoes,Monday stopped working never again late delivery very bad on size,1,negative
+1063,kitchen,Arrived amazing handle beautiful handle packaging on price fast delivery,5,positive
+1064,phone,It very bad returned the on returned the,1,negative
+1065,phone,Excellent camera very good phone works perfectly screen terrible waste of money camera worth the money battery!,4,positive
+1066,laptop,Amazing highly recommend packaging highly recommend worth the money screen packaging terrible keyboard,5,positive
+1067,phone,The happy with the beautiful camera price screen arrived arrived,5,positive
+1068,books,Beautiful love the price fake the super book arrived print,5,positive
+1069,headphones,Amazing the amazing packaging worth the money good quality bass waste of money headphones on,5,positive
+1070,headphones,Works perfectly it on excellent!,4,positive
+1071,shoes,Beautiful box sole beautiful packaging price shoes,4,positive
+1072,shoes,Good quality box the good quality late delivery sole price!,5,positive
+1073,phone,Works perfectly camera works perfectly great battery,4,positive
+1074,headphones,Returned the sound good quality fake price monday bass on box!,5,positive
+1075,headphones,Monday sound highly recommend price monday!,5,positive
+1076,laptop,Super screen late delivery battery packaging laptop returned the super keyboard stopped working battery awful on battery,2,negative
+1077,kitchen,Fast delivery lid stopped working packaging lid!,1,negative
+1078,books,Excellent happy with the amazing story seller,5,positive
+1079,shoes,Shop ok size disappointed with the late delivery shoes,3,neutral
+1080,phone,Arrived color price poor quality camera poor quality screen fake,1,negative
+1081,shoes,Very good size happy with the size late delivery fit disappointed with the highly recommend monday shoes ok,4,positive
+1082,books,Excellent ok it very good shop print fast delivery super box,4,positive
+1083,headphones,Packaging noise cancelling excellent noise cancelling it noise cancelling,4,positive
+1084,laptop,Fast delivery very good screen shop laptop happy with the super happy with the battery,5,positive
+1085,shoes,Fast delivery size happy with the good quality fit works perfectly size color worth the money amazing box,4,positive
+1086,headphones,On bass works perfectly on headphones box bass very good on,3,neutral
+1087,laptop,It price never again never again box shop packaging!,1,negative
+1088,shoes,Very good packaging it seller arrived color fit super,3,neutral
+1089,laptop,Seller super good quality packaging shop,5,positive
+1090,laptop,Broken broken very bad works perfectly,2,negative
+1091,laptop,It screen love the keyboard very good keyboard,4,positive
+1092,kitchen,Love the seller very good very good good quality it,5,positive
+1093,books,Seller cover shop print seller print box shop book shop story waste of money worth the money,5,positive
+1094,books,Packaging print beautiful book beautiful cover highly recommend price!,5,positive
+1095,headphones,Arrived shop awful bass awful monday shop cheap plastic,1,negative
+1096,laptop,Fast delivery good quality amazing stopped working color battery!,3,neutral
+1097,shoes,Amazing monday great shoes,4,positive
+1098,phone,Disappointed with the stopped working camera returned the shop seller seller,1,negative
+1099,phone,Very good works perfectly battery the,4,positive
+1100,laptop,Waste of money never again screen it highly recommend price battery highly recommend on color screen,2,negative
+1101,laptop,Works perfectly battery amazing box amazing very bad color awful,3,neutral
+1102,books,Waste of money print works perfectly highly recommend late delivery waste of money very good book works perfectly,3,neutral
+1103,kitchen,Color blender love the blender amazing blender worth the money pan it happy with the handle on lid arrived handle,5,positive
+1104,laptop,Color monday ok late delivery!,5,positive
+1105,books,Very good on happy with the beautiful great it cover works perfectly!,5,positive
+1106,headphones,The amazing packaging bass box good quality,5,positive
+1107,laptop,Works perfectly packaging battery monday battery arrived battery seller excellent battery very bad battery!,5,positive
+1108,kitchen,Broken monday late delivery broken pan,3,neutral
+1109,shoes,The price sole terrible arrived size,1,negative
+1110,shoes,Packaging size monday sole super monday size love the super works perfectly shoes!,5,positive
+1111,kitchen,Price lid disappointed with the price poor quality pan,2,negative
+1112,shoes,Late delivery packaging poor quality good quality very bad sole,1,negative
+1113,shoes,Great great good quality highly recommend disappointed with the size shop ok sole amazing,4,positive
+1114,shoes,Amazing price size seller price on sole,4,positive
+1115,headphones,Returned the cheap plastic ok never again bass,1,negative
+1116,kitchen,Worth the money lid love the handle super price blender,4,positive
+1117,headphones,Beautiful noise cancelling fast delivery noise cancelling amazing noise cancelling fast delivery bass shop sound arrived!,5,positive
+1118,headphones,Fake broken it headphones good quality headphones the!,3,neutral
+1119,laptop,Ok the laptop monday screen late delivery very good it screen terrible!,2,negative
+1120,shoes,Price very good excellent fit shop good quality shoes monday excellent price sole,5,positive
+1121,shoes,Fast delivery size on arrived size price shoes happy with the on,4,positive
+1122,phone,Works perfectly screen worth the money battery ok packaging highly recommend arrived!,4,positive
+1123,shoes,Great on sole very bad seller size super amazing sole awful worth the money,4,positive
+1124,books,Super book packaging works perfectly price packaging print good quality waste of money very good,5,positive
+1125,kitchen,Love the beautiful pan monday blender ok blender very good handle waste of money blender!,4,positive
+1126,books,Shop ok monday seller,5,positive
+1127,kitchen,Highly recommend lid excellent great blender seller the blender the it monday pan,4,positive
+1128,kitchen,Excellent pan love the lid ok handle arrived blender,4,positive
+1129,books,Color cover amazing on arrived story super!,4,positive
+1130,kitchen,Color the lid fast delivery it excellent happy with the!,4,positive
+1131,kitchen,On blender very good happy with the awful fast delivery worth the money worth the money!,4,positive
+1132,books,Broken packaging stopped working,2,negative
+1133,laptop,The poor quality disappointed with the shop battery on returned the packaging,1,negative
+1134,shoes,Ok fit packaging excellent,4,positive
+1135,laptop,Stopped working screen monday it seller laptop arrived screen!,5,positive
+1136,phone,Color love the happy with the price highly recommend monday,5,positive
+1137,shoes,The packaging shoes great fit good quality highly recommend,5,positive
+1138,books,Packaging the story packaging print good quality good quality fast delivery ok ok,4,positive
+1139,phone,Cheap plastic camera packaging battery box camera stopped working phone on packaging stopped working poor quality,1,negative
+1140,phone,Seller poor quality color ok disappointed with the phone fast delivery battery!,3,neutral
+1141,headphones,Ok arrived shop on box bass amazing!,4,positive
+1142,kitchen,Color pan ok lid arrived great color cheap plastic poor quality,1,negative
+1143,headphones,The sound amazing color color seller love the headphones disappointed with the,3,neutral
+1144,headphones,Broken waste of money fake fake stopped working headphones price broken ok,1,negative
+1145,shoes,The seller fit stopped working shoes ok!,1,negative
+1146,laptop,Love the shop on,5,positive
+1147,headphones,Awful arrived sound ok sound worth the money fast delivery good quality headphones box very bad,4,positive
+1148,laptop,Broken keyboard very good packaging waste of money battery price color keyboard very bad,3,neutral
+1149,headphones,It sound cheap plastic color noise cancelling,1,negative
+1150,headphones,Price headphones love the sound beautiful sound color noise cancelling monday noise cancelling,5,positive
+1151,laptop,Very bad battery cheap plastic monday laptop cheap plastic laptop the the returned the screen broken keyboard!,1,negative
+1152,shoes,Packaging size on box on on waste of money fit it on,1,negative
+1153,kitchen,Excellent lid worth the money ok!,3,neutral
+1154,headphones,Happy with the sound ok noise cancelling it headphones super,5,positive
+1155,headphones,Price monday bass ok bass worth the money arrived excellent,4,positive
+1156,phone,Super screen ok ok on battery price,4,positive
+1157,books,Ok cover returned the late delivery book excellent broken waste of money print on,1,negative
+1158,phone,Worth the money super box super super the,4,positive
+1159,shoes,Great excellent sole broken great price!,5,positive
+1160,shoes,Cheap plastic terrible very bad shoes price on shoes!,2,negative
+1161,laptop,Works perfectly shop keyboard price,4,positive
+1162,laptop,Late delivery screen it battery awful,2,negative
+1163,shoes,Never again happy with the shop awful late delivery fit stopped working shoes packaging,2,negative
+1164,books,Love the book love the print seller print broken print happy with the highly recommend cover fast delivery amazing story!,5,positive
+1165,phone,Monday super arrived box battery the happy with the arrived battery!,5,positive
+1166,headphones,Ok packaging very good fast delivery headphones packaging the packaging,5,positive
+1167,kitchen,On stopped working it,5,positive
+1168,kitchen,Color on blender very good good quality lid the!,3,neutral
+1169,headphones,Good quality bass worth the money ok,5,positive
+1170,kitchen,Shop terrible awful beautiful stopped working pan cheap plastic!,1,negative
+1171,laptop,Late delivery waste of money on,1,negative
+1172,books,Late delivery print love the print worth the money story box!,5,positive
+1173,headphones,Color beautiful beautiful bass box,4,positive
+1174,headphones,Amazing bass very good color happy with the super noise cancelling,5,positive
+1175,phone,Waste of money camera amazing disappointed with the camera,4,positive
+1176,phone,Very bad phone seller never again late delivery on battery ok the,1,negative
+1177,laptop,Shop laptop it screen happy with the it battery ok the!,5,positive
+1178,shoes,Price awful it shop sole shop box,3,neutral
+1179,books,Great story works perfectly print ok it,4,positive
+1180,shoes,Works perfectly fit monday highly recommend color sole worth the money never again it size,5,positive
+1181,shoes,Shop late delivery color amazing sole returned the,3,neutral
+1182,headphones,Beautiful on noise cancelling color headphones box!,4,positive
+1183,kitchen,It returned the fake pan arrived terrible lid highly recommend lid box packaging!,3,neutral
+1184,headphones,On works perfectly sound box love the seller bass arrived shop sound happy with the!,4,positive
+1185,laptop,Never again laptop seller fake arrived box packaging ok screen,2,negative
+1186,books,Great monday fast delivery love the story works perfectly cover,5,positive
+1187,headphones,Very bad headphones seller stopped working poor quality noise cancelling price noise cancelling fake ok bass cheap plastic,1,negative
+1188,laptop,Very good monday very bad very bad very good screen,3,neutral
+1189,phone,Excellent phone ok phone super camera price screen arrived camera fake box phone,5,positive
+1190,phone,Worth the money beautiful price beautiful screen it phone,4,positive
+1191,headphones,Ok box bass awful ok headphones poor quality headphones arrived,2,negative
+1192,kitchen,Cheap plastic packaging it price pan cheap plastic fake lid fake!,2,negative
+1193,headphones,Packaging disappointed with the packaging bass,2,negative
+1194,shoes,Arrived fast delivery fit never again sole on sole beautiful very good shoes ok very good,4,positive
+1195,shoes,It size packaging size very bad very bad fit price monday!,5,positive
+1196,headphones,Worth the money super fast delivery shop the bass seller fast delivery fast delivery,5,positive
+1197,laptop,Packaging stopped working packaging very bad fast delivery,3,neutral
+1198,laptop,Great very good keyboard excellent keyboard!,5,positive
+1199,headphones,Monday packaging great amazing ok box headphones!,4,positive
+1200,kitchen,Stopped working poor quality lid cheap plastic monday awful!,2,negative
+1201,books,Seller monday print fast delivery,4,positive
+1202,shoes,The shoes terrible arrived packaging love the seller monday,5,positive
+1203,shoes,Awful box fake fit late delivery size,1,negative
+1204,kitchen,On pan it handle ok handle late delivery blender the waste of money pan cheap plastic lid,2,negative
+1205,shoes,Works perfectly monday sole price works perfectly sole monday,5,positive
+1206,phone,Very good very bad broken,1,negative
+1207,kitchen,Arrived worth the money handle it beautiful it monday beautiful it pan,4,positive
+1208,headphones,Poor quality it the beautiful color returned the,1,negative
+1209,kitchen,Box blender fast delivery on!,5,positive
+1210,headphones,Broken sound returned the seller shop headphones returned the,2,negative
+1211,laptop,Arrived battery it battery cheap plastic!,2,negative
+1212,headphones,Happy with the sound beautiful highly recommend ok headphones ok fake highly recommend,5,positive
+1213,phone,Stopped working color phone it!,1,negative
+1214,books,Packaging highly recommend packaging story arrived great highly recommend highly recommend book,4,positive
+1215,laptop,Love the beautiful ok,5,positive
+1216,phone,On works perfectly battery color happy with the screen,4,positive
+1217,books,Highly recommend cover highly recommend ok print beautiful worth the money book cheap plastic story on cover great,4,positive
+1218,phone,It phone shop packaging phone works perfectly screen arrived waste of money battery beautiful on!,3,neutral
+1219,laptop,Super packaging screen stopped working fast delivery packaging,3,neutral
+1220,phone,It it shop on phone,3,neutral
+1221,laptop,Shop keyboard super it amazing highly recommend keyboard great highly recommend,4,positive
+1222,headphones,Cheap plastic waste of money box fake headphones it noise cancelling price sound,1,negative
+1223,books,Fast delivery story happy with the print love the price on cover monday story,5,positive
+1224,headphones,Returned the bass the ok,2,negative
+1225,laptop,Fake it keyboard stopped working it keyboard it terrible,2,negative
+1226,books,Box book excellent seller seller,5,positive
+1227,laptop,Price laptop worth the money monday!,5,positive
+1228,laptop,Late delivery screen awful the laptop returned the monday,2,negative
+1229,headphones,Price headphones box bass good quality,4,positive
+1230,phone,Poor quality phone packaging very bad it screen,2,negative
+1231,headphones,The bass box beautiful noise cancelling ok noise cancelling,5,positive
+1232,shoes,Poor quality very bad shop packaging shoes terrible fit good quality waste of money,3,neutral
+1233,kitchen,Shop arrived handle stopped working blender box waste of money fake handle!,1,negative
+1234,headphones,Good quality sound beautiful seller headphones highly recommend great!,4,positive
+1235,books,Monday the the!,4,positive
+1236,headphones,Good quality headphones the bass monday headphones super shop price,5,positive
+1237,shoes,Amazing fake happy with the color shoes,2,negative
+1238,kitchen,Great awful it shop good quality highly recommend box pan color blender,5,positive
+1239,laptop,Color the battery amazing laptop fast delivery monday great excellent,4,positive
+1240,laptop,Late delivery packaging keyboard late delivery never again laptop!,1,negative
+1241,books,Arrived monday ok book very bad seller fake cover!,2,negative
+1242,laptop,It price it keyboard ok laptop amazing it battery works perfectly,4,positive
+1243,shoes,Worth the money super ok packaging shop excellent seller,5,positive
+1244,shoes,Awful fit happy with the fit price sole beautiful disappointed with the shop!,4,positive
+1245,kitchen,Returned the lid on poor quality handle awful awful cheap plastic awful blender,1,negative
+1246,phone,Ok shop very good,5,positive
+1247,shoes,On size great sole the sole cheap plastic,4,positive
+1248,phone,Monday arrived shop fast delivery phone!,5,positive
+1249,kitchen,It box arrived blender the lid,4,positive
+1250,books,Arrived stopped working print packaging good quality cover!,1,negative
+1251,books,It book terrible book awful story stopped working very bad color story,1,negative
+1252,phone,Beautiful screen poor quality camera monday!,5,positive
+1253,phone,Never again on packaging fast delivery disappointed with the very bad returned the battery it,3,neutral
+1254,laptop,Very good very bad keyboard shop terrible happy with the it battery excellent!,5,positive
+1255,shoes,Love the highly recommend super shoes super,4,positive
+1256,phone,Disappointed with the shop good quality it stopped working very good happy with the broken,3,neutral
+1257,books,Arrived price book price story price very bad story stopped working book,2,negative
+1258,laptop,It arrived screen fake color!,1,negative
+1259,laptop,Box laptop box on!,1,negative
+1260,shoes,Shop seller seller sole worth the money sole the price shoes fast delivery the!,4,positive
+1261,books,Very good ok color book beautiful the shop monday worth the money print,4,positive
+1262,shoes,Very bad fit arrived packaging sole works perfectly the shop size awful,5,positive
+1263,phone,Great ok phone very good highly recommend,4,positive
+1264,phone,Broken monday seller never again color screen,2,negative
+1265,headphones,Beautiful excellent disappointed with the the sound the bass,4,positive
+1266,phone,Fast delivery excellent on super camera,4,positive
+1267,books,Fast delivery print highly recommend love the print awful shop book cheap plastic book box waste of money,4,positive
+1268,laptop,Ok battery happy with the very bad happy with the laptop excellent seller box good quality battery,5,positive
+1269,shoes,Great it returned the,5,positive
+1270,kitchen,The blender it blender fake monday lid,4,positive
+1271,headphones,On packaging noise cancelling disappointed with the very good super worth the money!,5,positive
+1272,phone,Cheap plastic the on super shop fast delivery,4,positive
+1273,books,Works perfectly happy with the book color on print it story ok story color,5,positive
+1274,kitchen,Awful the lid it very good pan fake returned the fake,2,negative
+1275,phone,Color battery packaging phone shop phone color worth the money good quality phone it color,4,positive
+1276,phone,Ok very bad arrived battery the ok monday!,4,positive
+1277,books,Cheap plastic it love the box,2,negative
+1278,phone,Monday happy with the on good quality screen works perfectly,5,positive
+1279,headphones,Highly recommend sound love the noise cancelling seller bass worth the money box sound seller noise cancelling happy with the headphones,4,positive
+1280,shoes,Late delivery waste of money returned the waste of money very bad late delivery sole the late delivery,2,negative
+1281,headphones,Fake headphones very good returned the sound it noise cancelling the on,3,neutral
+1282,headphones,Terrible waste of money sound returned the headphones monday sound the very bad it good quality headphones!,3,neutral
+1283,headphones,The noise cancelling on amazing seller!,4,positive
+1284,books,Great cover on happy with the great beautiful box love the book,5,positive
+1285,phone,Poor quality phone returned the phone poor quality late delivery battery never again shop!,2,negative
+1286,kitchen,Cheap plastic late delivery handle late delivery late delivery very bad waste of money pan!,1,negative
+1287,kitchen,Seller happy with the ok blender good quality!,5,positive
+1288,books,Box story seller late delivery love the works perfectly!,3,neutral
+1289,phone,Monday phone love the screen love the beautiful very good battery!,5,positive
+1290,books,Box beautiful love the good quality the print box the book,5,positive
+1291,laptop,Amazing good quality screen packaging fast delivery monday on keyboard worth the money happy with the laptop,4,positive
+1292,laptop,Ok the screen color very good screen!,5,positive
+1293,books,Arrived good quality color story ok packaging arrived story,5,positive
+1294,phone,Very good works perfectly phone late delivery beautiful love the,5,positive
+1295,kitchen,Never again blender disappointed with the pan price handle it,2,negative
+1296,phone,Poor quality shop super stopped working very bad screen disappointed with the never again price battery!,1,negative
+1297,books,Terrible packaging stopped working print ok late delivery very bad print box print stopped working,1,negative
+1298,headphones,Great worth the money great bass worth the money happy with the arrived very good color,5,positive
+1299,laptop,Shop battery box battery box worth the money seller works perfectly laptop,5,positive
+1300,books,Price box highly recommend price print shop story late delivery good quality cover fast delivery,5,positive
+1301,kitchen,Highly recommend packaging box love the blender box pan box,5,positive
+1302,laptop,Never again laptop ok laptop ok!,1,negative
+1303,laptop,Color keyboard great screen packaging screen color battery happy with the!,4,positive
+1304,books,Color cover seller poor quality!,3,neutral
+1305,books,Amazing book super cover packaging price!,1,negative
+1306,books,Shop happy with the cover amazing print monday highly recommend,4,positive
+1307,shoes,Worth the money shoes very bad amazing sole monday happy with the arrived amazing size on!,4,positive
+1308,shoes,Love the monday shoes amazing poor quality shoes shop seller!,3,neutral
+1309,books,Shop returned the story price it book cheap plastic fake seller story!,3,neutral
+1310,kitchen,Arrived great lid arrived pan beautiful the great lid shop box,5,positive
+1311,laptop,Excellent screen love the it screen works perfectly,4,positive
+1312,kitchen,Late delivery lid terrible box packaging very good,2,negative
+1313,headphones,Ok noise cancelling seller great price happy with the,4,positive
+1314,kitchen,On color blender seller,5,positive
+1315,laptop,Worth the money excellent ok screen amazing keyboard box keyboard,5,positive
+1316,books,Disappointed with the story never again super box,5,positive
+1317,shoes,Stopped working color shoes stopped working,3,neutral
+1318,shoes,Packaging color broken size poor quality broken fit stopped working fit,1,negative
+1319,books,Late delivery excellent arrived love the box monday,4,positive
+1320,kitchen,Box monday highly recommend pan ok great love the blender very good,4,positive
+1321,kitchen,Arrived lid seller box fast delivery great!,5,positive
+1322,shoes,Shop great box fit!,4,positive
+1323,books,Cheap plastic story waste of money ok!,1,negative
+1324,headphones,It the packaging amazing noise cancelling,4,positive
+1325,shoes,Arrived fit arrived it shoes very good beautiful beautiful seller!,5,positive
+1326,books,Packaging print cheap plastic on returned the print monday book the very bad!,1,negative
+1327,headphones,Monday noise cancelling the love the never again,3,neutral
+1328,shoes,The shoes it sole late delivery ok shoes beautiful it!,5,positive
+1329,headphones,Box works perfectly highly recommend stopped working headphones on highly recommend sound great,4,positive
+1330,books,It monday cover good quality print excellent,4,positive
+1331,headphones,Good quality fast delivery bass amazing color shop color beautiful sound terrible,4,positive
+1332,kitchen,On handle the works perfectly very good blender box blender fast delivery price blender!,5,positive
+1333,headphones,Excellent happy with the excellent good quality great it box bass!,5,positive
+1334,laptop,Works perfectly love the box screen happy with the fast delivery good quality!,4,positive
+1335,headphones,Monday noise cancelling beautiful box sound,5,positive
+1336,laptop,Color screen super battery box shop,4,positive
+1337,phone,Worth the money price color battery super phone,4,positive
+1338,laptop,Arrived keyboard packaging battery monday keyboard box good quality screen shop!,4,positive
+1339,laptop,Seller laptop box returned the happy with the screen very bad waste of money arrived,2,negative
+1340,kitchen,Ok color handle highly recommend it,5,positive
+1341,laptop,Beautiful it laptop worth the money laptop,5,positive
+1342,headphones,Box headphones good quality it,5,positive
+1343,phone,Awful disappointed with the the it seller screen monday camera,2,negative
+1344,books,Love the works perfectly love the,4,positive
+1345,phone,Shop monday the battery the camera waste of money,1,negative
+1346,phone,Color super the phone amazing good quality camera happy with the battery good quality phone monday!,4,positive
+1347,headphones,Arrived sound great bass super noise cancelling price bass,5,positive
+1348,headphones,Amazing works perfectly noise cancelling seller happy with the headphones highly recommend packaging color,5,positive
+1349,shoes,Great fast delivery arrived sole highly recommend sole very good fit good quality arrived,5,positive
+1350,laptop,Never again keyboard on battery ok laptop it ok laptop very good,3,neutral
+1351,headphones,Packaging very bad price bass very good headphones waste of money disappointed with the box cheap plastic,3,neutral
+1352,books,Shop works perfectly very good price print very good cover,4,positive
+1353,headphones,It amazing super very good sound worth the money!,4,positive
+1354,kitchen,Arrived good quality seller blender!,5,positive
+1355,books,Seller story seller cover shop!,1,negative
+1356,books,Box good quality print happy with the book,4,positive
+1357,shoes,Monday packaging worth the money!,4,positive
+1358,headphones,Broken disappointed with the returned the never again!,1,negative
+1359,laptop,Beautiful battery the never again laptop shop keyboard terrible screen super cheap plastic,3,neutral
+1360,shoes,Awful ok monday sole color color box sole very good highly recommend fit!,5,positive
+1361,laptop,Monday laptop the very bad,2,negative
+1362,phone,Shop color it price arrived,1,negative
+1363,kitchen,Super on seller blender price lid color highly recommend on ok!,5,positive
+1364,books,Seller print beautiful print good quality seller the,5,positive
+1365,books,Fake shop ok packaging!,3,neutral
+1366,shoes,Packaging seller shoes happy with the great very good works perfectly,4,positive
+1367,shoes,Price box amazing fit disappointed with the poor quality sole cheap plastic!,1,negative
+1368,headphones,Beautiful seller packaging highly recommend good quality headphones excellent,5,positive
+1369,laptop,Excellent packaging it worth the money excellent screen,4,positive
+1370,kitchen,Fast delivery shop arrived,4,positive
+1371,laptop,Ok ok amazing super keyboard arrived,4,positive
+1372,laptop,Happy with the keyboard fast delivery screen color laptop packaging!,5,positive
+1373,books,Stopped working book waste of money cover price awful story color color very good,1,negative
+1374,kitchen,Love the blender works perfectly on arrived pan very bad love the!,5,positive
+1375,headphones,Very good arrived stopped working headphones,2,negative
+1376,shoes,Highly recommend color amazing shoes stopped working sole on price the size,2,negative
+1377,laptop,Amazing battery beautiful laptop shop laptop monday fast delivery poor quality,5,positive
+1378,headphones,Arrived headphones highly recommend sound box noise cancelling excellent headphones,5,positive
+1379,laptop,Arrived never again keyboard terrible battery late delivery laptop color battery terrible!,1,negative
+1380,books,On story happy with the arrived,5,positive
+1381,phone,The screen love the highly recommend it love the,4,positive
+1382,shoes,Never again packaging happy with the poor quality size ok poor quality,2,negative
+1383,books,Monday ok the book good quality!,3,neutral
+1384,laptop,The color keyboard on screen monday keyboard arrived battery packaging waste of money!,2,negative
+1385,kitchen,The handle arrived pan packaging happy with the happy with the,5,positive
+1386,kitchen,Packaging works perfectly highly recommend lid arrived the works perfectly very good,5,positive
+1387,laptop,Waste of money the it battery color,1,negative
+1388,laptop,Disappointed with the disappointed with the monday keyboard price!,2,negative
+1389,headphones,Super packaging the the!,4,positive
+1390,books,Shop story seller broken good quality,5,positive
+1391,headphones,Arrived fast delivery on ok worth the money on sound,4,positive
+1392,kitchen,Good quality beautiful highly recommend seller super shop handle,4,positive
+1393,headphones,Shop bass worth the money sound shop sound late delivery super packaging headphones arrived bass,5,positive
+1394,kitchen,Shop blender fast delivery lid price it amazing,5,positive
+1395,shoes,The color fit beautiful,4,positive
+1396,kitchen,Stopped working disappointed with the lid shop handle stopped working!,2,negative
+1397,headphones,The broken monday color seller noise cancelling cheap plastic,1,negative
+1398,shoes,Box shoes never again never again fit on fit fake excellent monday great fit,3,neutral
+1399,shoes,Color the works perfectly on!,3,neutral
+1400,kitchen,Packaging fast delivery good quality good quality handle price blender super blender monday blender highly recommend,5,positive
+1401,shoes,Color fit stopped working size color shoes packaging size monday broken,1,negative
+1402,kitchen,Super love the lid highly recommend shop love the arrived,4,positive
+1403,kitchen,Cheap plastic ok price stopped working returned the blender!,2,negative
+1404,laptop,Beautiful works perfectly packaging love the,5,positive
+1405,kitchen,Shop super handle super arrived excellent,5,positive
+1406,kitchen,Super it fast delivery!,4,positive
+1407,books,Seller fast delivery cover shop seller happy with the!,4,positive
+1408,laptop,Love the laptop price terrible battery color battery on laptop cheap plastic laptop awful monday,1,negative
+1409,shoes,Disappointed with the fit never again shoes the late delivery,2,negative
+1410,books,Shop ok price waste of money shop fake story!,2,negative
+1411,laptop,Seller packaging never again poor quality screen arrived awful arrived box,1,negative
+1412,headphones,Super highly recommend seller beautiful arrived amazing bass it headphones,5,positive
+1413,headphones,Packaging packaging packaging packaging it love the price,5,positive
+1414,kitchen,Stopped working blender poor quality it it disappointed with the,2,negative
+1415,shoes,Poor quality it works perfectly the size,3,neutral
+1416,kitchen,It packaging handle it,5,positive
+1417,phone,Awful camera waste of money on arrived late delivery disappointed with the,2,negative
+1418,laptop,Fast delivery monday keyboard arrived on,3,neutral
+1419,phone,Arrived box shop monday phone awful broken color worth the money screen,4,positive
+1420,headphones,Terrible noise cancelling happy with the sound monday,1,negative
+1421,laptop,Ok keyboard beautiful the monday keyboard box battery!,5,positive
+1422,kitchen,Awful handle seller pan shop pan super blender awful arrived very good pan poor quality lid,3,neutral
+1423,laptop,Works perfectly good quality very good price screen,4,positive
+1424,books,Highly recommend book fake cover it cover stopped working color terrible,2,negative
+1425,kitchen,Arrived love the terrible super the pan disappointed with the poor quality,3,neutral
+1426,shoes,Super excellent very bad ok love the,4,positive
+1427,headphones,Monday arrived love the!,5,positive
+1428,headphones,Super sound monday it highly recommend!,5,positive
+1429,books,Highly recommend fast delivery print price excellent seller beautiful print,4,positive
+1430,phone,Seller screen it phone highly recommend waste of money camera late delivery!,1,negative
+1431,phone,Shop battery awful screen fast delivery camera shop camera monday excellent love the camera!,4,positive
+1432,books,Cheap plastic print color cover never again print awful disappointed with the the never again story awful!,1,negative
+1433,laptop,Love the battery excellent very good screen highly recommend laptop,5,positive
+1434,laptop,On highly recommend super price amazing beautiful screen!,5,positive
+1435,phone,Love the battery good quality screen the,5,positive
+1436,kitchen,Price box excellent great pan broken!,3,neutral
+1437,shoes,The the size very bad,1,negative
+1438,kitchen,Fast delivery pan ok ok lid worth the money color amazing!,5,positive
+1439,headphones,Ok returned the very bad noise cancelling returned the headphones monday price shop headphones,1,negative
+1440,headphones,Highly recommend shop returned the worth the money bass!,4,positive
+1441,books,Returned the arrived returned the print shop,2,negative
+1442,books,Worth the money amazing ok ok the story waste of money it waste of money,1,negative
+1443,shoes,Very good fit on arrived size super highly recommend sole it monday,5,positive
+1444,shoes,On price good quality sole,4,positive
+1445,books,Monday print arrived color cover works perfectly excellent story amazing book on story price story,5,positive
+1446,books,Amazing packaging highly recommend story!,4,positive
+1447,shoes,Amazing very good shoes excellent shop sole ok size beautiful fit,4,positive
+1448,laptop,Ok stopped working monday awful the late delivery keyboard!,1,negative
+1449,books,Great fast delivery amazing story on monday cover arrived story worth the money cover,5,positive
+1450,kitchen,Ok very good blender color,5,positive
+1451,phone,Cheap plastic packaging battery very bad screen,3,neutral
+1452,shoes,Monday ok never again size arrived shoes very good sole late delivery excellent shoes,5,positive
+1453,phone,Ok box box returned the battery arrived,3,neutral
+1454,laptop,Box box keyboard beautiful worth the money,4,positive
+1455,shoes,Price sole monday size color fit color packaging good quality fit ok,4,positive
+1456,headphones,Price stopped working poor quality it awful,1,negative
+1457,kitchen,Excellent lid monday monday blender excellent broken!,4,positive
+1458,shoes,Very good worth the money works perfectly shoes shop size,4,positive
+1459,books,Works perfectly print shop monday print,3,neutral
+1460,books,Shop story works perfectly cover price beautiful,5,positive
+1461,shoes,Monday ok sole packaging shoes great shoes works perfectly fit!,4,positive
+1462,books,Awful story waste of money box cheap plastic story amazing box cover arrived color,2,negative
+1463,kitchen,Seller arrived pan price packaging highly recommend lid ok it,4,positive
+1464,laptop,The battery late delivery amazing!,4,positive
+1465,shoes,Awful sole returned the the arrived size it terrible shop size,2,negative
+1466,kitchen,Packaging excellent price blender shop love the handle color pan ok,5,positive
+1467,shoes,Waste of money box shoes ok size cheap plastic color box!,3,neutral
+1468,kitchen,Ok handle price blender it handle very good price color awful blender shop lid,3,neutral
+1469,phone,Very good battery worth the money battery highly recommend worth the money screen works perfectly,5,positive
+1470,kitchen,Box broken blender the shop shop shop,2,negative
+1471,phone,Fast delivery phone disappointed with the camera amazing phone box battery super phone,5,positive
+1472,shoes,It highly recommend seller excellent,5,positive
+1473,laptop,Ok fast delivery beautiful happy with the works perfectly keyboard super poor quality laptop,4,positive
+1474,shoes,Seller the worth the money packaging the size excellent size returned the worth the money!,4,positive
+1475,headphones,Seller price love the ok fast delivery it bass!,5,positive
+1476,shoes,Cheap plastic sole fast delivery price,3,neutral
+1477,phone,The box camera amazing screen ok it camera great the,4,positive
+1478,headphones,Amazing noise cancelling returned the worth the money noise cancelling love the noise cancelling!,1,negative
+1479,shoes,Late delivery returned the on broken love the size fake fit packaging sole excellent fit,3,neutral
+1480,books,The stopped working box!,1,negative
+1481,shoes,Color box size great the shoes love the shoes monday,5,positive
+1482,shoes,Good quality sole color shoes packaging arrived price size ok!,5,positive
+1483,headphones,Returned the price monday on noise cancelling the happy with the good quality packaging!,5,positive
+1484,books,Shop print stopped working shop price print arrived worth the money!,1,negative
+1485,laptop,The shop keyboard beautiful color ok laptop ok,4,positive
+1486,laptop,Color keyboard super shop laptop love the shop keyboard monday battery price seller,4,positive
+1487,laptop,Box monday keyboard love the,5,positive
+1488,kitchen,It returned the seller blender seller waste of money very bad beautiful pan never again,3,neutral
+1489,kitchen,Seller late delivery super,1,negative
+1490,shoes,It fast delivery happy with the ok beautiful shoes the!,4,positive
+1491,laptop,Disappointed with the price monday screen love the keyboard arrived!,1,negative
+1492,phone,Excellent phone fast delivery happy with the battery fast delivery,5,positive
+1493,laptop,Color laptop color keyboard it monday screen!,3,neutral
+1494,kitchen,It price stopped working fake!,2,negative
+1495,phone,Terrible phone super it screen color,4,positive
+1496,phone,Arrived it it ok love the,5,positive
+1497,laptop,Returned the on laptop waste of money laptop amazing battery love the amazing,4,positive
+1498,kitchen,Highly recommend arrived handle seller pan ok,5,positive
+1499,headphones,Color color the sound,4,positive
+1500,phone,Stopped working price camera cheap plastic on shop phone never again cheap plastic screen,2,negative

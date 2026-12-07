@@ -1,0 +1,90 @@
+{
+ "missing": {
+  "value": {
+   "__type__": "Series",
+   "name": null,
+   "index": [
+    "building_age",
+    "floor"
+   ],
+   "values": [
+    0.0495,
+    0.031
+   ]
+  },
+  "ordered": true
+ },
+ "summary": {
+  "value": {
+   "__type__": "dict",
+   "items": [
+    [
+     "mean",
+     4.869898
+    ],
+    [
+     "median",
+     4.0365
+    ],
+    [
+     "skew",
+     13.241665
+    ]
+   ]
+  },
+  "ordered": true
+ },
+ "corr": {
+  "value": {
+   "__type__": "Series",
+   "name": null,
+   "index": [
+    "area_m2",
+    "distance_center_km",
+    "bedrooms",
+    "bathrooms",
+    "building_age",
+    "floor",
+    "has_balcony"
+   ],
+   "values": [
+    0.389304,
+    -0.339478,
+    0.313803,
+    0.290162,
+    -0.093136,
+    0.042746,
+    -0.002059
+   ]
+  },
+  "ordered": true
+ },
+ "bad_ids": {
+  "value": [
+   110,
+   134,
+   784,
+   1153,
+   1495,
+   1853,
+   1930,
+   1999
+  ],
+  "ordered": true
+ },
+ "test_ids_first": {
+  "value": [
+   1,
+   4,
+   7,
+   8,
+   13,
+   16,
+   29,
+   33,
+   34,
+   39
+  ],
+  "ordered": true
+ }
+}

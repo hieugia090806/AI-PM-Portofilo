@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.pyc
+
+# files created when you run the scripts
+*.png
+*.joblib
+Day10*/price_model_card.json
+Day19*/churn_report.md
+Day28*/model_card.json
+Day30*/delivery_report.md

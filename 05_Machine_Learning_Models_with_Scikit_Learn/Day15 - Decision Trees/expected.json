@@ -1,0 +1,23 @@
+{
+ "auc": {
+  "value": [
+   [
+    0.765445,
+    0.840938
+   ],
+   [
+    0.749056,
+    0.760491
+   ]
+  ],
+  "ordered": true
+ },
+ "top": {
+  "value": [
+   "days_since_last_order",
+   "tenure_months",
+   "avg_rating_given"
+  ],
+  "ordered": true
+ }
+}

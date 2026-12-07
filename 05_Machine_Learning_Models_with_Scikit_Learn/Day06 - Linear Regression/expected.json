@@ -1,0 +1,65 @@
+{
+ "coef": {
+  "value": {
+   "__type__": "Series",
+   "name": null,
+   "index": [
+    "district_District 1",
+    "district_District 3",
+    "district_Phu Nhuan",
+    "district_Binh Thanh",
+    "district_District 10",
+    "district_District 7",
+    "district_Tan Binh",
+    "district_Thu Duc",
+    "district_Go Vap",
+    "has_balcony",
+    "area_m2",
+    "floor",
+    "distance_center_km",
+    "building_age",
+    "district_Nha Be",
+    "district_District 12"
+   ],
+   "values": [
+    1.05886347,
+    0.91968221,
+    0.66125121,
+    0.5998629,
+    0.53541782,
+    0.50475366,
+    0.40175413,
+    0.3014955,
+    0.15803858,
+    0.05015902,
+    0.01256181,
+    0.0025231,
+    -0.00859853,
+    -0.01519336,
+    -0.01885171,
+    -0.12406509
+   ]
+  },
+  "ordered": true
+ },
+ "metrics": {
+  "value": {
+   "__type__": "dict",
+   "items": [
+    [
+     "mae",
+     0.13295672
+    ],
+    [
+     "rmse",
+     0.16926216
+    ],
+    [
+     "r2",
+     0.88983311
+    ]
+   ]
+  },
+  "ordered": true
+ }
+}

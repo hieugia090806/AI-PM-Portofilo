@@ -1,0 +1,58 @@
+{
+ "mapping": {
+  "value": {
+   "__type__": "dict",
+   "items": [
+    [
+     "Binh Tan",
+     3.003862
+    ],
+    [
+     "Binh Thanh",
+     5.678319
+    ],
+    [
+     "District 1",
+     8.645726
+    ],
+    [
+     "District 10",
+     5.121703
+    ],
+    [
+     "District 12",
+     2.88585
+    ],
+    [
+     "District 3",
+     7.604246
+    ],
+    [
+     "District 7",
+     5.124111
+    ],
+    [
+     "Go Vap",
+     3.568573
+    ],
+    [
+     "Nha Be",
+     2.982292
+    ],
+    [
+     "Phu Nhuan",
+     5.520855
+    ],
+    [
+     "Tan Binh",
+     4.787797
+    ],
+    [
+     "Thu Duc",
+     4.035554
+    ]
+   ]
+  },
+  "ordered": true
+ }
+}

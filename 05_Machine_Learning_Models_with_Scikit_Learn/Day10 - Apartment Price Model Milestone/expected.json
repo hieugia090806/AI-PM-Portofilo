@@ -1,0 +1,58 @@
+{
+ "table": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "rmse_mean",
+    "rmse_std"
+   ],
+   "index_names": [
+    null
+   ],
+   "index": [
+    "ridge",
+    "linear",
+    "knn"
+   ],
+   "rows": [
+    [
+     1.167856,
+     0.317781
+    ],
+    [
+     1.171088,
+     0.316997
+    ],
+    [
+     1.348893,
+     0.105124
+    ]
+   ]
+  },
+  "ordered": true
+ },
+ "test_metrics": {
+  "value": {
+   "__type__": "dict",
+   "items": [
+    [
+     "rmse",
+     0.736131
+    ],
+    [
+     "mae",
+     0.489415
+    ],
+    [
+     "r2",
+     0.909695
+    ],
+    [
+     "mape",
+     0.108896
+    ]
+   ]
+  },
+  "ordered": true
+ }
+}

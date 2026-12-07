@@ -1,0 +1,57 @@
+{
+ "table": {
+  "value": {
+   "__type__": "DataFrame",
+   "columns": [
+    "auc_mean",
+    "auc_std"
+   ],
+   "index_names": [
+    null
+   ],
+   "index": [
+    "logreg",
+    "tree"
+   ],
+   "rows": [
+    [
+     0.823699,
+     0.016433
+    ],
+    [
+     0.773343,
+     0.022871
+    ]
+   ]
+  },
+  "ordered": true
+ },
+ "t": {
+  "value": 0.368331,
+  "ordered": true
+ },
+ "rep": {
+  "value": {
+   "__type__": "dict",
+   "items": [
+    [
+     "auc",
+     0.836453
+    ],
+    [
+     "precision",
+     0.621212
+    ],
+    [
+     "recall",
+     0.703863
+    ],
+    [
+     "flagged",
+     264
+    ]
+   ]
+  },
+  "ordered": true
+ }
+}

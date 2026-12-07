@@ -1,47 +1,56 @@
-"""Day 02: Bill Splitter. Fill in every TODO, then run: python -m pytest -v"""
-
+print("-- Day 02 - Bill Splitter --")
 AUD_TO_VND = 16500
 
-
+#-- calculate_tip() function. --#
 def calculate_tip(bill, tip_percent):
-    """Return the tip amount, rounded to 2 decimals."""
-    # TODO
-    raise NotImplementedError("TODO: implement this")
+    return round(bill * tip_percent / 100, 2)
 
-
+#-- split_bill() function. --#
 def split_bill(bill, people, tip_percent=0):
-    """Return what each person pays (bill + tip) / people, rounded to 2 decimals."""
-    # TODO: reuse calculate_tip
-    raise NotImplementedError("TODO: implement this")
-
-
+    total = bill + calculate_tip(bill, tip_percent)
+    return round(total / people, 2)
+    
+#-- aud_to_vnd() function. --#
 def aud_to_vnd(amount, rate=AUD_TO_VND):
-    """Return the amount converted to VND as an int (rounded)."""
-    # TODO
-    raise NotImplementedError("TODO: implement this")
+    return int(amount * rate)
 
-
+#-- make_change() function. --#
 def make_change(amount_vnd):
-    """Return (n500k, n200k, n100k, n50k, n20k, n10k, leftover).
-
-    Largest notes first. Use only // and %, no loops.
-    """
-    # TODO: n500 = amount_vnd // 500000; amount_vnd = amount_vnd % 500000; ...
-    raise NotImplementedError("TODO: implement this")
-
-
+    n500 = amount_vnd // 500000
+    amount_vnd %= 500000
+    n200 = amount_vnd // 200000
+    amount_vnd %= 200000
+    n100 = amount_vnd // 100000
+    amount_vnd %= 100000
+    n50 = amount_vnd // 50000
+    amount_vnd %= 50000
+    n20 = amount_vnd // 20000
+    amount_vnd %= 20000
+    n10 = amount_vnd // 10000
+    amount_vnd %= 10000
+    return (n500, n200, n100, n50, n20, n10, amount_vnd)
+    
+#-- seconds_to_hms() function. --#
 def seconds_to_hms(seconds):
-    """Return 'HH:MM:SS' for a number of seconds, e.g. 3725 -> '01:02:05'."""
-    # TODO
-    raise NotImplementedError("TODO: implement this")
+    hours = seconds // 3600
+    remainder = seconds % 3600
+    minutes = remainder // 60
+    secs = remainder % 60
+    return f"{hours:02d}:{minutes:02d}:{secs:02d}"
 
-
+#-- main() function. --#
 def main():
-    # TODO: read bill (float), tip percent (float), people (int)
-    # TODO: print tip, per person share (AUD and VND) and the make_change line
-    #       use f"{value:,.2f}" and f"{value:,}" for nice numbers
-    raise NotImplementedError("TODO: implement this")
+    bill = float(input("Enter the total bill amount (AUD): "))
+    tip_percent = float(input("Enter the tip percentage: "))
+    people = int(input("Enter the number of people to split the bill: "))
 
+    tip = calculate_tip(bill, tip_percent)
+    per_person_share_aud = split_bill(bill, people, tip_percent)
+    per_person_share_vnd = aud_to_vnd(per_person_share_aud)
+    print(f"Tip amount: ${tip:,.2f}")
+    print(f"Per person share (AUD): ${per_person_share_aud:,.2f}")
+    print(f"Per person share (VND): {per_person_share_vnd:,}")
+    print(f"Change breakdown: {make_change(per_person_share_vnd)}")
 
 if __name__ == "__main__":
     main()

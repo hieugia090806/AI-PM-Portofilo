@@ -1,0 +1,14 @@
+{
+ "k_by_target": {
+  "value": [
+   1,
+   7,
+   21
+  ],
+  "ordered": true
+ },
+ "error_k5": {
+  "value": 0.11269012031512637,
+  "ordered": true
+ }
+}

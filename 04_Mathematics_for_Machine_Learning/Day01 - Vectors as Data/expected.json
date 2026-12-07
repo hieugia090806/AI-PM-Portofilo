@@ -1,0 +1,36 @@
+{
+ "mood": {
+  "value": {
+   "__type__": "ndarray",
+   "shape": [
+    4
+   ],
+   "values": [
+    0.69,
+    0.6499999999999999,
+    0.305,
+    0.6699999999999999
+   ]
+  },
+  "ordered": true
+ },
+ "norms_song0": {
+  "value": [
+   2.6,
+   1.4747881203752624,
+   1.2287611736604167
+  ],
+  "ordered": true
+ },
+ "pop_vs_ballad": {
+  "value": [
+   1.3499999999999999,
+   2.65
+  ],
+  "ordered": true
+ },
+ "angle_pop_ballad": {
+  "value": 62.689340807331625,
+  "ordered": true
+ }
+}

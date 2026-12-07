@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.pyc
+
+# files created when you run the scripts
+*.png
+Day30*/training_report.md

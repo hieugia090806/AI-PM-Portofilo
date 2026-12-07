@@ -1,0 +1,38 @@
+{
+ "test_predictions": {
+  "value": [
+   "spam",
+   "spam",
+   "spam",
+   "spam",
+   "ham",
+   "ham",
+   "ham",
+   "ham"
+  ],
+  "ordered": true
+ },
+ "log_scores_first": {
+  "value": {
+   "__type__": "ndarray",
+   "shape": [
+    2
+   ],
+   "values": [
+    -36.47043925679649,
+    -27.49296017945713
+   ]
+  },
+  "ordered": true
+ },
+ "top_words": {
+  "value": [
+   "now",
+   "free",
+   "click",
+   "link",
+   "claim"
+  ],
+  "ordered": true
+ }
+}

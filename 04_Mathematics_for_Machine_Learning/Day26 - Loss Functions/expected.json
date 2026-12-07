@@ -1,0 +1,20 @@
+{
+ "huber_constant": {
+  "value": 2.471,
+  "ordered": true
+ },
+ "softmax": {
+  "value": {
+   "__type__": "ndarray",
+   "shape": [
+    3
+   ],
+   "values": [
+    0.09003057317038046,
+    0.24472847105479764,
+    0.6652409557748218
+   ]
+  },
+  "ordered": true
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "terms": {
+  "value": [
+   12,
+   33,
+   9
+  ],
+  "ordered": true
+ },
+ "minimum": {
+  "value": 3.02827,
+  "ordered": true
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "mountain_grad": {
+  "value": {
+   "__type__": "ndarray",
+   "shape": [
+    2
+   ],
+   "values": [
+    0.2255739387044264,
+    0.15038262580202577
+   ]
+  },
+  "ordered": true
+ },
+ "mse_grad": {
+  "value": {
+   "__type__": "ndarray",
+   "shape": [
+    3
+   ],
+   "values": [
+    -4.00229138378092,
+    -1.8236312891737307,
+    2.056878772013786
+   ]
+  },
+  "ordered": true
+ }
+}

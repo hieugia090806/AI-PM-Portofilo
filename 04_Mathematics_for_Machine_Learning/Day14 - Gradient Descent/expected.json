@@ -1,0 +1,19 @@
+{
+ "hub": {
+  "value": {
+   "__type__": "ndarray",
+   "shape": [
+    2
+   ],
+   "values": [
+    1.86,
+    0.8220000000000001
+   ]
+  },
+  "ordered": true
+ },
+ "cost_at_origin": {
+  "value": 9977.7,
+  "ordered": true
+ }
+}

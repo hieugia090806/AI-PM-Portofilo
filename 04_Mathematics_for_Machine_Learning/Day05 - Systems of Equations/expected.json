@@ -1,0 +1,20 @@
+{
+ "blend": {
+  "value": {
+   "__type__": "ndarray",
+   "shape": [
+    3
+   ],
+   "values": [
+    3.6585365853658542,
+    4.634146341463418,
+    1.7073170731707297
+   ]
+  },
+  "ordered": true
+ },
+ "digits_lost_h5": {
+  "value": 5.678160644631724,
+  "ordered": true
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "ztest": {
+  "value": [
+   1.8937529756356748,
+   0.05825780603351616
+  ],
+  "ordered": true
+ },
+ "p_same": {
+  "value": 0.997,
+  "ordered": true
+ },
+ "n": {
+  "value": 21882,
+  "ordered": true
+ }
+}

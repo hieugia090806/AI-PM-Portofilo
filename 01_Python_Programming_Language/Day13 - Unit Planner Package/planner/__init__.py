@@ -1,6 +1,0 @@
-"""planner: a tiny package for planning Swinburne units."""
-# TODO: re-export the public functions so users can write `from planner import can_enrol`
-#   from .codes import ...
-#   from .plan import ...
-#   __all__ = [...]
-pass
